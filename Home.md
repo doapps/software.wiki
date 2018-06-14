@@ -1,4 +1,4 @@
-<img src="https://k62.kn3.net/8/E/0/1/D/C/14D.png">
+<img height="100"  src="https://k62.kn3.net/8/E/0/1/D/C/14D.png">
 
 1. <a href="#what">What Is Hystrix?</a>
 1. <a href="#purpose">What Is Hystrix For?</a>
