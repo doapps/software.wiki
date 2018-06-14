@@ -1,2 +1,2 @@
-**A Netflix Original Production**  
-[Tech Blog](http://techblog.netflix.com) | [Twitter @NetflixOSS](https://twitter.com/#!/NetflixOSS) | [Twitter @HystrixOSS](https://twitter.com/#!/HystrixOSS) | [Jobs](http://jobs.netflix.com)
+**A DoApps Original Production**  
+[Tech Blog](http://doapps.me) | [Twitter @doapps](https://twitter.com/#!/doapps) | [Twitter @doapps](https://twitter.com/#!/doapps) | [Jobs](http://doapps.me)
