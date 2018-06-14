@@ -1,4 +1,4 @@
-[[images/https://k62.kn3.net/3/D/F/E/8/E/051.png]]
+[logo]: https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 2"
 
 1. <a href="#what">What Is Hystrix?</a>
 1. <a href="#purpose">What Is Hystrix For?</a>
