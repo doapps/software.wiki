@@ -1,5 +1,5 @@
 * [Home](https://github.com/doapps/software/wiki)
-* [Versionamiento con git](https://github.com/doapps/software/wiki/gitsss)
+* [Versionamiento usando git](https://github.com/doapps/software/wiki/Versionamiento-usando-git)
 * [Documentación y estándares](https://github.com/doapps/software/wiki/How-it-Works)
 * [FAQ : General](https://github.com/doapps/software/wiki/FAQ%20:%20General)
 * [FAQ : Operational](https://github.com/doapps/software/wiki/FAQ%20:%20Operational)
