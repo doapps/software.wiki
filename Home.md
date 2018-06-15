@@ -1,14 +1,6 @@
 <img height="150"  src="https://k62.kn3.net/8/E/0/1/D/C/14D.png">
 
-1. <a href="#what">What Is Hystrix?</a>
-1. <a href="#purpose">What Is Hystrix For?</a>
-1. <a href="#problem">What Problem Does Hystrix Solve?</a>
-1. <a href="#principles">What Design Principles Underlie Hystrix?</a>
-1. <a href="#how">How Does Hystrix Accomplish Its Goals?</a>
-
-<a name="what" />
-
-## What Is Hystrix?
+## MALLA CURRICULAR INGENIERÍA DE SOFTWARE 
 
 In a distributed environment, inevitably some of the many service dependencies will fail.  Hystrix is a library that helps you control the interactions between these distributed services by adding latency tolerance and fault tolerance logic.  Hystrix does this by isolating points of access between the services, stopping cascading failures across them, and providing fallback options, all of which improve your system&#8217;s overall resiliency.
 
