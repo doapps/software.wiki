@@ -4,7 +4,7 @@
 3. <a href="#basic-commands">Comandos básicos</a>
 4. <a href="#bonus-track">Bonus track</a>
 
-<a name="binaries" />
+<a name="introduction" />
 
 ## ¿Por qué utilizar commits?
 - Para realizar un correcto control de cambios, registrando commit cada vez exista un progreso en el desarrollo
@@ -13,58 +13,19 @@
 
 En DoApps tenemos un listado de buenas prácticas a considerar a la hora de realizar commits, las puedes revisar [aquí](https://github.com/doapps/git/wiki/Commits).
 
-Example for Maven:
+<a name="tips" />
 
-```xml
-<dependency>
-    <groupId>com.netflix.hystrix</groupId>
-    <artifactId>hystrix-core</artifactId>
-    <version>x.y.z</version>
-</dependency>
-```
-and for Ivy:
+## Recomendaciones
 
-```xml
-<dependency org="com.netflix.hystrix" name="hystrix-core" rev="x.y.z" />
-```
+Consejos puntuales a la hora de trabajar con commits:
+No finalizar los títulos con un punto
+Para identificar los lanzamientos
+Usar un modo imperativo al nombrar al commit.
+Siempre iniciar con mayúscula 
+Si necesitan ver los commits de forma compacta pueden usar el siguiente comando:
+git log --oneline
+git shortlog
 
-If you need to download the jars instead of using a build system, create a Maven pom file like this with the desired version:
-
-```xml
-<?xml version="1.0"?>
-<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
-	<modelVersion>4.0.0</modelVersion>
-	<groupId>com.netflix.hystrix.download</groupId>
-	<artifactId>hystrix-download</artifactId>
-	<version>1.0-SNAPSHOT</version>
-	<name>Simple POM to download hystrix-core and dependencies</name>
-	<url>http://github.com/Netflix/Hystrix</url>
-	<dependencies>
-		<dependency>
-			<groupId>com.netflix.hystrix</groupId>
-			<artifactId>hystrix-core</artifactId>
-			<version>x.y.z</version>
-			<scope/>
-		</dependency>
-	</dependencies>
-</project>
-```
-
-Then execute:
-
-```
-mvn -f download-hystrix-pom.xml dependency:copy-dependencies
-```
-
-It will download hystrix-core-*.jar and its dependencies into ./target/dependency/.
-
-You need Java 6 or later.
-
-<a name="hello" />
-
-## Hello World!
-
-The simplest use of Hystrix is as follows:
 
 ```java
 public class CommandHelloWorld extends HystrixCommand<String> {
@@ -97,9 +58,21 @@ More examples and information can be found in the [[How To Use]] section.
 
 Example source code can be found in the [hystrix-examples](../tree/master/hystrix-examples/src/main/java/com/netflix/hystrix/examples) module.
 
-<a name="building" />
+<a name="basic-commands" />
 
-## Building
+## Comandos básicos
+
+To checkout the source and build:
+
+```
+$ git clone git@github.com:Netflix/Hystrix.git
+$ cd Hystrix/
+$ ./gradlew build
+```
+
+<a name="bonus-track" />
+
+## Bonus track
 
 To checkout the source and build:
 
