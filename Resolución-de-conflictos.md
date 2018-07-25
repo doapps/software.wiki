@@ -17,7 +17,6 @@ git reset --soft "<commit>"
 ```
 <img src="https://wac-cdn.atlassian.com/dam/jcr:5c4cb0f2-856c-4d39-b014-9340ef1d05e4/hero.svg?cdnVersion=ji" width="450">
 
-
 :point_right: Puedes obtener información de `git reset` a detalle [aquí](https://www.atlassian.com/git/tutorials/undoing-changes/git-reset).
 
 ### 2. git fetch
