@@ -28,22 +28,10 @@ Consejos puntuales a la hora de trabajar con commits:
 - Siempre iniciar con mayúscula 
 
 Si necesitan ver los commits de forma compacta pueden usar el siguiente comando:
-- git log --oneline
-- git shortlog
-
-[View Source](../blob/master/hystrix-examples/src/main/java/com/netflix/hystrix/examples/basic/CommandHelloWorld.java)
-
-This command could be used like this:
-
-```java
-String s = new CommandHelloWorld("Bob").execute();
-Future<String> s = new CommandHelloWorld("Bob").queue();
-Observable<String> s = new CommandHelloWorld("Bob").observe();
 ```
-
-More examples and information can be found in the [[How To Use]] section.
-
-Example source code can be found in the [hystrix-examples](../tree/master/hystrix-examples/src/main/java/com/netflix/hystrix/examples) module.
+git log --oneline
+git shortlog
+```
 
 <a name="basic-commands" />
 
@@ -58,12 +46,13 @@ git commit -m ‘mensaje’ -m ‘descripcion’
 
 
 Para listar los commits pendientes por subir:
-
 ```
 git log origin/develop..develop
 git log origin/master..HEAD
+```
 
 Para listar los commits ya subidos:
+```
 git log origin/develop
 ```
 
