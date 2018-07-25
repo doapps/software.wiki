@@ -1,83 +1,73 @@
+﻿# Ciclo I
+
 ## Contenidos
-1. <a href="#introduction">¿Por qué realizar commits?</a>
-2. <a href="#tips">Recomendaciones</a>
-3. <a href="#basic-commands">Comandos básicos</a>
-4. <a href="#bonus-track">Bonus track</a>
+**1. Buenas prácticas para el versionamiento del código**
+* <a href="#introduction">Buenas prácticas al realizar commits</a>
+* [Resolución de conflictos](#resolucion_de_conflictos)
+* <a href="#basic-commands">Comandos git para análisis y evaluación</a>
+* <a href="#bonus-track">Flujo de trabajo al usar git</a>
 
-<a name="introduction" />
+**2. Buenas prácticas para el versionamiento del código**
+* <a href="#introduction">Revisión por pares</a>
+* <a href="#tips">Comentarios en el código</a>
+* <a href="#tips">Naming convention</a>
 
-## ¿Por qué utilizar commits?
-- Para realizar un correcto control de cambios, registrando commit cada vez exista un progreso en el desarrollo
-- Para que el equipo de desarrollo pueda realizar revisiones efectivas
-- Para identificar los pases a producción(tags)
+## <a name="resolucion_de_conflictos"></a>Resolución de conflictos
+<img src="http://www.devopstechlab.com/wp-content/uploads/2018/01/git-banner-1-1500x430.jpg" width="100%">
 
-En DoApps tenemos un listado de buenas prácticas a considerar a la hora de realizar commits, las puedes revisar [aquí](https://github.com/doapps/git/wiki/Commits).
+### 1. git reset
+Según la documentación, reestablece el HEAD actual al estado especificado:
 
-Es un puntero a la rama activa en este momento.
-vim .git/HEAD
+**Conceptos:**
+HEAD: puntero , que le dice en qué COMMIT está trabajando.
 
-
-<a name="tips" />
-
-## Recomendaciones
-
-Consejos puntuales a la hora de trabajar con commits:
-- No finalizar los títulos con un punto
-- Para identificar los lanzamientos
-- Usar un modo imperativo al nombrar al commit.
-- Siempre iniciar con mayúscula 
-
-Si necesitan ver los commits de forma compacta pueden usar el siguiente comando:
-- git log --oneline
-- git shortlog
-
-[View Source](../blob/master/hystrix-examples/src/main/java/com/netflix/hystrix/examples/basic/CommandHelloWorld.java)
-
-This command could be used like this:
-
-```java
-String s = new CommandHelloWorld("Bob").execute();
-Future<String> s = new CommandHelloWorld("Bob").queue();
-Observable<String> s = new CommandHelloWorld("Bob").observe();
+**Modos:**
+hard: Lo que realiza es Deshacer los cambios y volver al estado anterior
+```bash
+git reset --hard "<commit>"
 ```
-
-More examples and information can be found in the [[How To Use]] section.
-
-Example source code can be found in the [hystrix-examples](../tree/master/hystrix-examples/src/main/java/com/netflix/hystrix/examples) module.
-
-<a name="basic-commands" />
-
-## Comandos básicos
-
-Cuándo el mensaje del commit no es lo suficiente para describir el motivo y los cambios realizados se puede optar por agregar una descripción al commit.
-
-Usar el siguiente comando:
+soft: combinar una serie de confirmaciones locales
+```bash
+git reset --soft "<commit>"
 ```
-git commit -m ‘mensaje’ -m ‘descripcion’
+<img src="https://wac-cdn.atlassian.com/dam/jcr:5c4cb0f2-856c-4d39-b014-9340ef1d05e4/hero.svg?cdnVersion=ji" width="450">
+
+
+:point_right: Puedes obtener información de `git reset` a detalle [aquí](https://www.atlassian.com/git/tutorials/undoing-changes/git-reset).
+
+### 2. git fetch
+Según la documentación, descarga objetos y referencias desde otro repositorio.
+
+Cuando haces un git fetch, se van a descargar los cambios
+de tu repositorio remoto(en el caso de que haya) en una
+carpeta que se llama origin/master, que es una carpeta
+oculta. Para incluir los cambios a tu rama local necesitas
+fusionar master con origin/master.
+```bash
+git fetch origin master
 ```
+<img src="https://i.stack.imgur.com/zUInQ.png" width="350">
 
+:point_right: Puedes obtener información de `git fetch` a detalle [aquí](https://www.atlassian.com/git/tutorials/undoing-changes/git-reset).
 
-Para listar los commits pendientes por subir:
+### 3. git rebase
+Según la documentación, vuelve a aplicar confirmaciones en la parte superior de otro consejo básico.
 
+Resuelve conflictos de commits que no aportan nada.
+```bash
+git rebase <branch_name>
 ```
-git log origin/develop..develop
-git log origin/master..HEAD
+:point_right: Puedes obtener información de `git rebase` a detalle [aquí](https://www.atlassian.com/git/tutorials/rewriting-history/git-rebase).
 
-Para listar los commits ya subidos:
-git log origin/develop
+### 4. git stash
+Según la documentación, oculta los cambios en un directorio de trabajo sucio.
+
+Guarda las modificaciones locales en temporal y vuelve el directorio de trabajo a un estado inicial (como si no se hubiese hecho ningún cambio en la rama).
+```bash
+git stash
 ```
+Si desea regresar a su rama, puede usar `git stash pop` o si desea aplicar los cambios `git stash apply` y para visualizar la lista de sus stash puede usar `git stash list`.
 
-<a name="bonus-track" />
+:point_right: Puedes obtener información de `git stash` a detalle [aquí](https://frontendlabs.io/940--la-importancia-del-comando-git-stash-en-un-proyecto)
 
-## Bonus track
-
-Si realizas cambios en la rama master y cambias de rama sin hacer commits heredas esos cambios pendientes de commitear.
-Si haces un commit en cualquiera de las ramas los cambios pendientes desaparecen de todas las ramas y el commit solo le pertenece a la rama en donde se realizó el commit.
-Veamos un ejemplo -->
-
-
-
-```
-> Fuente : https://github.com/erlang/otp/wiki/writing-good-commit-messages
-> Fuente : https://www.atlassian.com/git/tutorials
-```
+### :rocket: Encuentra [aquí](https://drive.google.com/open?id=1FfxCgmx0-emY7NTJFafwX2LP9OYY__85) la PPT de la presentación. 
