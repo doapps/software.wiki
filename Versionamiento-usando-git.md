@@ -13,37 +13,24 @@
 
 En DoApps tenemos un listado de buenas prácticas a considerar a la hora de realizar commits, las puedes revisar [aquí](https://github.com/doapps/git/wiki/Commits).
 
+Es un puntero a la rama activa en este momento.
+vim .git/HEAD
+
+
 <a name="tips" />
 
 ## Recomendaciones
 
 Consejos puntuales a la hora de trabajar con commits:
-No finalizar los títulos con un punto
-Para identificar los lanzamientos
-Usar un modo imperativo al nombrar al commit.
-Siempre iniciar con mayúscula 
+- No finalizar los títulos con un punto
+- Para identificar los lanzamientos
+- Usar un modo imperativo al nombrar al commit.
+- Siempre iniciar con mayúscula 
+
 Si necesitan ver los commits de forma compacta pueden usar el siguiente comando:
-git log --oneline
-git shortlog
+- git log --oneline
+- git shortlog
 
-
-```java
-public class CommandHelloWorld extends HystrixCommand<String> {
-
-    private final String name;
-
-    public CommandHelloWorld(String name) {
-        super(HystrixCommandGroupKey.Factory.asKey("ExampleGroup"));
-        this.name = name;
-    }
-
-    @Override
-    protected String run() {
-        // a real example would do work like a network call here
-        return "Hello " + name + "!";
-    }
-}
-```
 [View Source](../blob/master/hystrix-examples/src/main/java/com/netflix/hystrix/examples/basic/CommandHelloWorld.java)
 
 This command could be used like this:
@@ -62,74 +49,35 @@ Example source code can be found in the [hystrix-examples](../tree/master/hystri
 
 ## Comandos básicos
 
-To checkout the source and build:
+Cuándo el mensaje del commit no es lo suficiente para describir el motivo y los cambios realizados se puede optar por agregar una descripción al commit.
+
+Usar el siguiente comando:
+```
+git commit -m ‘mensaje’ -m ‘descripcion’
+```
+
+
+Para listar los commits pendientes por subir:
 
 ```
-$ git clone git@github.com:Netflix/Hystrix.git
-$ cd Hystrix/
-$ ./gradlew build
+git log origin/develop..develop
+git log origin/master..HEAD
+
+Para listar los commits ya subidos:
+git log origin/develop
 ```
 
 <a name="bonus-track" />
 
 ## Bonus track
 
-To checkout the source and build:
+Si realizas cambios en la rama master y cambias de rama sin hacer commits heredas esos cambios pendientes de commitear.
+Si haces un commit en cualquiera de las ramas los cambios pendientes desaparecen de todas las ramas y el commit solo le pertenece a la rama en donde se realizó el commit.
+Veamos un ejemplo -->
+
+
 
 ```
-$ git clone git@github.com:Netflix/Hystrix.git
-$ cd Hystrix/
-$ ./gradlew build
-```
-
-To do a clean build:
-
-```
-$ ./gradlew clean build
-```
-
-A build should look like this:
-
-```
-$ ./gradlew build
-:hystrix-core:compileJava
-:hystrix-core:processResources UP-TO-DATE
-:hystrix-core:classes
-:hystrix-core:jar
-:hystrix-core:sourcesJar
-:hystrix-core:signArchives SKIPPED
-:hystrix-core:assemble
-:hystrix-core:licenseMain UP-TO-DATE
-:hystrix-core:licenseTest UP-TO-DATE
-:hystrix-core:compileTestJava
-:hystrix-core:processTestResources UP-TO-DATE
-:hystrix-core:testClasses
-:hystrix-core:test
-:hystrix-core:check
-:hystrix-core:build
-:hystrix-examples:compileJava
-:hystrix-examples:processResources UP-TO-DATE
-:hystrix-examples:classes
-:hystrix-examples:jar
-:hystrix-examples:sourcesJar
-:hystrix-examples:signArchives SKIPPED
-:hystrix-examples:assemble
-:hystrix-examples:licenseMain UP-TO-DATE
-:hystrix-examples:licenseTest UP-TO-DATE
-:hystrix-examples:compileTestJava
-:hystrix-examples:processTestResources UP-TO-DATE
-:hystrix-examples:testClasses
-:hystrix-examples:test
-:hystrix-examples:check
-:hystrix-examples:build
-
-BUILD SUCCESSFUL
-
-Total time: 30.758 secs
-```
-
-On a clean build you will see the unit tests be run and look something like this:
-
-```
-> Building > :hystrix-core:test > 147 tests completed
+> Fuente : https://github.com/erlang/otp/wiki/writing-good-commit-messages
+> Fuente : https://www.atlassian.com/git/tutorials
 ```
