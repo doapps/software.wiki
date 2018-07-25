@@ -1,3 +1,5 @@
+![Banner](http://www.devopstechlab.com/wp-content/uploads/2018/01/git-banner-1-1500x430.jpg)
+
 ## Contenidos
 1. <a href="#introduction">¿Por qué realizar commits?</a>
 2. <a href="#tips">Recomendaciones</a>
