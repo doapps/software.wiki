@@ -1,18 +1,3 @@
-﻿# Ciclo I
-
-## Contenidos
-**1. Buenas prácticas para el versionamiento del código**
-* <a href="#introduction">Buenas prácticas al realizar commits</a>
-* [Resolución de conflictos](#resolucion_de_conflictos)
-* <a href="#basic-commands">Comandos git para análisis y evaluación</a>
-* <a href="#bonus-track">Flujo de trabajo al usar git</a>
-
-**2. Buenas prácticas para el versionamiento del código**
-* <a href="#introduction">Revisión por pares</a>
-* <a href="#tips">Comentarios en el código</a>
-* <a href="#tips">Naming convention</a>
-
-## <a name="resolucion_de_conflictos"></a>Resolución de conflictos
 <img src="http://www.devopstechlab.com/wp-content/uploads/2018/01/git-banner-1-1500x430.jpg" width="100%">
 
 ### 1. git reset
