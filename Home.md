@@ -1,4 +1,4 @@
-<img height="150"  src="https://k62.kn3.net/8/E/0/1/D/C/14D.png">
+<img src="https://k62.kn3.net/8/E/0/1/D/C/14D.png" width="100%">
 
 ## MALLA CURRICULAR INGENIERÍA DE SOFTWARE 
 
