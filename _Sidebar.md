@@ -1,6 +1,12 @@
+### CICLO I
 * [Home](https://github.com/doapps/software/wiki)
 * [Buenas prácticas al realizar commits](https://github.com/doapps/software/wiki/Buenas-prácticas-al-realizar-commits)
 * [Resolución de conflictos](https://github.com/doapps/software/wiki/Resolución-de-conflictos)
 * [Comandos git para análisis y evaluación](#)
 * [Flujo de trabajo al usar git](#)
 * [Documentación y estándares](https://github.com/doapps/software/wiki/Documentaci%C3%B3n-y-est%C3%A1ndares)
+
+### CICLO II
+* [Home](https://github.com/doapps/software/wiki)
+* [Home](https://github.com/doapps/software/wiki)
+* [Home](https://github.com/doapps/software/wiki)
