@@ -32,8 +32,9 @@
 
 #### Competencias
 
-- Disciplina
-- Trabajo en equipo
+- Conocimiento de base teórica
+- Razonamiento cuantitativo
+- Uso de técnicas y herramientas
 
 #### Contenido
 
