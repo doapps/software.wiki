@@ -1,4 +1,4 @@
-![Banner](https://pasteboard.co/HzC2ABb.png)
+![Banner](https://cdn.pbrd.co/images/HzC2ABb.png)
 
 ## Contenidos
 
