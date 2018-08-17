@@ -7,6 +7,6 @@
 * [Documentación y estándares](https://github.com/doapps/software/wiki/Documentaci%C3%B3n-y-est%C3%A1ndares)
 
 ### CICLO II
-* [Home](https://github.com/doapps/software/wiki)
+* [Complejidad computacional](https://github.com/doapps/software/wiki/Complejidad-computacional)
 * [Home](https://github.com/doapps/software/wiki)
 * [Home](https://github.com/doapps/software/wiki)
