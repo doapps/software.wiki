@@ -1,4 +1,4 @@
-![Banner](http://www.devopstechlab.com/wp-content/uploads/2018/01/git-banner-1-1500x430.jpg)
+![Banner](https://pasteboard.co/HzC2ABb.png)
 
 ## Contenidos
 
