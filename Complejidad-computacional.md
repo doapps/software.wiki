@@ -105,22 +105,18 @@ n	|segs
 
 En la tabla se observa que hay una relación lineal entre n y el tiempo necesario para calcular (suma n):
 
-::: success
-tiempo(suma n) ≈ n * 0.00001
-:::
+    tiempo(suma n) ≈ n * 0.00001
 
 Las ecuaciones para calcular T(n) son
 
-::: success
-T(1)   = 1
+    T(1)   = 1
 
-T(n+1) = 1 + T(n)
-:::
+    T(n+1) = 1 + T(n)
 
 Demostración de que suma ∈ O(n) (es decir, es de coste lineal)
 
 Basta comprobar que T(n) = n cumple las ecuaciones del coste de la función suma.
-::: success
+
     T(1)   = 1       [por definición de T]
 
     T(n+1) = 1+T(n)  [por definición de T]
@@ -128,7 +124,6 @@ Basta comprobar que T(n) = n cumple las ecuaciones del coste de la función suma
            = 1+n     [por hipótesis de inducción]
        
            = n+1     [por álgebra]
-:::
 
 <a  name="conclusion" />
 
