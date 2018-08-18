@@ -82,13 +82,13 @@ Imaginemos que función suma(n) es la suma de los números de 1 hasta n.
 
 Por ejemplo, suma(5)  ==  15
 
-::: success
-suma :: Integer -> Integer
 
-suma 0 = 0
+  suma :: Integer -> Integer
 
-suma n = n + suma (n-1) 
-:::
+  suma 0 = 0
+
+  suma n = n + suma (n-1) 
+
 
 El tiempo necesario para calcular (suma n) para n en [1000,2000..8000] se recoge en la siguiente tabla
 
