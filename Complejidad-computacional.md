@@ -65,6 +65,7 @@ En concreto O(g) será una función que estima la tasa de crecimiento asociada a
 ---
 
 Los órdenes de complejidad más conocidos se presentan en la siguiente tabla:
+
 Orden |	Nombre
 ---|---
 O(1) |	constante
