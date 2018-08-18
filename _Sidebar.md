@@ -8,5 +8,5 @@
 
 ### CICLO II
 * [Complejidad computacional](https://github.com/doapps/software/wiki/Complejidad-computacional)
-* [Home](https://github.com/doapps/software/wiki)
+* [Arboles binarios](https://github.com/doapps/software/wiki/Arboles-binarios)
 * [Home](https://github.com/doapps/software/wiki)
