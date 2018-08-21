@@ -50,7 +50,7 @@ Guarda las modificaciones locales en temporal y vuelve el directorio de trabajo 
 ```bash
 git stash
 ```
-Si desea regresar a su rama, puede usar `git stash pop` o si desea aplicar los cambios `git stash apply` y para visualizar la lista de sus stash puede usar `git stash list`.
+Si no desea aplicar los cambios y regresar a los cambios de su ultimo commit puede usar `git stash pop` o si desea aplicar los cambios `git stash apply` y para visualizar la lista de sus stash puede usar `git stash list`.
 
 :point_right: Puedes obtener información de `git stash` a detalle [aquí](https://frontendlabs.io/940--la-importancia-del-comando-git-stash-en-un-proyecto)
 
