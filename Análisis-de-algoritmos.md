@@ -22,7 +22,7 @@ Ejercicio: https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8
 
 ## Objetivo
 
-Diseñar **buenos algoritmos** para solucionar determinados problemas.
+Diseñar **buenos algoritmos** (soluciones) para resolver determinados problemas.
 
 
 
