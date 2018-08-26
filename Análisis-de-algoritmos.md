@@ -3,10 +3,11 @@
 ## Contenidos
 
 1.  <a  href="#introduccion">Introducción</a>
-2.  <a  href="#eficiencia">Eficiencia algorítmica</a>
-3.  <a  href="#notacion">Notación 'Big Oh'</a>
-4.  <a  href="#ejemplos">Ejemplos</a>
-5.  <a  href="#conclusiones">Conclusiones</a>
+2.  <a  href="#objetivo">Objetivo</a>
+3.  <a  href="#eficiencia">Eficiencia algorítmica</a>
+4.  <a  href="#notacion">Notación 'Big Oh'</a>
+5.  <a  href="#ejemplos">Ejemplos</a>
+6.  <a  href="#conclusiones">Conclusiones</a>
 
 <a  name="introduction" />
 
@@ -16,3 +17,18 @@
 - Corolario: Un problema computacional puede ser resuelto por diversos (infinitos) algoritmos.
 
 Ejercicio: https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=74
+
+<a  name="objetivo" />
+
+## Objetivo
+
+Diseñar **buenos algoritmos** para solucionar determinados problemas.
+
+
+
+
+
+
+
+
+
