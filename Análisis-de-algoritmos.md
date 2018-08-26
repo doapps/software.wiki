@@ -15,4 +15,4 @@
 - Es un conjunto ordenado de instrucciones bien definidas, inámbiguas y finitas que permite resolver un determinado problema computacional.
 - Corolario: Un problema computacional puede ser resuelto por diversos (infinitos) algoritmos.
 
-https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=74
+Ejercicio: https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=74
