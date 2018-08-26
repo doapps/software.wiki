@@ -2,7 +2,16 @@
 
 ## Contenidos
 
-1.  <a  href="#Eficiencia">Eficiencia algorítmica</a>
-2.  <a  href="#Notacion">Notación 'Big Oh'</a>
-3.  <a  href="#Ejemplos">Ejemplos</a>
-4.  <a  href="#conclusiones">Conclusiones</a>
+1.  <a  href="#introduccion">Introducción</a>
+2.  <a  href="#eficiencia">Eficiencia algorítmica</a>
+3.  <a  href="#notacion">Notación 'Big Oh'</a>
+4.  <a  href="#ejemplos">Ejemplos</a>
+5.  <a  href="#conclusiones">Conclusiones</a>
+
+<a  name="introduction" />
+
+## ¿Que es un algoritmo?
+
+- Es un conjunto ordenado de instrucciones bien definidas, inámbiguas y finitas que permite resolver un determinado problema computacional.
+- Corolario: Un problema computacional puede ser resuelto por diversos (infinitos) algoritmos.
+- https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=74
