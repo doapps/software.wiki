@@ -2,7 +2,7 @@
 
 ## Contenidos
 
-1.  <a  href="#introduccion">Introducción</a>
+1.  <a  href="#introduccion">¿Qué es un algoritmo?</a>
 2.  <a  href="#objetivo">Objetivo</a>
 3.  <a  href="#eficiencia">Eficiencia algorítmica</a>
 4.  <a  href="#notacion">Notación 'Big Oh'</a>
@@ -24,9 +24,10 @@ Ejercicio: https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8
 
 Diseñar **buenos algoritmos** (soluciones) para resolver determinados problemas.
 
+**¿Cómo se mide un algoritmo?**
+Una manera objetiva de determinar que tan "bueno" es un algoritmo es por medio del número de **operaciones básicas** que este debe realizar para resolver un problema cuyo tamaño tiene una entrada (n).
 
-
-
+**¿Qué es una operación básica?**
 
 
 
