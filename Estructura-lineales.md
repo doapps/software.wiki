@@ -14,12 +14,25 @@ Es un tipo de datos estructurado que está formado de una colección finita y or
 
 <img src="https://i.imgur.com/eqwXgyw.png" width="100%"/>
 
+Para declarar un arreglo tiene que indicar su tipo, un nombre único y la cantidad de elementos que va a contener.
+
+Algunos ejemplos en Java y Kotlin:
+
+* **Java:**
+```java
+List<T> list = new ArrayList<T>();
+int[] array = new int[]{1, 2, 3, 4, 5, 6, 7, 8, 9, 0};
+```
+* **Kotlin:**
+```kotlin
+val array = arrayOf<T>()
+```
+
 **Arreglo multidimensionales:**
 
 Es un tipo de dato estructurado, que está compuesto por dimensiones. Para hacer referencia a cada componente del arreglo es necesario utilizar n índices, uno para cada dimensión. El término dimensión representa el número de índices utilizados para referirse a un elemento particular en el arreglo. Los arreglos de más de una dimensión se llaman arreglos multidimensionales.
 
 <img src="https://i.imgur.com/zHoRoMf.png" width="100%"/>
-
 
 ### Fuentes:
 * https://www.ecured.cu/Arreglos_(Informática)
