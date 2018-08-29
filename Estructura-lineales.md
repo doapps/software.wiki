@@ -1,4 +1,4 @@
-# Estructuras lineales
+
 <img src="https://i.imgur.com/1DnO5xZ.png" width="100%"/>
 
 Una estructura lineal de datos está conformada por ninguno, uno o varios elementos que tienen una relación de adyacencia ordenada donde existe un primer elemento, seguido de un segundo elemento y así sucesivamente hasta llegar al último.
@@ -20,12 +20,13 @@ Algunos ejemplos en Java y Kotlin:
 
 * **Java:**
 ```java
-List<T> list = new ArrayList<T>();
-int[] array = new int[]{1, 2, 3, 4, 5, 6, 7, 8, 9, 0};
+String[] arrayString = new String[5];
+int[] arrayInt = new int[]{1, 2, 3, 4, 5, 6, 7, 8, 9, 0};
 ```
 * **Kotlin:**
 ```kotlin
-val array = arrayOf<T>()
+val arrayString = arrayOfNulls<String>(size = 10)
+val arrayInt : IntArray = intArrayOf(1, 2, 3)
 ```
 
 **Arreglo multidimensionales:**
@@ -34,5 +35,41 @@ Es un tipo de dato estructurado, que está compuesto por dimensiones. Para hacer
 
 <img src="https://i.imgur.com/zHoRoMf.png" width="100%"/>
 
+Algunos ejemplos en Java y Kotlin:
+
+* **Java:**
+```java
+int[][] array = {{1, 2, 3}, {4, 5, 6}};
+```
+* **Kotlin:**
+```kotlin
+val matrix = arrayOf(intArrayOf(1, 2, 3), intArrayOf(4, 5, 6))
+```
+
+**¿Que diferencia ahi entre un arreglo y una lista?**
+
+Una lista es una estructura de datos que puede contener varios tipos de datos 
+mientras que un arreglo es una estructura de un unico tipo de dato.
+
+*  Una lista tiene un tamaño dinámico, mientras que el de un arreglo es definido en su creación.
+*   Una lista no puede contener datos primitivos, sólo Objetos.
+*   Una lista permite comprobar que los datos que se añaden a la colección son del tipo correcto en tiempo de compilación.
+*   El arreglo puede ser de varias dimensiones, la lista es unidimensional.
+
+Algunos ejemplos en Java y Kotlin:
+
+* **Java:**
+```java
+List<Object> list = new ArrayList<>();  
+list.add("Jorge");  
+list.add(true");
+list.add(3);
+```
+* **Kotlin:**
+```kotlin
+val array = arrayListOf("Jorge", true, 3)
+```
+
 ### Fuentes:
 * https://www.ecured.cu/Arreglos_(Informática)
+* https://es.stackoverflow.com/questions/47520/que-diferencia-y-beneficio-tiene-un-array-contra-el-listarray
