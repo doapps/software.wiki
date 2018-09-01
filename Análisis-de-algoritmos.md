@@ -25,6 +25,7 @@ Ejercicio: https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8
 Diseñar **buenos algoritmos** (soluciones) para resolver determinados problemas.
 
 **¿Cómo se mide un algoritmo?**
+
 Una manera objetiva de determinar que tan "bueno" es un algoritmo es por medio del número de **operaciones básicas** que este debe realizar para resolver un problema cuyo tamaño tiene una entrada (n).
 
 **¿Qué es una operación básica?**
