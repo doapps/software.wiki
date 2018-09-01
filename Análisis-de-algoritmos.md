@@ -3,11 +3,10 @@
 ## Contenidos
 
 1.  <a  href="#introduccion">¿Qué es un algoritmo?</a>
-2.  <a  href="#objetivo">Objetivo</a>
-3.  <a  href="#eficiencia">Eficiencia algorítmica</a>
-4.  <a  href="#notacion">Notación 'Big Oh'</a>
-5.  <a  href="#ejemplos">Ejemplos</a>
-6.  <a  href="#conclusiones">Conclusiones</a>
+2.  <a  href="#eficiencia">Eficiencia algorítmica</a>
+3.  <a  href="#notacion">Notación 'Big Oh'</a>
+4.  <a  href="#ejemplos">Ejemplos</a>
+5.  <a  href="#conclusiones">Conclusiones</a>
 
 <a  name="introduction" />
 
@@ -16,9 +15,9 @@
 - Es un conjunto ordenado de instrucciones bien definidas, inámbiguas y finitas que permite resolver un determinado problema computacional.
 - Corolario: Un problema computacional puede ser resuelto por diversos (infinitos) algoritmos.
 
-Ejercicio: https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=74
+Ejercicio: Select sort (Ordenamiento por selección)
 
-<a  name="objetivo" />
+<a  name="eficiencia" />
 
 ## Objetivo
 
@@ -34,7 +33,7 @@ Es cualquier operación que tenga que hacer el computador.
 
 **Ejemplo:** Una asignación, una suma, una lectura, etc.
 
-<a  name="objetivo" />
+<a  name="notacion" />
 
 ## Notación 'Big Oh'
 
@@ -44,9 +43,18 @@ Es cualquier operación que tenga que hacer el computador.
 - Realizar un análisis asintótico (enfocarse en valores grandes de n).
 - No prestar atención a términos constantes o de orden menor.
 
+Ejemplo: Bubble sort (Ordenamiento por burbuja)
 
+<a  name="ejemplos" />
 
+## Ejemplos
 
+**Ejemplo 1**
+
+Analizaremos la complejidad de un For básico:
+
+    for(i=0; i<n; i++){
+    }
 
 
 
