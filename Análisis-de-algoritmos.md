@@ -34,6 +34,9 @@ Es cualquier operación que tenga que hacer el computador.
 
 **Ejemplo:** Una asignación, una suma, una lectura, etc.
 
+<a  name="objetivo" />
 
+## Notación 'Big Oh'
 
+<img src="http://i2.wp.com/www.enrique7mc.com/wp-content/uploads/2016/07/big-o.png" width="400">
 
