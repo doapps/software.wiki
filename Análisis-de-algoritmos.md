@@ -38,5 +38,16 @@ Es cualquier operación que tenga que hacer el computador.
 
 ## Notación 'Big Oh'
 
-<img src="http://i2.wp.com/www.enrique7mc.com/wp-content/uploads/2016/07/big-o.png" width="400">
+<img src="https://2.bp.blogspot.com/-lwiXSsJzeVc/WGJrqpNp_QI/AAAAAAAAO10/uBdjjqCnzXsw_MQ_TALjZieaPSi2dZu_gCLcB/s1600/computability-tractable-intractable-and-noncomputable-function-9-638.jpeg" width="400">
+
+- Considerar el peor escenario
+- Realizar un análisis asintótico (enfocarse en valores grandes de n).
+- No prestar atención a términos constantes o de orden menor.
+
+
+
+
+
+
+
 
