@@ -30,6 +30,8 @@ Una manera objetiva de determinar que tan "bueno" es un algoritmo es por medio d
 
 **¿Qué es una operación básica?**
 
+Es cualquier operación que tenga que hacer el computador.
+**Ejemplo:** Una asignación, una suma, una lectura, etc.
 
 
 
