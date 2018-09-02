@@ -19,7 +19,7 @@ Ejercicio: Select sort (Ordenamiento por selección)
 
 <a  name="eficiencia" />
 
-## Objetivo
+## Eficiencia algoritmica
 
 Diseñar **buenos algoritmos** (soluciones) para resolver determinados problemas.
 
@@ -51,8 +51,6 @@ Ejemplo: Bubble sort (Ordenamiento por burbuja)
 
 **Ejemplo 1**
 
-Analizaremos la complejidad de un For básico:
-
     for(i=0; i<n; i++){
     }
 
@@ -61,7 +59,9 @@ Las operaciones básicas son:
 - n+1 comparaciones
 - n incrementos
 
-
+    1+n+1+n = 2n+2
+    Complejidad del for básico: 2n+2
+    Orden: O(n)
 
 
 
