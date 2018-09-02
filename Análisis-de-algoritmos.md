@@ -43,7 +43,7 @@ Es cualquier operación que tenga que hacer el computador.
 - Realizar un análisis asintótico (enfocarse en valores grandes de n).
 - No prestar atención a términos constantes o de orden menor.
 
-Ejemplo: Bubble sort (Ordenamiento por burbuja)
+**Ejemplo:** Bubble sort (Ordenamiento por burbuja)
 
 <a  name="ejemplos" />
 
@@ -51,13 +51,13 @@ Ejemplo: Bubble sort (Ordenamiento por burbuja)
 
 **Ejemplo 1**
 
-    for(i=0; i<n; i++){
+    for(int i=0; i<n; i++){
     }
 
 Las operaciones básicas son:
-- 1 asignación
-- n+1 comparaciones
-- n incrementos
+- 1 -> asignación
+- n+1 -> comparaciones
+- n -> incrementos
 
     1 + n + 1 + n   = 2n + 2
 
@@ -65,3 +65,23 @@ Las operaciones básicas son:
 
     **Orden:** O(n)
 
+**Ejemplo 2**
+
+    int c = 0;
+    for(int i=0; i<n; i++){
+      for(int k=0; k<n; k++){
+      c++;
+      } 
+    }
+
+Las operaciones básicas son:
+- 1 -> asignación
+- 2n+2 -> 1er. for
+- n(2n+2) -> 2do. for
+- 1*n*n -> incremento
+
+    1 + 2n + 2 + n(2n + 2) + 1*n*n   = 3n^2 + 4n + 3
+
+    **Complejidad:** 3n^2 + 4n + 3
+
+    **Orden:** O(n^2)
