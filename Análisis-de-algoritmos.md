@@ -6,7 +6,8 @@
 2.  <a  href="#eficiencia">Eficiencia algorítmica</a>
 3.  <a  href="#notacion">Notación 'Big Oh'</a>
 4.  <a  href="#ejemplos">Ejemplos</a>
-5.  <a  href="#conclusiones">Conclusiones</a>
+5.  <a  href="#comparacion">Comparación de eficiencias</a>
+6.  <a  href="#conclusiones">Conclusiones</a>
 
 <a  name="introduction" />
 
@@ -80,8 +81,59 @@ Las operaciones básicas son:
 - n(2n+2) -> 2do. for
 - 1*n*n -> incremento
 
-    1 + 2n + 2 + n(2n + 2) + 1*n*n   = 3n^2 + 4n + 3
+    1 + 2n + 2 + n(2n + 2) + 1 * n * n   = 3n^2 + 4n + 3
 
     **Complejidad:** 3n^2 + 4n + 3
 
     **Orden:** O(n^2)
+
+**Ejemplo 3**
+
+    int 1 = 1;
+    while(i<n){
+      i= i * 2;
+    }
+
+Las operaciones básicas son:
+- 1 -> asignación
+- log2(n)+1 -> comparaciones
+- log2(n) -> multiplicaciones
+
+    1 + log2(n)+1 + log2(n)  = 2 + 2log2(n)
+
+    **Complejidad:** 2 + 2log2(n)
+
+    **Orden:** O(log(n))
+
+
+<a  name="comparación" />
+
+## Comparación de eficiencias
+
+<img src="https://slideplayer.com/slide/1473419/4/images/2/Order-of-Magnitude+Analysis+and+Big+O+Notation.jpg" width="400">
+
+**Ejercicio:**
+
+[ACM 138] (https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=74)
+
+
+<a  name="conclusiones" />
+
+## Conclusiones
+- Un determinado problema computacional puede ser resuelto por infinitos algoritmos, pero por lo general no siempre dichas soluciones son las más eficientes. 
+- El análisis de algoritmos busca medir cuán eficiente es una solución en términos de cantidad de operaciones básicas que realiza el computador (a mayor cantidad de operaciones básicas el algoritmo es más malo, y a menor cantidad es más bueno).
+- La notación "Big Oh" nos permite estandarizar la forma de definir orden de complejidad de un algoritmo en base al tamaño del problema.
+- Una buena forma de practicar es revisar código escrito por nosotros mismos y preguntarse si se puede hacer mejor.
+
+
+
+
+## Fuentes
+- [Análisis de complejidad](https://www.cs.us.es/~jalonso/cursos/i1m/temas/tema-28.html#definici%C3%B3n-de-og)
+- [Complejidad de problemas](https://pjflores1987.wordpress.com/2012/06/20/complejidad-computacional/)
+
+
+
+
+
+
