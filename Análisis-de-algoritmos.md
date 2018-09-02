@@ -56,6 +56,12 @@ Analizaremos la complejidad de un For básico:
     for(i=0; i<n; i++){
     }
 
+Las operaciones básicas son:
+- 1 asignación
+- n+1 comparaciones
+- n incrementos
+
+
 
 
 
