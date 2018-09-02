@@ -60,6 +60,7 @@ Las operaciones básicas son:
 - n incrementos
 
     1+n+1+n = 2n+2
+
     Complejidad del for básico: 2n+2
     Orden: O(n)
 
