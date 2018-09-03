@@ -106,7 +106,7 @@ Las operaciones básicas son:
     **Orden:** O(log(n))
 
 
-<a  name="comparación" />
+<a  name="comparacion" />
 
 ## Comparación de eficiencias
 
