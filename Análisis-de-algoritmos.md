@@ -129,8 +129,10 @@ Las operaciones básicas son:
 
 
 ## Fuentes
-- [Análisis de complejidad](https://www.cs.us.es/~jalonso/cursos/i1m/temas/tema-28.html#definici%C3%B3n-de-og)
-- [Complejidad de problemas](https://pjflores1987.wordpress.com/2012/06/20/complejidad-computacional/)
+- [Notación Big O](https://medium.com/laboratoria-how-to/notaci%C3%B3n-big-o-fe5bc9fb0e2a)
+- [Análisis de complejidad](http://cooervo.github.io/Algorithms-DataStructures-BigONotation/big-O-notation.html)
+- [Select sort](https://stackoverflow.com/questions/15799034/insertion-sort-vs-selection-sort)
+- [Ejemplos](https://www.youtube.com/watch?v=-OMysIB8FfY&t=509s)
 
 
 
