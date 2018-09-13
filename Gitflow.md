@@ -1,4 +1,3 @@
-# Gitflow
 <p align="center">
   <img src="http://mkkr.biz/wp-content/uploads/git-busy-coding-or-git-busy-dying-sureshs-site-git-flow-diagram.png">
 </p>
