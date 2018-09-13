@@ -1,5 +1,5 @@
 **Una producción especial del Team DoApps**  
-[Leo](https://twitter.com/#!/doapps) | 
+[Leo](https://github.com/leandro1995) | 
 [Eduardo](https://twitter.com/#!/doapps) | 
 [Lindley](http://doapps.me) | 
 [William](http://doapps.me) | 
