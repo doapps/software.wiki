@@ -1,14 +1,15 @@
 
+
 <img src="https://i.imgur.com/1DnO5xZ.png" width="100%"/>
 
 Una estructura lineal de datos está conformada por ninguno, uno o varios elementos que tienen una relación de adyacencia ordenada donde existe un primer elemento, seguido de un segundo elemento y así sucesivamente hasta llegar al último.
 
-Se caracterizan porque sus elementos están en secuencia, relacionados en forma lineal, uno luego del otro. Cada elemento de la estructura puede estar comformado por uno o varios sub-elementos o campos que pueden pertenecer a cualquier tipo de dato.
+ Cada elemento de la estructura puede estar conformado por uno o varios sub-elementos o campos que pueden pertenecer a cualquier tipo de dato.
 
 ### Arreglos:
 Un arreglo puede definirse como un grupo o una colección finita, homogénea y ordenada de elementos. Los arreglos pueden ser de los siguientes tipos:
 
-**Arreglo unidimencional:**
+**Arreglo unidimensional:**
 
 Es un tipo de datos estructurado que está formado de una colección finita y ordenada de datos del mismo tipo. Es la estructura natural para modelar listas de elementos iguales. Están formados por un conjunto de elementos de un mismo tipo de datos que se almacenan bajo un mismo nombre, y se diferencian por la posición que tiene cada elemento dentro del arreglo de datos.
 
@@ -46,7 +47,7 @@ int[][] array = {{1, 2, 3}, {4, 5, 6}};
 val matrix = arrayOf(intArrayOf(1, 2, 3), intArrayOf(4, 5, 6))
 ```
 
-**¿Que diferencia ahi entre un arreglo y una lista?**
+**¿Que diferencia hay entre un arreglo y una lista?**
 
 Una lista es una estructura de datos que puede contener varios tipos de datos 
 mientras que un arreglo es una estructura de un unico tipo de dato.
@@ -69,7 +70,26 @@ list.add(3);
 ```kotlin
 val array = arrayListOf("Jorge", true, 3)
 ```
+**Diccionarios:**
+
+Un diccionario puede ser visto como una colección de **llaves**, cada una de las cuales tiene asociada un **valor**. Las llaves no están ordenadas y no hay llaves repetidas. La única manera de acceder a un valor es a través de su llave.
+
+Algunos ejemplos en Java y Kotlin:
+
+* **Java:**
+```java
+HashMap<Object, Object> hashMap = new HashMap<>();
+hashMap.put(1, "Gabriela");
+hashMap.put(2, true);
+hashMap.put(3, 'F');
+```
+* **Kotlin:**
+
+```kotlin
+val map: HashMap<Int, String> = hashMapOf(1 to "x", 2 to "y", -1 to "zz")
+   ```
 
 ### Fuentes:
 * https://www.ecured.cu/Arreglos_(Informática)
 * https://es.stackoverflow.com/questions/47520/que-diferencia-y-beneficio-tiene-un-array-contra-el-listarray
+* https://www.fing.edu.uy/inco/cursos/fpr/wiki/index.php/Diccionarios
