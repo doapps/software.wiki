@@ -54,4 +54,16 @@ Si no desea aplicar los cambios y regresar a los cambios de su ultimo commit pue
 
 :point_right: Puedes obtener información de `git stash` a detalle [aquí](https://frontendlabs.io/940--la-importancia-del-comando-git-stash-en-un-proyecto)
 
+**Para eliminar ramas**
+ - Locales
+ ```bash
+git branch -d feature/branch_name
+```
+ - Remotas
+ ```bash
+git push origin --delete feature/branch_name
+```
+git branch --delete feature/maquetado [local]
+git push --delete origin develop [remota]
+
 ### :rocket: Encuentra [aquí](https://drive.google.com/open?id=1FfxCgmx0-emY7NTJFafwX2LP9OYY__85) la PPT de la presentación. 
