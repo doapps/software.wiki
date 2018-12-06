@@ -6,3 +6,4 @@
 [David](https://github.com/DavidBarbaran) | 
 [Jonathan](http://doapps.me) |
 [Arturo](http://doapps.me) | 
+[Nicolas](http://doapps.me) | 
