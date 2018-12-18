@@ -1,11 +1,8 @@
 ## Guía sobre DigitalOcean
 ### Indice
-1. Capitulo 1 - Crear un droplet en DigitalOcean
-1.1 Pre-requisitos 
+1. Capitulo 1 - Crear un droplet en DigitalOcean 
 2. Capitulo 2 - Configuración inicial de Ubuntu 18.04 x64
-2.1. Pre-requisitos
 3. Capitulo 3 -
-3.1 Pre-requisitos
 
 ## Capitulo 1 - Crear un droplet en DigitalOcean
 ### Pre-requisitos
