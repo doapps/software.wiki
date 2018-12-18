@@ -7,3 +7,4 @@
 [Jonathan](http://doapps.me) |
 [Arturo](http://doapps.me) | 
 [Nicolas](http://doapps.me) | 
+[Joshua](https://github.com/joshuanr5)
