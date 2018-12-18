@@ -12,4 +12,5 @@
 * [Análisis de algoritmos](https://github.com/doapps/software/wiki/An%C3%A1lisis-de-algoritmos)
 * [Arboles binarios](https://github.com/doapps/software/wiki/Arboles-binarios)
 * [Estructuras lineales](https://github.com/doapps/software/wiki/Estructura-lineales)
+* [Listas Enlazadas](https://github.com/doapps/software/wiki/Listas-Enlazadas)
 * [Home](https://github.com/doapps/software/wiki)
