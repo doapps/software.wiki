@@ -18,3 +18,6 @@ Una vez ya ingresado en DO le aparecerá el [dashboard](https://cloud.digitaloce
 - En la sección **Choose a datacenter region** elegir la region mas cercana.
 - En la sección **Finalize and create** escribir el nombre de su droplet.
 - Para finalizar darle click en **create**.
+
+### Siguientes pasos
+Al final de este capítulo, usted ya cuenta con un droplet con Ubuntu 18.04 x64 en la cual podra configurar e instalar lo que usted desee. Les dejamos el siguiente capítulo [Configuració incial para Ubuntu 18.04 x64](https://github.com/doapps/software/wiki/gu%C3%ADa-sobre-digitalocean-capitulo-2) para seguien aprendiendo o siempre puede visitar a la [página del contenido](https://github.com/doapps/software/wiki/gu%C3%ADa-sobre-digitalocean).
