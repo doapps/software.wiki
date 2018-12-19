@@ -16,4 +16,4 @@
 * [Home](https://github.com/doapps/software/wiki)
 
 ### Manuales
-* [Guía sobre DigitalOcean](https://github.com/doapps/software/wiki/guia-digitalocean)
+* [Guía sobre DigitalOcean](https://github.com/doapps/software/wiki/gu%C3%ADa-sobre-digitalocean)
