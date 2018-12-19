@@ -1,4 +1,4 @@
-## Capitulo 1 - Crear un droplet en DigitalOcean
+## Crear un droplet en DigitalOcean
 ### Pre-requisitos
 - Tener una cuenta en DigitalOcean. Si no cuenta con una cuenta registrarse en [Registrarse - DigitalOcean](https://cloud.digitalocean.com/registrations/new)
 
