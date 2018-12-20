@@ -1,4 +1,4 @@
-## Configurar llaves SSH en Ubuntu 18.04
+## Configurar claves SSH en Ubuntu 18.04
 ### Pre-requisitos
 ### Paso 1: Crear el par de claves RSA
 ### Paso 2: Copiar la clave pública en el servidor Ubuntu
