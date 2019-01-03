@@ -10,9 +10,11 @@
 ### CICLO II
 * [Complejidad computacional](https://github.com/doapps/software/wiki/Complejidad-computacional)
 * [Análisis de algoritmos](https://github.com/doapps/software/wiki/An%C3%A1lisis-de-algoritmos)
-* [Arboles binarios](https://github.com/doapps/software/wiki/Arboles-binarios)
+* [Programación orientada a objetos y recursividad](https://github.com/doapps/software/wiki/An%C3%A1lisis-de-algoritmos)
 * [Estructuras lineales](https://github.com/doapps/software/wiki/Estructura-lineales)
 * [Listas Enlazadas](https://github.com/doapps/software/wiki/Listas-Enlazadas)
+* [Pilas y colas](https://github.com/doapps/software/wiki/Listas-Enlazadas)
+* [Arboles binarios](https://github.com/doapps/software/wiki/Arboles-binarios)
 * [Home](https://github.com/doapps/software/wiki)
 
 ### Manuales
