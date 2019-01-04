@@ -14,8 +14,8 @@ Usos de las pilas:
 
 **Notación postfija**
 
-<img src="https://ibb.co/gF7d9JB" width="400">
-<img src="https://ibb.co/Z8cJXzx" width="400">
+<img src="https://i.ibb.co/1JnMQTw/Screen-Shot-2019-01-04-at-11-38-16-AM.png" width="400">
+<img src="https://i.ibb.co/Fw8W34z/Screen-Shot-2019-01-04-at-11-38-41-AM.png" width="400">
 
 
 ----
