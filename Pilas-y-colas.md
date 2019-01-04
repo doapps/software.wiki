@@ -1,9 +1,9 @@
 
-----
-# ¿Qué son las pilas o Stack?
-Son estructura de datos lineales que funcionan bajo las filosofía LIFO(Last In - First Out)
+# ¿Qué es una pila o Stack?
+Son estructura de datos lineales que funcionan bajo la filosofía LIFO(Last In - First Out)
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Pila.svg/1200px-Pila.svg.png" width="400">
+
 
 Usos de las pilas:
 
@@ -48,37 +48,47 @@ Usos de las pilas:
             else:
                 return None
 ----
-# ¿Qué son las colas o Queue?
-Son estructura de datos lineales que funcionan bajo las filosofía LIFO(Last In - First Out)
+# ¿Qué es una cola o Queue?
+Son estructura de datos lineales que funcionan bajo la filosofía FIFO(First In - First Out)
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Pila.svg/1200px-Pila.svg.png" width="400">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Cola.svg/1200px-Cola.svg.png" width="400">
 
-> Markdown is a lightweight markup language, originally created by John Gruber and Aaron Swartz allowing people "to write using an easy-to-read, easy-to-write plain text format, then convert it to structurally valid XHTML (or HTML)".
 
-----
-## usage
-1. Write markdown text in this textarea.
-2. Click 'HTML Preview' button.
+Usos de las colas:
 
-----
-## markdown quick reference
-# headers
+* Gestionar la cola de atención en un banco
+* Gestionar la venta de tickets masivos
 
-*emphasis*
 
-**strong**
+## Operaciones
 
-* list
+* Encolar(PUSH)
+* Decolar(POP)
+* Está vacía
+* Está llena
 
->block quote
+## Implementación de la clase Pila en Python
 
-    code (4 spaces indent)
-[links](http://wikipedia.org)
+    class Cola(object):
+        def __init__(self):
+            self.items = []
 
-----
-## changelog
-* 17-Feb-2013 re-design
+        def encolar(self, element):
+            self.items.append(element)
 
-----
-## thanks
-* [markdown-js](https://github.com/evilstreak/markdown-js)
+        def decolar(self):
+            self.items.pop(0)
+    
+        def getLast(self):
+            size = len(self.items)
+            if (size > 0):
+                return self.items[size - 1]
+            else:
+                return None
+
+        def getFirst(self):
+            size = len(self.items)
+            if (size > 0):
+                return self.items[0]
+            else:
+                return None
