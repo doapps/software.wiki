@@ -14,7 +14,7 @@
 * [Estructuras lineales](https://github.com/doapps/software/wiki/Estructura-lineales)
 * [Listas Enlazadas](https://github.com/doapps/software/wiki/Listas-Enlazadas)
 * [Pilas y colas](https://github.com/doapps/software/wiki/Pilas-y-colas)
-* [Arboles binarios](https://github.com/doapps/software/wiki/Arboles-binarios)
+* [Arboles](https://github.com/doapps/software/wiki/Arboles)
 * [Home](https://github.com/doapps/software/wiki)
 
 ### Manuales
