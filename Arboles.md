@@ -71,3 +71,42 @@ El algoritmo funciona de la siguiente manera:
 Resultado del recorrido: G - L - H - D - E - B - I - K - J - F - C - A
 
 ## Arboles binarios de búsqueda
+Un árbol binario de búsqueda es aquel árbol binario que cuenta con las siguientes reglas:
+
+- El sub-árbol izquierdo de un nodo `N`, sus valores son menores que el valor de `N`.
+- El sub-árbol derecho de un nodo `N`, sus valores son mayores que el valor de `N`.
+
+<img src="https://i.ibb.co/gdGk20P/Screen-Shot-2019-01-11-at-09-52-52.png" width="500" height="300">
+
+El árbol binario de búsqueda tiene como promedio a la hora de buscar de O(log2N), debido a que en cada paso elimina la mitad de los posibles resultados.
+
+**Ejemplo:** Crear un árbol binario de búsqueda con los siguientes elementos: 45, 39, 56, 12, 34, 78, 32, 10.
+
+### Operaciones
+
+- Buscar
+- Insertar
+- Eliminar
+- Recorridos pre/in/pos - orden
+
+## Ultimas palabras
+Se ha visto de manera básica como son los conceptos de un árbol, y se analizó el árbol binario y el árbol binario de búsqueda, los cuales son altamente usados pero se pueden encontrar muchos tipos de arboles que nacen bajo estos conceptos como:
+
+- Arboles rojo-negro
+- Arboles AVL
+- Arboles B
+
+Estos arboles cuentan con características al igual que el árbol binario de búsqueda, con el fin de optimizar algunas operaciones.
+
+## Aplicaciones
+
+- Los arboles son usados para implementar otro tipo de datos como: `hash tables`, `sets` y `maps`.
+- Los arboles rojo-negro, se usan para el `kernel scheduling`.
+- Los arboles B, se usan para almacenar estructura de arboles en los discos. Son usados para indexar grandes cantidades de datos.
+- Los arboles B, también son usado en las bases de datos.
+- Los arboles son usados en los sistemas de directorios de archivos.
+- Los arboles también son usados para la construcción de compiladores.
+
+## Referencias
+Reema Thareja. (2014). Data Structures Using C. 2nd Edition.
+
