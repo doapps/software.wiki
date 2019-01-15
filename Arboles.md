@@ -80,7 +80,7 @@ Un árbol binario de búsqueda es aquel árbol binario que cuenta con las siguie
 
 El árbol binario de búsqueda tiene como promedio a la hora de buscar de O(log2N), debido a que en cada paso elimina la mitad de los posibles resultados.
 
-**Ejemplo:** Crear un árbol binario de búsqueda con los siguientes elementos: 45, 39, 56, 12, 34, 78, 32, 10.
+**Ejemplo:** Crear un árbol binario de búsqueda con los siguientes elementos: 45, 39, 56, 12, 34, 78, 32, 10, 89, 54, 67, 81.
 
 ### Operaciones
 
