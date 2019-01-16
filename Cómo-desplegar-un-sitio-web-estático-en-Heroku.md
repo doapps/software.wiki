@@ -16,14 +16,14 @@ If you haven't already, log in to your Heroku account and follow the prompts to 
 Clone the repository
 Use Git to clone gestion-contratistas's source code to your local machine.
 
-$ heroku git:clone -a gestion-contratistas
-$ cd gestion-contratistas
+    $ heroku git:clone -a gestion-contratistas
+    $ cd gestion-contratistas
 Deploy your changes
 Make some changes to the code you just cloned and deploy them to Heroku using Git.
 
-$ git add .
-$ git commit -am "make it better"
-$ git push heroku master
+    $ git add .
+    $ git commit -am "make it better"
+    $ git push heroku master
 
 ## Pasos
 
