@@ -1,20 +1,31 @@
- ## Gist
+Dado que Heroku no alberga sitios web estáticos lo que podemos hacer es crear una aplicación PHP que cargue los archivos html.
 
-This is a quick tutorial explaining how to get a static website hosted on Heroku.
+## Requisitos
 
-**Why do this?**
+- Se recomienda tener los archivos html en la raíz del proyecto y probar previamente si todos los archivos css, js o assets están correctamente direccionados.
+- Se recomienda tener Heroku cli configurado para procesos de despliegue
+- Tener una carpeta con el proyecto.
 
-Heroku hosts *apps* on the internet, not static websites. To get it to run your static portfolio, personal blog, etc., you need to trick Heroku into thinking your website is a PHP app. This 6-step tutorial will teach you how.
+## Desployment en Heroku
+Install the Heroku CLI
+Download and install the Heroku CLI.
 
-## Basic Assumptions
+If you haven't already, log in to your Heroku account and follow the prompts to create a new SSH public key.
 
-- You want to deploy some straight-up HTML, CSS, JS, maybe a few images. Nothing fancy here.
-- You are in the root directory of your site (i.e. the directory that contains all subdirectories and files for the site)
-- The root directory contains a main HTML page, e.g. index.html
-- A [Heroku app](https://devcenter.heroku.com/articles/quickstart) and remote are set up and ready to go
+$ heroku login
+Clone the repository
+Use Git to clone gestion-contratistas's source code to your local machine.
 
+$ heroku git:clone -a gestion-contratistas
+$ cd gestion-contratistas
+Deploy your changes
+Make some changes to the code you just cloned and deploy them to Heroku using Git.
 
-## Steps
+$ git add .
+$ git commit -am "make it better"
+$ git push heroku master
+
+## Pasos
 
 1. Add a file called *composer.json* to the root directory by running `touch composer.json`
 2. Add a file called *index.php* to the root directory by running `touch index.php`
