@@ -19,4 +19,4 @@
 
 ### Manuales
 * [Guía sobre DigitalOcean](https://github.com/doapps/software/wiki/gu%C3%ADa-sobre-digitalocean)
-* [Cómo desplegar un sitio web estático en Heroku](https://github.com/doapps/software/wiki/gu%C3%ADa-sobre-digitalocean)
+* [Cómo desplegar un sitio web estático en Heroku](https://github.com/doapps/software/wiki/C%C3%B3mo-desplegar-un-sitio-web-est%C3%A1tico-en-Heroku)
