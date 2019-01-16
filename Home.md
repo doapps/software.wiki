@@ -57,6 +57,7 @@
 
 
 Fuentes:
-http://index-of.es/Miscellanous/Data%20Structures%20Using%20C,%202nd%20edition.pdf
+[Data Structures Using C. 2nd Edition.](http://index-of.es/Miscellanous/Data%20Structures%20Using%20C,%202nd%20edition.pdf)
+
 ---- 
 
