@@ -3,35 +3,33 @@ Dado que Heroku no alberga sitios web estáticos lo que podemos hacer es crear u
 ## Requisitos
 
 - Se recomienda tener los archivos html en la raíz del proyecto y probar previamente si todos los archivos css, js o assets están correctamente direccionados.
+- Se recomienda no tener un archivo index.html porque eventualmente se creará un archivo index.php
 - Se recomienda tener instalado **[Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli)** y configurado con sus credenciales
 - Tener una carpeta con el proyecto.
 
+
 ## Proceso de despliegue
-Install the Heroku CLI
-Download and install the Heroku CLI.
-
-If you haven't already, log in to your Heroku account and follow the prompts to create a new SSH public key.
-
+1. Agregar el archivo *composer.json* en la raíz del proyecto.
+2. Agregar el archivo *index.php* en la raíz del proyecto
+3. Identifica tu archivo principal el cual se lanzará al cargar la url, en este caso será *home.html*
+4. En el archivo *index.php*, agrega la siguiente línea: `<?php include_once("home.html"); ?>`
+5. En el archivo *composer.json*, agrega la siguiente línea: `{}`
+6. Ubícate dentro de la carpeta del proyecto
+7. Inicia sesión con tu cuenta de heroku usado el CLI con el siguiente comando.
     $ heroku login
-Clone the repository
-Use Git to clone gestion-contratistas's source code to your local machine.
+En caso no uses git en ese proyecto debes ejecutar el siguiente comando:
+    $ git init
+caso contrario omite esto.
 
-    $ heroku git:clone -a gestion-contratistas
-    $ cd gestion-contratistas
-Deploy your changes
-Make some changes to the code you just cloned and deploy them to Heroku using Git.
+8. Configuramos el repositorio remoto de heroku con el siguiente comando:
+    $ heroku git:remote -a app-name
+Debes reemplazar *app-name* por el nombre que heroku le haya asignado a tu proyecto.
 
+9. Ahora ejecuta el comando de git para agregar y empaquetar cambios.
     $ git add .
-    $ git commit -am "make it better"
+    $ git commit -m "new changes"
+
+10. Ahora subiremos los cambios a heroku y se realizará el despliegue automático:
     $ git push heroku master
+11. Visitamos la url proporcionada por Heroku y listo¡
 
-## Pasos
-
-1. Add a file called *composer.json* to the root directory by running `touch composer.json`
-2. Add a file called *index.php* to the root directory by running `touch index.php`
-3. Rename the homepage (e.g. index.html) to *home.html*
-4. In *index.php*, add the following line: `<?php include_once("home.html"); ?>`
-5. In *composer.json*, add the following line: `{}`
-6. Run `git push heroku master`
-
-Done! Visit your deployed single-page website, hosted by Heroku (as a fake PHP app ☺).
