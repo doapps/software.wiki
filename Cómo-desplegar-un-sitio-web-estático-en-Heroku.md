@@ -16,7 +16,7 @@ Dado que Heroku no alberga sitios web estáticos lo que podemos hacer es crear u
 5. En el archivo *composer.json*, agrega la siguiente línea: `{}`
 6. Ubícate dentro de la carpeta del proyecto
 7. Inicia sesión con tu cuenta de heroku usado el CLI con el siguiente comando.
-    $ heroku login
+      $ heroku login
 En caso no uses git en ese proyecto debes ejecutar el siguiente comando:
     $ git init
 caso contrario omite esto.
