@@ -22,6 +22,7 @@ En caso no uses git en ese proyecto debes ejecutar el siguiente comando:
 caso contrario omite esto.
 
 8. Configuramos el repositorio remoto de heroku con el siguiente comando:
+    
     $ heroku git:remote -a app-name
 Debes reemplazar *app-name* por el nombre que heroku le haya asignado a tu proyecto.
 
