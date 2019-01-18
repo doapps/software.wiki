@@ -17,12 +17,10 @@ Dado que Heroku no alberga sitios web estáticos lo que podemos hacer es crear u
 - Ubícate dentro de la carpeta del proyecto
 - Inicia sesión con tu cuenta de heroku usado el CLI con el siguiente comando.
 
-
-
       $ heroku login
 
 En caso no uses git en ese proyecto debes ejecutar el siguiente comando:
-`    $ git init`
+      $ git init
 caso contrario omite esto.
 
 - Configuramos el repositorio remoto de heroku con el siguiente comando:
