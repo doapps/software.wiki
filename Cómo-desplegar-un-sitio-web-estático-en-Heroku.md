@@ -3,10 +3,10 @@ Dado que Heroku no alberga sitios web estáticos lo que podemos hacer es crear u
 ## Requisitos
 
 - Se recomienda tener los archivos html en la raíz del proyecto y probar previamente si todos los archivos css, js o assets están correctamente direccionados.
-- Se recomienda tener Heroku cli configurado para procesos de despliegue
+- Se recomienda tener instalado **[Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli)** y configurado con sus credenciales
 - Tener una carpeta con el proyecto.
 
-## Desployment en Heroku
+## Proceso de despliegue
 Install the Heroku CLI
 Download and install the Heroku CLI.
 
