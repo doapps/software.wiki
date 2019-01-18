@@ -20,19 +20,25 @@ Dado que Heroku no alberga sitios web estáticos lo que podemos hacer es crear u
       $ heroku login
 
 En caso no uses git en ese proyecto debes ejecutar el siguiente comando:
+      
       $ git init
+
 caso contrario omite esto.
 
 - Configuramos el repositorio remoto de heroku con el siguiente comando:
     
-    $ heroku git:remote -a app-name
+      $ heroku git:remote -a app-name
+
 Debes reemplazar *app-name* por el nombre que heroku le haya asignado a tu proyecto.
 
 - Ahora ejecuta el comando de git para agregar y empaquetar cambios.
-    $ git add .
-    $ git commit -m "new changes"
+      
+      $ git add .
+      $ git commit -m "new changes"
 
 - Ahora subiremos los cambios a heroku y se realizará el despliegue automático:
-    $ git push heroku master
+      
+      $ git push heroku master
+
 - Visitamos la url proporcionada por Heroku y listo¡
 
