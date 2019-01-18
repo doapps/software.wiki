@@ -19,7 +19,7 @@ Dado que Heroku no alberga sitios web estáticos lo que podemos hacer es crear u
 
 
 
-    $ heroku login
+      $ heroku login
 
 En caso no uses git en ese proyecto debes ejecutar el siguiente comando:
 `    $ git init`
