@@ -67,14 +67,15 @@ Son grafos que tienen aristas dirigidas y no dirigidas.
 ## Matriz de adyacencia
 <img src="https://upload.wikimedia.org/wikipedia/commons/f/f9/Matriz_de_adyacencia.jpg" width="400">
 
+
 Una forma de implementar un grafo es haciendo uso de matrices bidimensionales.
 Si construimos la matriz de adyacencia podemos tener el grado de los vértices a manera sencilla.
 
 Problema:
-<img src="https://i.ibb.co/WP8jV4G/Screen-Shot-2019-01-17-at-4-01-15-PM.png" width="400">
+<img src="https://i.ibb.co/WP8jV4G/Screen-Shot-2019-01-17-at-4-01-15-PM.png" width="500">
 
 Solución:
-<img src="https://i.ibb.co/GpFMcVk/Screen-Shot-2019-01-17-at-4-01-56-PM.png" width="400">
+<img src="https://i.ibb.co/GpFMcVk/Screen-Shot-2019-01-17-at-4-01-56-PM.png" width="500">
 
 ## Lista de adyacencia
 <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Listas_de_adyacencia.jpg" width="400">
@@ -82,23 +83,49 @@ Es una representación más eficiente si hablamos de espacio.
 También nos permite listar las conexiones de vértices de manera directa.
 
 
-
-## Herramientas online
-
+## Herramientas online para practicar
 https://visualgo.net/el/graphds
+
+## Demo
+
+from vertice import Vertice
+class Grafo:
+    def __init__(self):
+        self.listaVertices = {}
+        self.numVertices = 0
+
+    def agregarVertice(self, clave):
+        self.numVertices = self.numVertices + 1
+        nuevoVertice = Vertice(clave)
+        self.listaVertices[clave] = nuevoVertice
+        return nuevoVertice
+
+    def obtenerVertice(self, n):
+        if n in self.listaVertices:
+            return self.listaVertices[n]
+        else:
+            return None
+
+    def __contains__(self, n):
+        return n in self.listaVertices
+
+    def agregarArista(self, de, a, costo=0):
+        if de not in self.listaVertices:
+            nuevoVertice = self.agregarVertice(de)
+        if a not in self.listaVertices:
+            nuevoVertice = self.agregarVertice(a)
+        self.listaVertices[de].agregarVecino(self.listaVertices[a], costo)
+
+    def obtenerVertices(self):
+        return self.listaVertices.keys()
+    
+    def __iter__(self):
+        return iter(self.listaVertices.values())
+
+Demo completo aquí:
+https://gist.github.com/jnolascob/d63e31da2ff65f1404ed1a507eabc0f1
 
 
 ## Fuentes
 http://interactivepython.org/runestone/static/pythoned/Graphs/Objetivos.html
-# por revisar
-http://interactivepython.org/runestone/static/pythoned/Graphs/Objetivos.html
-https://planetachatbot.com/encontrando-caminos-%C3%B3ptimos-con-grafos-en-python-b0f62df42e5c
-http://micaminomaster.com.co/grafo-algoritmo/todo-trabajar-grafos-python/
-http://micaminomaster.com.co/grafo-algoritmo/grafos-dinamicos-python/
-http://micaminomaster.com.co/grafo-algoritmo/dijkstra-floyd-warshall-python/
-http://eenube.com/index.php/matematicas/matematicas-discretas/98-transformar-datos-en-grafos-con-python
 http://index-of.es/Miscellanous/Data%20Structures%20Using%20C,%202nd%20edition.pdf
-https://dev.to/mxl/dijkstras-algorithm-in-python-algorithms-for-beginners-dkc
-# DEMO
-
-https://gist.github.com/jnolascob/d63e31da2ff65f1404ed1a507eabc0f1
