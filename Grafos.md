@@ -70,7 +70,8 @@ Solución:
 <img src="https://i.ibb.co/GpFMcVk/Screen-Shot-2019-01-17-at-4-01-56-PM.png" width="500">
 
 ## Lista de adyacencia
-<img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Listas_de_adyacencia.jpg" width="400">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Listas_de_adyacencia.jpg" width="500">
+
 Es una representación más eficiente si hablamos de espacio.
 También nos permite listar las conexiones de vértices de manera directa.
 
