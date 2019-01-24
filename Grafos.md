@@ -71,17 +71,17 @@ Una forma de implementar un grafo es haciendo uso de matrices bidimensionales.
 Si construimos la matriz de adyacencia podemos tener el grado de los vértices a manera sencilla.
 
 Problema:
-<img src="https://i.ibb.co/WP8jV4G/Screen-Shot-2019-01-17-at-4-01-15-PM.png" width="200">
+<img src="https://i.ibb.co/WP8jV4G/Screen-Shot-2019-01-17-at-4-01-15-PM.png" width="400">
 
 Solución:
-<img src="https://i.ibb.co/GpFMcVk/Screen-Shot-2019-01-17-at-4-01-56-PM.png" width="200">
+<img src="https://i.ibb.co/GpFMcVk/Screen-Shot-2019-01-17-at-4-01-56-PM.png" width="400">
 
 ## Lista de adyacencia
-
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Listas_de_adyacencia.jpg" width="400">
 Es una representación más eficiente si hablamos de espacio.
 También nos permite listar las conexiones de vértices de manera directa.
 
-https://upload.wikimedia.org/wikipedia/commons/6/6f/Listas_de_adyacencia.jpg
+
 
 ## Herramientas online
 
