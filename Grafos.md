@@ -129,3 +129,4 @@ https://gist.github.com/jnolascob/d63e31da2ff65f1404ed1a507eabc0f1
 ## Fuentes
 - http://interactivepython.org/runestone/static/pythoned/Graphs/Objetivos.html
 - http://index-of.es/Miscellanous/Data%20Structures%20Using%20C,%202nd%20edition.pdf
+- https://medium.com/@matematicasdiscretaslibro/cap%C3%ADtulo-11-teoria-de-grafos-3b00228dd81c
