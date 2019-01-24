@@ -1,6 +1,4 @@
-GRAFOS
-
-Imágen de referencia: https://labs.vmware.com/wp-content/uploads/2013/06/VMW-DGRM-CRITICALITY-PATTERNS-IN-DIRECTED-GRAPH-102.png
+<img src="https://labs.vmware.com/wp-content/uploads/2013/06/VMW-DGRM-CRITICALITY-PATTERNS-IN-DIRECTED-GRAPH-102.png" width="400">
 
 ## ¿Qué es? 
 Una estructura de datos abstracto.
