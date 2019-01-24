@@ -65,17 +65,16 @@ Son grafos que tienen aristas dirigidas y no dirigidas.
 
 
 ## Matriz de adyacencia
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f9/Matriz_de_adyacencia.jpg" width="400">
 
 Una forma de implementar un grafo es haciendo uso de matrices bidimensionales.
 Si construimos la matriz de adyacencia podemos tener el grado de los vértices a manera sencilla.
 
-Ejemplo: 
-https://upload.wikimedia.org/wikipedia/commons/f/f9/Matriz_de_adyacencia.jpg
+Problema:
+<img src="https://i.ibb.co/WP8jV4G/Screen-Shot-2019-01-17-at-4-01-15-PM.png" width="200">
 
-http://1.bp.blogspot.com/_GGEsIjhj-Ro/S--QDhMNeHI/AAAAAAAAADI/6t1bWnnBQq4/s1600/Matriz+Adyacentes.jpg
-
-https://i.ibb.co/WP8jV4G/Screen-Shot-2019-01-17-at-4-01-15-PM.png
-https://i.ibb.co/GpFMcVk/Screen-Shot-2019-01-17-at-4-01-56-PM.png
+Solución:
+<img src="https://i.ibb.co/GpFMcVk/Screen-Shot-2019-01-17-at-4-01-56-PM.png" width="200">
 
 ## Lista de adyacencia
 
