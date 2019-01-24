@@ -15,7 +15,7 @@
 * [Listas Enlazadas](https://github.com/doapps/software/wiki/Listas-Enlazadas)
 * [Pilas y colas](https://github.com/doapps/software/wiki/Pilas-y-colas)
 * [Árboles](https://github.com/doapps/software/wiki/Arboles)
-* [Grafos](https://github.com/doapps/software/wiki)
+* [Grafos](https://github.com/doapps/software/wiki/Grafos)
 
 ### Manuales
 * [Guía sobre DigitalOcean](https://github.com/doapps/software/wiki/gu%C3%ADa-sobre-digitalocean)
