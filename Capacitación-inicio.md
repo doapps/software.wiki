@@ -3,7 +3,7 @@
 ## CAPACITACIÓN PARA INGENIERÍA DE SOFTWARE
 ### Competencias
 - Git
-- Conceptos básicos deun programador
+- Conceptos básicos de un programador
 - Estructura de datos
 ### Contenido
 #### Git

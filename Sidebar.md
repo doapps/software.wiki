@@ -1,6 +1,7 @@
 ### Capacitación
 * [Inicio](https://github.com/doapps/software/wiki)
-* [Conceptos sobre git](https://github.com/doapps/software/wiki/Buenas-prácticas-al-realizar-commits)
+* [Git](https://github.com/doapps/software/wiki/capacitacion-git)
+* [Conceptos básicos de un programador]()
 ### Manuales
 
 ### Herramientas
