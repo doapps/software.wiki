@@ -1,1 +1,1 @@
-algoritmos into capacitacion
+algo 2
