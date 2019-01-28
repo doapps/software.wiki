@@ -1,63 +1,16 @@
-<img src="https://k62.kn3.net/8/E/0/1/D/C/14D.png" height="150">
+<img  src="https://k62.kn3.net/8/E/0/1/D/C/14D.png"  height="150">
 
-## MALLA CURRICULAR INGENIERÍA DE SOFTWARE 
+## Wiki
+La presente wiki creado y administrada por [DoApps](http://www.doapps.me/) se divide en tres secciones:
+* [Capacitación](https://github.com/doapps/software/wiki/Capacitación-inicio)
+* [Manuales](https://github.com/doapps/software/wiki/Manuales-inicio)
+* [Herramientas](https://github.com/doapps/software/wiki/Herramientas-inicio)
 
-### CICLO I
+### Capacitación
+En esta sección podrás ver los conceptos fundamentales acerca de la carrera de Ingeniería de Software, ¿curioso? [echa un ojo!!](https://github.com/doapps/software/wiki/Capacitación-inicio).
 
-#### Competencias
+### Manuales
+En esta sección se verán manuales acerca de procesos que se aplican seguido en el area de trabajo. Nuestros desarrolladores brindan estos manuales con el fin de mejorar los procesos tediosos y ayudar a que otros puedan dar solución a problemas comunes que les puedan pasar,  ¿curioso? [echa un ojo!!](https://github.com/doapps/software/wiki/Capacitación-inicio).
 
-- Disciplina
-- Trabajo en equipo
-
-#### Contenido
-
-1. Buenas prácticas para el versionamiento del código
-
-| Tema |
-| ------ |
-| Buenas prácticas al realizar commits |
-| Resolución de conflictos, git reset, git rebase, git stash, git fetch |
-| Comandos git para análisis y evaluación, git diff, git tag, git tree, git grep, git checkout |
-| Flujo de trabajo al usar git, git flow, github flow, .. |
-
-2. Documentación de código
-
-| Tema |
-| ------ |
-| Revisión por pares |
-| Comentarios en el código |
-| Naming convention |
-
-### CICLO I
-
-#### Competencias
-
-- Conocimiento de base teórica
-- Razonamiento cuantitativo
-- Uso de técnicas y herramientas
-
-#### Contenido
-
-1. Buenas prácticas para el versionamiento del código
-
-| Tema |
-| ------ |
-| Buenas prácticas al realizar commits |
-| Resolución de conflictos, git reset, git rebase, git stash, git fetch |
-| Comandos git para análisis y evaluación, git diff, git tag, git tree, git grep, git checkout |
-| Flujo de trabajo al usar git, git flow, github flow, .. |
-
-2. Documentación de código
-
-| Tema |
-| ------ |
-| Revisión por pares |
-| Comentarios en el código |
-| Naming convention |
-
-
-Fuentes:
-[Data Structures Using C. 2nd Edition.](http://index-of.es/Miscellanous/Data%20Structures%20Using%20C,%202nd%20edition.pdf)
-
----- 
-
+### Herramientas
+A lo largo del tiempo todo programador usa muchas librerías, algunas que siempre se usaran y otras que se olvidaran, pero siempre es bueno compartir las mejores librerías, como en este caso podrán ver una lista de las herramientas que mas usamos, [mas información aquí](https://github.com/doapps/software/wiki/Herramientas-inicio).

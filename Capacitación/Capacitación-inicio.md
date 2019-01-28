@@ -24,7 +24,7 @@ Para un buen entendimientos de los temas que se hablaran en esta sección de la 
 
 *  [Complejidad computacional](https://github.com/doapps/software/wiki/Complejidad-computacional)
 *  [Análisis de algoritmos](https://github.com/doapps/software/wiki/An%C3%A1lisis-de-algoritmos)
-*  [Programación orientada a objetos y recursividad](https://github.com/doapps/software/wiki/An%C3%A1lisis-de-algoritmos)
+*  [Programación orientada a objetos y recursividad](#)
 
 #### Estructura de datos
 El día a día de un desarrollador (sin importar del lenguaje) se basa en codificar gran cantidad de código en el cual hace uso de muchas estructuras de datos, conociendo sobre o ellas o no. Por eso es bueno tener una base clara de las diferentes y más conocidas estructuras de datos que existen.
