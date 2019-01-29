@@ -1,1 +1,0 @@
-sidebar into capacitacion
