@@ -1,5 +1,3 @@
-# Swifty-JSON
-
 ![SwiftyJSON](https://i2.wp.com/ashishkakkad.com/wp-content/uploads/2017/06/Swift-JSON-Encoding.jpg)
 
 ## Descripción
