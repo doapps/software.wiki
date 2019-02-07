@@ -1,6 +1,5 @@
 <img  src="https://k62.kn3.net/8/E/0/1/D/C/14D.png"  height="150">
 
-#### Conceptos básicos de un programador
 Para un buen entendimientos de los temas que se hablaran en esta sección de la Wiki de [DoApps](http://www.doapps.me/) le recomendamos tener como base estos siguientes temas:
 
 *  [Complejidad computacional](https://github.com/doapps/software/wiki/Complejidad-computacional)

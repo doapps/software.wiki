@@ -4,7 +4,7 @@
 * [Conceptos básicos de un programador](https://github.com/doapps/software/wiki/Conceptos-básicos-de-un-programador-inicio
 )
 * [Estructura de datos](https://github.com/doapps/software/wiki/Estructura-de-datos-inicio)
-* [Algoritmos de búsqueda](https://github.com/doapps/software/wiki/Algoritmos-de-b%C3%BAsqueda)
+* [Algoritmos](https://github.com/doapps/software/wiki/Algoritmos-inicio)
 ### Herramientas
 * [Inicio](https://github.com/doapps/software/wiki/Herramientas-inicio)
 * [Herramientas Android](https://github.com/doapps/software/wiki/Herramientas-Android-inicio)
