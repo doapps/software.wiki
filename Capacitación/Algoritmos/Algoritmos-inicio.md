@@ -3,3 +3,4 @@
 El mundo de la progamación esta rodeada de algoritmos, por ello es muy importante conocer los diferentes algoritmos que existen y ver que vuelve a un algoritmo óptimo y que no.
 
 * [Algoritmos de búsqueda](https://github.com/doapps/software/wiki/Algoritmos-de-b%C3%BAsqueda)
+* [Algoritmos de ordenamiento](https://github.com/doapps/software/wiki/Algoritmos-de-ordenamiento)
