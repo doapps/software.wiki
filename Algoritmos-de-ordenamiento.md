@@ -63,6 +63,7 @@ fun <T:Comparable<T>>selectionsort(items:MutableList<T>):MutableList<T>{
 + Peor de los casos : O (n2)
 
 >Es importante recordar que la notación, ya sea O, Ω o Θ, expresa el **crecimiento asintótico de una función**, no tiene nada que ver intrínsecamente con los algoritmos en sí mismo.
+Puedes encontrar mas información [aquí](https://stackoverflow.com/questions/1960424/what-is-the-difference-between-o-%ce%a9-and-%ce%98)
 
 ##  QuickSort
 
