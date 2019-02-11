@@ -108,7 +108,7 @@ Es un algoritmo de clasificación simple que construye la matriz final ordenada 
 Este metodo funciona de la siguiente manera, toma cada elemento del arreglo y lo compara
 con elementos que se encuentran en posiciones anteriores. Si resulta que el elemento con el que se está comparando es mayor que el elemento a ordenar, estos se intercambian de posición.
 Si por el contrario, resulta que el elemento con el que se está comparando es menor que el elemento a ordenar, se detiene el proceso de comparación pues, se encontró que el elemento ya está
-ordenado y se coloca en su posición. A continuación, ejemplo de una lista de 10 elementos.
+ordenado y se coloca en su posición.
 
 ```kotlin
 fun <T:Comparable<T>> insertionsort(items:MutableList<T>):List<T>{
