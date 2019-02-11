@@ -44,7 +44,6 @@ fun <T:Comparable<T>>selectionsort(items:MutableList<T>):MutableList<T>{
         return items  
     }  
     for (idx in 0..items.count()){  
-        interactor.onInteracting()  
         val array = items.subList(0,items.count()-idx)  
         val minItem = array.min()  
         val indexOfMinItem = array.indexOf(minItem)  
@@ -82,7 +81,6 @@ Es un algoritmo de clasificación eficiente  **O (N log N)** , que sirve como un
 
 ```kotlin
 fun <T:Comparable<T>>quicksort(items:List<T>):List<T>{  
-    interactor.onInteracting()  
     if (items.count() < 2){  
         return items  
     }  
