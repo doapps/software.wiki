@@ -53,9 +53,9 @@ Tu archivo **AndroidManifest** debería verse así:
   package="demo.android">  
 	<dist:module dist:instant="true" />  
 	<application
-		android:name=".MainApplication"
-		android:allowBackup="true"  
-		android:icon="@mipmap/ic_launcher"  
+	    android:name=".MainApplication"
+	    android:allowBackup="true"  
+	    android:icon="@mipmap/ic_launcher"  
 	    android:label="@string/app_name"  
 	    android:roundIcon="@mipmap/ic_launcher_round"
 	    android:supportsRtl="true"
