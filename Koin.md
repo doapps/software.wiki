@@ -5,6 +5,7 @@
 </p>
  
 
+## Descripción
 Koin es un framework de inyección de dependencia, segun el paradigma de inyección de dependencias señala que en lugar de que cada clase sea responsable de buscar sus dependencias, otra entidad será la encargada de proporcionarlas.
 
 ## Para que se uso
