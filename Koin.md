@@ -14,4 +14,5 @@ En el caso de Android según los principios **SOLID**, una Actividad, un present
 
 - :globe_with_meridians: [Pagina Web](https://insert-koin.io/)
 - :octocat: [Github](https://github.com/InsertKoinIO/koin)
-
+- :open_file_folder: [Documentación](https://insert-koin.io/docs/1.0/getting-started/introduction/)
+- :pushpin: [Ejemplos](https://github.com/Ekito/koin-samples)
