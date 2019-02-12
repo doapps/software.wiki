@@ -178,7 +178,8 @@ class HomeActivity : AppCompatActivity() {
 ### 7. Ejecutar tu aplicación
 
 :red_circle: Tu aplicación esta lista!
+
 Ejecuta tu app y mira la magia de **Koin** en tu proyecto!
 
 ### Autor: 
-:octocat: [David Barbarán](https://github.com/DavidBarbaran) | **Android Developer**
+### :octocat: [David Barbarán](https://github.com/DavidBarbaran) | **Android Developer**
