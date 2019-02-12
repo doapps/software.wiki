@@ -1,5 +1,4 @@
-
-<img src="https://cdn-images-1.medium.com/fit/t/1600/480/1*9WMrngtXLr6Wo3HfU-LUsw.jpeg" width="100%"/>
+<img src="https://i.imgur.com/Esvi1F5.png" width="100%"/>
 
 ## Descripción
 Koin es un framework de inyección de dependencia, según el paradigma de inyección de dependencias señala que en lugar de que cada clase sea responsable de buscar sus dependencias, otra entidad será la encargada de proporcionarlas.
