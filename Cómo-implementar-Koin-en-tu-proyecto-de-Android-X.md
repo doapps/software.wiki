@@ -6,7 +6,7 @@ Koin viene reemplazando a Dagger 2 como inyector de dependencia debido a su senc
 
 ### 1. Agregar las dependencias al Gradle:
 
-```groovy
+```css
 dependencies {
 	implementation 'org.koin:koin-androidx-scope:1.0.2'
 }
@@ -40,7 +40,7 @@ class MainApplication : Application() {
 
 Es importante que registres tu aplicación para que tu proyecto reconozca la aplicación que creaste como aplicación de inicialización, debes agregarlo con el atributo **name** en tu archivo **AndroidManifest**:
 
-```css
+```xml
 android:name=".MainApplication"
 ```
 
