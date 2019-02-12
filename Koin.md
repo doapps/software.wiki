@@ -1,7 +1,5 @@
 <p align="center">
-<kbd>
-<img src="https://insert-koin.io/assets/images/kotlin_pacman_white2.jpeg" width="450"/>
-</kbd>
+<img src="https://cdn-images-1.medium.com/max/1200/1*9WMrngtXLr6Wo3HfU-LUsw.jpeg" width="100%"/>
 </p>
  
 
