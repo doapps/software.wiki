@@ -3,7 +3,7 @@
 
 ## Bienvenido
 
-En esta sección encontraras una selección de las mejores bibliotecas de código abierto desarrollados para **Android** utilizando los idiomas Java y Kotlin. Estas bibliotecas serán de gran ayuda y de vital importancia al momento de desarrollar los aplicativos.
+En esta sección encontraras una selección de las mejores bibliotecas de código abierto desarrollados para **Android** utilizando los lenguajes Java y Kotlin. Estas bibliotecas serán de gran ayuda y de vital importancia al momento de desarrollar los aplicativos.
 
 ## Bibliotecas
 
