@@ -7,5 +7,7 @@ En esta sección encontraras una selección de las mejores bibliotecas de códig
 
 ## Bibliotecas
 
-* [Retrofit](http://square.github.io/retrofit/)
 * [Koin](https://github.com/doapps/software/wiki/Koin)
+* [Retrofit](http://square.github.io/retrofit/)
+* [Gson](https://github.com/google/gson)
+* [Lottie](https://airbnb.design/lottie/)
