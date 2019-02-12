@@ -8,4 +8,4 @@ En esta sección encontraras una selección de las mejores bibliotecas de códig
 ## Bibliotecas
 
 * [Retrofit](http://square.github.io/retrofit/)
-* [Koin](https://insert-koin.io/)
+* [Koin](https://github.com/doapps/software/wiki/Koin)
