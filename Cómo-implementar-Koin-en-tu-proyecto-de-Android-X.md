@@ -37,7 +37,7 @@ class MainApplication : Application() {
 ```
 
 
-### 3. Refistrar tu aplicación en el archivo AndroidManifest:
+### 3. Registrar tu aplicación en el archivo AndroidManifest:
 
 Es importante que registres tu aplicación para que tu proyecto reconozca la aplicación que creaste como aplicación de inicialización, debes agregarlo con el atributo **name** en tu archivo **AndroidManifest**:
 
