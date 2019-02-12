@@ -10,6 +10,8 @@ En el caso de Android según los principios **SOLID**, una Actividad, un present
 
 **Koin** se utilizo con este fín, ya que esta biblioteca se encargue de ello, obteniendo así una mejor calidad de código y cumpliendo el primero y el quinto de los principios **SOLID**.
 
+#### Puedes encontrar una guía de cómo implementar ***Koin*** en tu proyecto [aquí](https://github.com/doapps/software/wiki/C%C3%B3mo-implementar-Koin-en-tu-proyecto-de-Android-X).
+
 ## Sitios oficiales
 
 - :globe_with_meridians: [Pagina Web](https://insert-koin.io/)
