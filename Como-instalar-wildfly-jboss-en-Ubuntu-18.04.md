@@ -1,4 +1,4 @@
-¿Qué es Wildfly(JBoss)?
+# ¿Qué es Wildfly(JBoss)?
 Wildfly antes conocido como JBoss es un potente servidor de aplicaciones Java open source desarrollado por RedHat. Tiene soporte para:
 - Servlet 3.0
 - JSF
@@ -11,9 +11,9 @@ Wildfly antes conocido como JBoss es un potente servidor de aplicaciones Java op
 
 Más documentación aquí: https://docs.jboss.org/author/display/AS71/Documentation
 
-Instalación:
+# Instalación:
 
-1. Instalar Java
+## Instalar Java
 Verificar si ya lo tienes instalado con el siguiente comando
 
 `java --version`
@@ -21,3 +21,4 @@ Verificar si ya lo tienes instalado con el siguiente comando
 Caso contrario instalarlo con el siguiente comando:
 
 `sudo apt-get install default-jdk -y`
+
