@@ -13,7 +13,7 @@ Más documentación aquí: https://docs.jboss.org/author/display/AS71/Documentat
 
 # Instalación:
 
-## Instalar Java
+### Instalar Java
 Verificar si ya lo tienes instalado con el siguiente comando
 
 `java --version`
@@ -22,3 +22,53 @@ Caso contrario instalarlo con el siguiente comando:
 
 `sudo apt-get install default-jdk -y`
 
+### Instalar Wildfly
+
+Primero ubicarse en la carpeta *opt*
+
+`cd /opt`
+
+Luego procedemos a descargar la última versión de Wildfly
+
+`wget http://download.jboss.org/wildfly/14.0.1.Final/wildfly-14.0.1.Final.tar.gz`
+
+Descomprimimos el archivo descargado
+
+`tar -xvzf wildfly-14.0.1.Final.tar.gz`
+
+y lo movemos a una carpeta nueva llamada *wildfly*
+
+`sudo mv wildfly-14.0.1.Final wildfly`
+
+### Crear usuario de acceso
+
+Para ingresar a la consola de administración de wildfly necesitaremos un usuario, usar este comando para crear dicho usuario:
+
+`sudo /opt/wildfly/bin/add-user.sh`
+
+Selecciona la opción a) e ingresa el usuario y contraseña deseado.
+
+### Inicializar Wildfly
+
+Debes ejecutar este comando para iniciar la instancia de *Wildfly*
+
+`./standalone.sh -Djboss.bind.address=yourserverip -Djboss.bind.address.management=yourserverip&`
+
+### Acceder a la consola de administración
+
+Una vez ejecutado Wildfly saldrá un mensaje en la terminal indicando que se inicializó con éxito y te indicará en que puerto se encuentra corriendo el panel de administración.
+Generalmente usa el puerto *9990* si ese es el caso solo necesita acceder a la siguiente ruta en cualquier navegador:
+
+http://yourserverip:9990/
+
+![](https://www.howtoforge.com/images/how_to_install_wildfly_on_ubuntu_1804/page2.png)
+
+Te solicitará el usuario y contraseña antes de monstrarte el panel.
+
+![](https://www.howtoforge.com/images/how_to_install_wildfly_on_ubuntu_1804/page3.png)
+
+### Detener Wildfly
+
+Para detener la instancia de *Wildfly* ejecutar el siguiente comando:
+
+`./jboss-cli.sh --connect --controller=yourserverip:9990 command=:shutdown`
