@@ -15,7 +15,9 @@ Instalación:
 
 1. Instalar Java
 Verificar si ya lo tienes instalado con el siguiente comando
+
 `java --version`
 
 Caso contrario instalarlo con el siguiente comando:
+
 `sudo apt-get install default-jdk -y`
