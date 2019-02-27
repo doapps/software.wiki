@@ -85,6 +85,11 @@ Para habilitar un puerto:
 
 `sudo ufw allow 9990`
 
+#### Fuentes:
+- https://www.digitalocean.com/community/tutorials/how-to-install-jboss-on-ubuntu-12-10-64bit
+- https://www.howtoforge.com/tutorial/ubuntu-wildfly-jboss-installation/
+
+
 #### Pendientes:
 - Subir imágenes de la terminal que sirva como guía.
 - Subir imágenes con mejor calidad del panel de wildfly
