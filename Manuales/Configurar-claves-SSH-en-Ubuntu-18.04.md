@@ -91,5 +91,11 @@ Dentro del archivo solo deves modificar la propiedad **PasswordAuthentication**,
 PasswordAuthentication no
 ...
 ```
+
+Guardas el archivo con `CRTL + X`, luego `Y` y finalmente `ENTER`. Ahora debemos actualizar los cambios en el ssh:
+
+```
+$ sudo systemctl restart ssh
+```
 ### ¿Qué puedo hacer a partir de aquí?
 Este paso fue para darle mas seguridad a tu servidor, cuentas con todo lo necesario para poder instalar cualquier aplicativo en tu servidor. Siempre puedes visitar la [página del contenido](https://github.com/doapps/software/wiki/Manuales-inicio) para mas manuales.
