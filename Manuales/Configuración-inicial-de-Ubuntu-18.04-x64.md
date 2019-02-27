@@ -1,6 +1,6 @@
 ## Configuración inicial de Ubuntu 18.04 x64
 ### Pre-requisitos
-- Tener un droplet con Ubuntu 18.04 x64, si no lo tienes mirar el [capítulo 1 - Crear un droplet en DigitalOcean](https://github.com/doapps/software/wiki/gu%C3%ADa-sobre-digitalocean-capitulo-1)
+- Tener un droplet con Ubuntu 18.04 x64, si no lo tienes mirar el siguiente manual: [Crear un droplet en DigitalOcean](https://github.com/doapps/software/wiki/Crear-un-droplet-en-DigitalOcean)
 ### Introducción
 Cuando creas un droplet en DigitalOcean (DO) con Ubuntu 18.04 es recomendable realizar ciertas configuraciones iniciales por motivos de seguridad. En el presente capítulo se explicará un serie de pasos a seguir para tener un servidor configurado.
 ### Paso 1: Iniciar sesión como Root
@@ -63,4 +63,4 @@ OpenSSH                    ALLOW       Anywhere
 OpenSSH (v6)               ALLOW       Anywhere (v6)
 ```
 ### ¿Qué puedo hacer a partir de aquí?
-Al terminar esta página ya tendrá su servidor listo para instalar cualquier aplicativo. Opcionalmente puede configurar su servidor para conectarse por medio del uso de SSH key en el [siguiente capítulo](https://github.com/doapps/software/wiki/gu%C3%ADa-sobre-digitalocean-capitulo-3), o siempre puede visitar la [página del contenido](https://github.com/doapps/software/wiki/gu%C3%ADa-sobre-digitalocean).
+Al terminar este manual ya tendrás su servidor listo para instalar cualquier aplicativo. Opcionalmente puede configurar su servidor para conectarse por medio del uso de SSH key en el [siguiente manual](https://github.com/doapps/software/wiki/Configurar-claves-SSH-en-Ubuntu-18.04), o siempre puede visitar la [página del contenido](https://github.com/doapps/software/wiki/Manuales-inicio) para mas manuales.

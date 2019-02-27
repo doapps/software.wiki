@@ -20,4 +20,4 @@ Una vez ya ingresado en DO le aparecerá el [dashboard](https://cloud.digitaloce
 - Para finalizar darle click en **create**.
 
 ### ¿Qué puedo hacer a partir de aquí?
-Al final de este capítulo, usted ya cuenta con un droplet con Ubuntu 18.04 x64 en la cual podra configurar e instalar lo que usted desee. Les dejamos el siguiente capítulo [Configuració incial para Ubuntu 18.04 x64](https://github.com/doapps/software/wiki/gu%C3%ADa-sobre-digitalocean-capitulo-2) para seguir aprendiendo o siempre puede visitar a la [página del contenido](https://github.com/doapps/software/wiki/gu%C3%ADa-sobre-digitalocean).
+Al final de este manual, usted ya cuenta con un droplet con Ubuntu 18.04 x64 en la cual podra configurar e instalar lo que usted desee. Les dejao el siguiente manual [Configuració incial para Ubuntu 18.04 x64](https://github.com/doapps/software/wiki/Configuración-inicial-de-Ubuntu-18.04-x64) para seguir aprendiendo o siempre puede visitar la [página del contenido](https://github.com/doapps/software/wiki/Manuales-inicio) para mas manuales.
