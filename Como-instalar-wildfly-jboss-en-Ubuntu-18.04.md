@@ -72,3 +72,19 @@ Te solicitará el usuario y contraseña antes de monstrarte el panel.
 Para detener la instancia de *Wildfly* ejecutar el siguiente comando:
 
 `./jboss-cli.sh --connect --controller=yourserverip:9990 command=:shutdown`
+
+### Importante
+
+Para acceder al panel de Wildfly con normalidad debes asegurarte de tener el puerto 9990 habilitado, de igual manera el 8080 si correr tu aplicación java en dicho puerto.
+
+Para ver los puertos disponibles:
+
+`sudo ufw status`
+
+Para habilitar un puerto:
+
+`sudo ufw allow 9990`
+
+#### Pendientes:
+- Subir imágenes de la terminal que sirva como guía.
+- Subir imágenes con mejor calidad del panel de wildfly
