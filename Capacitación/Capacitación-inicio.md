@@ -41,6 +41,7 @@ Nuestros desarrolladores nos ayudaron brindando su conocimiento y experiencias s
 El mundo de la progamación esta rodeada de algoritmos, por ello es muy importante conocer los diferentes algoritmos que existen y ver que vuelve a un algoritmo óptimo y que no.
 
 * [Algoritmos de búsqueda](https://github.com/doapps/software/wiki/Algoritmos-de-b%C3%BAsqueda)
+* [Algoritmos de ordenamiento](https://github.com/doapps/software/wiki/Algoritmos-de-ordenamiento)
 
 ### Contenidos extras
 No crean que eso es todo, contamos con mas secciones; las cuales irán creciendo continuamente;  donde puedes expandir tu conocimiento en el siguiente [enlace](https://github.com/doapps/software/wiki).
