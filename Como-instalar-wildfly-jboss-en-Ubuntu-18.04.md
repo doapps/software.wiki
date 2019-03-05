@@ -25,7 +25,7 @@ sudo apt-get install default-jdk -y
 ```
 ### Instalar Wildfly
 
-Primero ubicarse en la carpeta *opt*
+Primero ubicarse en la carpeta **opt**
 
 ```
 cd /opt
@@ -43,7 +43,7 @@ Descomprimimos el archivo descargado
 tar -xvzf wildfly-14.0.1.Final.tar.gz
 ```
 
-y lo movemos a una carpeta nueva llamada *wildfly*
+y lo movemos a una carpeta nueva llamada **wildfly**
 
 ```
 sudo mv wildfly-14.0.1.Final wildfly
