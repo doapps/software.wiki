@@ -16,7 +16,7 @@ Más documentación aquí: https://docs.jboss.org/author/display/AS71/Documentat
 ### Instalar Java
 Verificar si ya lo tienes instalado con el siguiente comando
 
-`java --version`
+```java --version```
 
 Caso contrario instalarlo con el siguiente comando:
 
