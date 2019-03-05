@@ -60,8 +60,7 @@ sudo /opt/wildfly/bin/add-user.sh
 Selecciona la opción a) e ingresa el usuario y contraseña deseado.
 
 ### Inicializar Wildfly
-Primero debes ubicarte en la siguiente carpeta: `/opt/wildfly/bin`
-Luego ejecutar este comando para iniciar la instancia de *Wildfly*
+Primero debes ubicarte en la siguiente carpeta: `/opt/wildfly/bin` y luego ejecutar este comando para iniciar la instancia de *Wildfly*
 
 ```
 ./standalone.sh -Djboss.bind.address=yourserverip -Djboss.bind.address.management=yourserverip&
@@ -82,7 +81,7 @@ Te solicitará el usuario y contraseña antes de monstrarte el panel.
 
 ### Detener Wildfly
 
-Para detener la instancia de *Wildfly* ejecutar el siguiente comando:
+Primero debes ubicarte en la siguiente carpeta: `/opt/wildfly/bin` y luego ejecutar el siguiente comando:
 
 ```
 ./jboss-cli.sh --connect --controller=yourserverip:9990 command=:shutdown
