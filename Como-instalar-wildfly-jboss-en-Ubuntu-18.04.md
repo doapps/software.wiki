@@ -60,8 +60,8 @@ sudo /opt/wildfly/bin/add-user.sh
 Selecciona la opción a) e ingresa el usuario y contraseña deseado.
 
 ### Inicializar Wildfly
-
-Debes ejecutar este comando para iniciar la instancia de *Wildfly*
+Primero debes ubicarte en la siguiente carpeta: `/opt/wildfly/bin`
+Luego ejecutar este comando para iniciar la instancia de *Wildfly*
 
 ```
 ./standalone.sh -Djboss.bind.address=yourserverip -Djboss.bind.address.management=yourserverip&
