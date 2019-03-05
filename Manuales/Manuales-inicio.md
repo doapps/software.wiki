@@ -6,3 +6,5 @@
 * [Crear un droplet en DigitalOcean](https://github.com/doapps/software/wiki/Crear-un-droplet-en-DigitalOcean)
 * [Configuración inicial de Ubuntu 18.04 x64](https://github.com/doapps/software/wiki/Configuración-inicial-de-Ubuntu-18.04-x64)
 * [Configuración de claves SSH en Ubuntu 18.04](https://github.com/doapps/software/wiki/Configurar-claves-SSH-en-Ubuntu-18.04)
+* [Como instalar wildfly jboss en Ubuntu 18.04](https://github.com/doapps/software/wiki/Como-instalar-wildfly-jboss-en-Ubuntu-18.04)
+* [Hacer backup para Amazon S3](https://github.com/doapps/software/wiki/Hacer-backup-para-Amazon-S3)
