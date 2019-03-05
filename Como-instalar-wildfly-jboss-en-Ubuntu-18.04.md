@@ -79,6 +79,7 @@ Generalmente usa el puerto *9990* si ese es el caso solo necesita acceder a la s
 http://yourserverip:9990/
 
 ![](https://www.howtoforge.com/images/how_to_install_wildfly_on_ubuntu_1804/page2.png)
+![](https://user-images.githubusercontent.com/3833940/53831180-34f74800-3f52-11e9-9e31-a4a89ba065a2.png)
 
 Te solicitará el usuario y contraseña antes de monstrarte el panel.
 
