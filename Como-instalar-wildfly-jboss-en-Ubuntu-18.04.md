@@ -82,7 +82,6 @@ http://yourserverip:9990/
 
 Te solicitará el usuario y contraseña antes de monstrarte el panel.
 
-![](https://www.howtoforge.com/images/how_to_install_wildfly_on_ubuntu_1804/page3.png)
 ![](https://user-images.githubusercontent.com/3833940/53831360-a800be80-3f52-11e9-932c-a35607de33f7.png)
 
 ### Detener Wildfly
