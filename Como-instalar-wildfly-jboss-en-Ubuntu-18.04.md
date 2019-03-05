@@ -66,6 +66,11 @@ Primero debes ubicarte en la siguiente carpeta: `/opt/wildfly/bin` y luego ejecu
 ./standalone.sh -Djboss.bind.address=yourserverip -Djboss.bind.address.management=yourserverip&
 ```
 
+### Inicializar Wildfly con todos los privilegios
+En caso necesites iniciar una instancia dde Wildfly con todos los privilegios disponibles debes ejecutar el siguiente comando:
+```
+./standalone.sh -c standalone-full.xml -Djboss.bind.address=yourserverip -Djboss.bind.address.management=yourserverip&
+```
 ### Acceder a la consola de administración
 
 Una vez ejecutado Wildfly saldrá un mensaje en la terminal indicando que se inicializó con éxito y te indicará en que puerto se encuentra corriendo el panel de administración.
