@@ -15,15 +15,14 @@ Más documentación aquí: https://docs.jboss.org/author/display/AS71/Documentat
 
 ### Instalar Java
 Verificar si ya lo tienes instalado con el siguiente comando
-
-```shell
+```
 java --version
 ```
 
 Caso contrario instalarlo con el siguiente comando:
-
-`sudo apt-get install default-jdk -y`
-
+```
+sudo apt-get install default-jdk -y
+```
 ### Instalar Wildfly
 
 Primero ubicarse en la carpeta *opt*
