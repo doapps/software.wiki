@@ -27,25 +27,35 @@ sudo apt-get install default-jdk -y
 
 Primero ubicarse en la carpeta *opt*
 
-`cd /opt`
+```
+cd /opt
+```
 
 Luego procedemos a descargar la última versión de Wildfly
 
-`wget http://download.jboss.org/wildfly/14.0.1.Final/wildfly-14.0.1.Final.tar.gz`
+```
+wget http://download.jboss.org/wildfly/14.0.1.Final/wildfly-14.0.1.Final.tar.gz
+```
 
 Descomprimimos el archivo descargado
 
-`tar -xvzf wildfly-14.0.1.Final.tar.gz`
+```
+tar -xvzf wildfly-14.0.1.Final.tar.gz
+```
 
 y lo movemos a una carpeta nueva llamada *wildfly*
 
-`sudo mv wildfly-14.0.1.Final wildfly`
+```
+sudo mv wildfly-14.0.1.Final wildfly
+```
 
 ### Crear usuario de acceso
 
 Para ingresar a la consola de administración de wildfly necesitaremos un usuario, usar este comando para crear dicho usuario:
 
-`sudo /opt/wildfly/bin/add-user.sh`
+```
+sudo /opt/wildfly/bin/add-user.sh
+```
 
 Selecciona la opción a) e ingresa el usuario y contraseña deseado.
 
@@ -53,7 +63,9 @@ Selecciona la opción a) e ingresa el usuario y contraseña deseado.
 
 Debes ejecutar este comando para iniciar la instancia de *Wildfly*
 
-`./standalone.sh -Djboss.bind.address=yourserverip -Djboss.bind.address.management=yourserverip&`
+```
+./standalone.sh -Djboss.bind.address=yourserverip -Djboss.bind.address.management=yourserverip&
+```
 
 ### Acceder a la consola de administración
 
@@ -72,7 +84,9 @@ Te solicitará el usuario y contraseña antes de monstrarte el panel.
 
 Para detener la instancia de *Wildfly* ejecutar el siguiente comando:
 
-`./jboss-cli.sh --connect --controller=yourserverip:9990 command=:shutdown`
+```
+./jboss-cli.sh --connect --controller=yourserverip:9990 command=:shutdown
+```
 
 ### Importante
 
@@ -80,11 +94,15 @@ Para acceder al panel de Wildfly con normalidad debes asegurarte de tener el pue
 
 Para ver los puertos disponibles:
 
-`sudo ufw status`
+```
+sudo ufw status
+```
 
 Para habilitar un puerto:
 
-`sudo ufw allow 9990`
+```
+sudo ufw allow 9990
+```
 
 #### Fuentes:
 - https://www.digitalocean.com/community/tutorials/how-to-install-jboss-on-ubuntu-12-10-64bit
