@@ -42,3 +42,5 @@ Debes reemplazar *app-name* por el nombre que heroku le haya asignado a tu proye
 
 - Visitamos la url proporcionada por Heroku y listo¡
 
+### Autor: 
+### [Jonathan Nolasco](https://github.com/jnolascob) | **Backend Developer** :octocat: 
