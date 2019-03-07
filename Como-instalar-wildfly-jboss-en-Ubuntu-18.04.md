@@ -115,4 +115,6 @@ sudo ufw allow 9990
 
 #### Pendientes:
 - Subir imágenes de la terminal que sirva como guía.
-- Subir imágenes con mejor calidad del panel de wildfly
+
+### Autor: 
+### [Jonathan Nolasco](https://github.com/jnolascob) | **Backend Developer** :octocat: 
