@@ -62,5 +62,11 @@ To                         Action      From
 OpenSSH                    ALLOW       Anywhere
 OpenSSH (v6)               ALLOW       Anywhere (v6)
 ```
+
+Si deseas eliminar alguna regla de la lista puedes usar el siguiente comando:
+```
+sudo ufw delete allow 8000
+```
+
 ### ¿Qué puedo hacer a partir de aquí?
 Al terminar este manual ya tendrás su servidor listo para instalar cualquier aplicativo. Opcionalmente puede configurar su servidor para conectarse por medio del uso de SSH key en el [siguiente manual](https://github.com/doapps/software/wiki/Configurar-claves-SSH-en-Ubuntu-18.04), o siempre puede visitar la [página del contenido](https://github.com/doapps/software/wiki/Manuales-inicio) para mas manuales.
