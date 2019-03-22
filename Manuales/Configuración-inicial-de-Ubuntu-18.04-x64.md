@@ -16,17 +16,17 @@ El usuario root es el usuario administrativo en un ambiente Linux y cuenta con t
 Por ello en el siguiente paso crearemos un usuario y le enseñaremos como obtener privilegios cuando lo necesite.
 ### Paso 2: Crear un nuevo usuario
 Una vez iniciada la sesión, vamos a crear el usuario.
-Se usara como ejemplo el nombre de **testadmin** pero usted puede poner el nombre que quiera.
+Se usara como ejemplo el nombre de **ubuntu** pero usted puede poner el nombre que quiera.
 ```
-# adduser testadmin
+# adduser ubuntu
 ```
 Te pedirán la contraseña que tendrá el nuevo usuario, y unas preguntas mas sobre la información del usuario que puede dejarlo por default presionando `ENTER` en todo momento.
 ### Paso 3: Conseder privilegios administrativos
 Ahora que tenemos nuestro usuario con privilegios basicos, aveces nos gustara hacer tareas administrativas. Para evitar tener que desconectarnos de nuestro usuario actual y conectarnos con el usuario **root**, vamos a configurar lo que es conocido como "superuser" o un usuario con privilegios root. Esto permitira que el usuario pueda realizar tareas administrativas con la palabra `sudo`.
 
-Como **root**, ingresar el siguiente comando para darle privilegios al usuario **testadmin**.
+Como **root**, ingresar el siguiente comando para darle privilegios al usuario **ubuntu**.
 ```
-# usermod -aG sudo testadmin
+# usermod -aG sudo ubuntu
 ```
 Ahora, usando nuestro nuevo usuario podremos hacer tareas administrativas usando el comando sudo.
 ### Paso 4: Configurar un Firewall básico
