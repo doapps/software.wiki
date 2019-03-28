@@ -1,5 +1,5 @@
 ### Estándares
-* [Git commits]
+* [Git commits](https://github.com/doapps/software/wiki/Est%C3%A1ndar-para-realizar-commits)
 * [API Design Guidelines]
 
 ### Capacitación
