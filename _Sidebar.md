@@ -1,3 +1,7 @@
+### Estándares
+* [Git commits]
+* [API Design Guidelines]
+
 ### Capacitación
 * [Inicio](https://github.com/doapps/software/wiki/Capacitación-inicio)
 * [Git](https://github.com/doapps/software/wiki/Git-inicio)
