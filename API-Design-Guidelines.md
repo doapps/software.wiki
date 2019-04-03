@@ -1,11 +1,26 @@
-#
 # API Design Guidelines
 
 En el siguiente documento detallamos el estándar que usamos para diseñar nuestras APIs RESTful, para ello detallaremos las reglas y convenciones usadas en el desarrollo de nuestras APIs.
 
 Si desean sugerir mejoras o solicitar ejemplos extras puedes dejar un issue indicándolo.
 
-**HTTP Methods**
+Estructura de las rutas
+
+Las rutas deben ser entendidas por cualquier desarrollador, para esto se requiere de mantener un patrón constante a la hora de crearlos. Este patrón es llamado ***enfocado a entidades*** o ***patrones de colección*** (como lo hace [Microsoft en su guía](https://github.com/Microsoft/api-guidelines/blob/vNext/Guidelines.md#93-collection-url-patterns)).
+
+```
+GET https://api.myproject.com/v1.0/empresas/10/empleados
+```
+
+En el ejemplo anterior se puede ver como obtener a los empleados de la empresa con identificador 10. El patrón es el siguiente:
+
+```
+GET https://{serviceRoot}/{collection}/{id}/{collection}/{id}/...
+```
+
+Las rutas aceptaran los métodos HTTP que se verán en la siguiente sección.
+
+## Métodos HTTP
 
 | **HTTP Method** | **Description** |
 | --- | --- |
@@ -15,7 +30,68 @@ Si desean sugerir mejoras o solicitar ejemplos extras puedes dejar un issue indi
 | DELETE | Para eliminar un recurso. |
 | PATCH | Para actualizar un recurso de forma parcial. |
 
-**HTTP Status Code**
+### Método GET
+
+El método GET es usado para obtener información de toda una entidad o de una en específico.
+
+Como ejemplo podemos imaginar que queremos obtener todos los proyectos que un empleado está trabajando.
+
+```
+GET https://api.myproject.com/v1.0/empleados/37/proyectos
+```
+
+Una respuesta seria un Array con los proyectos asignados al empleado 37.
+
+### Método POST
+
+Este método se utiliza en su mayoría para crear nuevos recursos para las entidades que maneja el servidor, también es usado para el manejo de funciones complejas. Una de sus otras características es que este método es idempotente.
+
+Como ejemplo podemos imaginar que deseamos registrar a un nuevo empleado al sistema.
+
+```
+POST https://api.myproject.com/empleados (información en el body)
+```
+
+Note que no se especifica, ni se debería especificar el id del nuevo empleado debido a que los servidores tienden a generar el mejor identificador para el nuevo recurso.
+
+El resultado de esta consulta nos devolverá en su mayoría una respuesta vacía con la cabecera ***location*** la cual tendrá la ruta para obtener el detalle de, en el caso del ejemplo, nuestro nuevo empleado.
+
+```
+201 Created
+Location: http://api.myproject.com/empleados/37
+```
+
+### Método DELETE
+
+Este método se utiliza para eliminar un recurso específico de una entidad.
+
+Como ejemplo eliminaremos un producto de nuestra carta debido a que se descontinuó en el mercado.
+
+```
+DELETE https://api.myproject.com/productos/65
+```
+
+No te que es necesario especificar el identificador del producto, en caso que no se especifique el servidor no realizará ninguna acción y mandará el mensaje de error correspondiente.
+
+El resultado de una consulta en su mayoría tiende a ser vacío con el estado `202 Accepted`, pero en algunos casos es necesario mandar un mensaje informativo para que sea usado por el cliente que consume el servicio junto con el código de estado `200 OK`.
+
+### Método PUT
+
+Este método se utiliza para modificar información de un recurso en específico, tiende a ser idempotente lo cual significa que el uso de este servicio no cambiará el resultado a menos que se modifique los parámetros.
+
+Como ejemplo imaginemos que queremos modificar la fecha de entrega de un proyecto.
+
+```
+PUT https://api.myproject.com/proyectos/54 (información en el body)
+```
+
+El resultado de esta consulta es un objeto con la información actualizada del recurso (proyecto con identificador 54).
+
+### Método PATCH
+
+## HTTP Status Code
+
+Los códigos de estado en una respuesta del servidor son importantes, debido a que ayuda al cliente a entender que ha sucedido con su consulta: si fue exitosa, si lo hizo mal o si ocurre algún problema en el servidor.
 
 | **Rango** | **Descripción** |
 | --- | --- |
@@ -23,199 +99,157 @@ Si desean sugerir mejoras o solicitar ejemplos extras puedes dejar un issue indi
 | 4xx | Hubo problemas con la petición. |
 | 5xx | Error del servidor. |
 
-**HTTP Status Code**
+Cada rango tiene sus diferentes códigos de estado, los cuales se usan para situaciones más específicas, como se muestra en la siguiente tabla:
 
-| **Status Code** | **Description** |
+| **Status Code** | **Descripción** |
 | --- | --- |
-| 200 OK | Generic successful execution. |
-| 201 Created | Used as a response to POST method execution to indicate successful creation of a resource. If the resource was already created (by a previous execution of the same method, for example), then the server should return status code 200 OK. |
-| 202 Accepted | Used for asynchronous method execution to specify the server has accepted the request and will execute it at a later time. For more details, please refer [Asynchronous Operations](https://github.com/paypal/api-standards/blob/master/patterns.md#asynchronous-operations). |
-| 204 No Content | The server has successfully executed the method, but there is no entity body to return. |
-| 400 Bad Request | The request could not be understood by the server. Use this status code to specify:
-- The data as part of the payload cannot be converted to the underlying data type.
-- The data is not in the expected data format.
-- Required field is not available.
-- Simple data validation type of error.
- |
-| 401 Unauthorized | The request requires authentication and none was provided. Note the difference between this and 403 Forbidden. |
-| 403 Forbidden | The client is not authorized to access the resource, although it may have valid credentials. API could use this code in case business level authorization fails. For example, accound holder does not have enough funds. |
-| 404 Not Found | The server has not found anything matching the request URI. This either means that the URI is incorrect or the resource is not available. For example, it may be that no data exists in the database at that key. |
-| 405 Method Not Allowed | The server has not implemented the requested HTTP method. This is typically default behavior for API frameworks. |
-| 406 Not Acceptable | The server MUST return this status code when it cannot return the payload of the response using the media type requested by the client. For example, if the client sends an Accept: application/xml header, and the API can only generate application/json, the server MUST return 406. |
-| 415 Unsupported Media Type | The server MUST return this status code when the media type of the request&#39;s payload cannot be processed. For example, if the client sends a Content-Type: application/xml header, but the API can only accept application/json, the server MUST return 415. |
-| 422 Unprocessable Entity | The requested action cannot be performed and may require interaction with APIs or processes outside of the current request. This is distinct from a 500 response in that there are no systemic problems limiting the API from performing the request. |
-| 429 Too Many Requests | The server must return this status code if the rate limit for the user, the application, or the token has exceeded a predefined value. Defined in Additional HTTP Status Codes [RFC 6585](https://tools.ietf.org/html/rfc6585). |
-| 500 Internal Server Error | This is either a system or application error, and generally indicates that although the client appeared to provide a correct request, something unexpected has gone wrong on the server. A 500 response indicates a server-side software defect or site outage. 500 SHOULD NOT be utilized for client validation or logic error handling. |
-| 503 Service Unavailable | The server is unable to handle the request for a service due to temporary maintenance. |
+| 200 OK | Ejecución de la consulta de manera exitosa |
+| 201 Created | Se usa para responder a los métodos POST que crean recursos en las entidades. Si el recurso ya estaba creado, entonces el server debería retornar el código 200 OK. |
+| 400 Bad Request | La consulta puede no ser entendida por el servidor. Se usa este código para lo siguiente: <ul> <li>La información como parte del body no puede ser convertida al tipo de información necesaria.</li> <li>La información no es del formato que se requiere.</li> <li>Los campos requeridos no están disponibles.</li> <li>Errores de validaciones de tipo de datos.</li> </ul> |
+| 401 Unauthorized | La consulta requiere de autenticación y esta no ha sido proporcionado o es invalido.Note la diferencia entre este y el 403 Forbidden |
+| 403 Forbidden | El cliente no tiene autorización para acceder al recurso, así sus credenciales sean válidas. |
+| 404 Not Found | El servidor no ha encontrado un match con la URI. Esto puede significa que la URI es incorrecta o los recursos no están disponibles. Por ejemplo, puede que no exista información de un recurso en la base de datos con la llave dada. |
+| 405 Method Not Allowed | El servidor no ha implementado el método HTTP consultado. |
+| 500 Internal Server Error | Es es un error del sistema o la aplicación, y generalmente indica que aunque el cliente haya proporcionado una consulta correcta, algo inesperado a salido mal en el servidor. |
+| 503 Service Unavailable | Es servidor no puede realizar la consulta debido a que se encuentra en mantenimiento temporalmente. |
 
-**Status Code permitidos por cada método HTTP**
+## Status Code permitidos por cada método HTTP
 
-| **Status Code** | **200 Success** | **201 Created** | **202 Accepted** | **204 No Content** | **400 Bad Request** | **404 Not Found** | **422 Unprocessable Entity** | **500 Internal Server Error** |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| GET | X |   |   |   | X | X | X | X |
-| POST | X | X | X |   | X | X | X | X |
-| PUT | X |   | X | X | X | X | X | X |
-| PATCH | X |   |   | X | X | X | X | X |
-| DELETE | X |   |   | X | X | X | X | X |
+| **Status Code** | **200 Success** | **201 Created** | **400 Bad Request** | **404 Not Found** | **500 Internal Server Error** |
+| --- | --- | --- | --- | --- | --- |
+| GET | X |   | X | X | X |
+| POST | X | X | X | X | X |
+| PUT | X |   | X | X | X |
+| PATCH | X |   | X | X | X |
+| DELETE | X |   | X | X | X |
 
-Autenticación
+## Queries
 
-Usando token, en el header ira
+En un API REST las rutas o endpoints suelen estar acompañadas de `queries` como parte de ella para lograr realizar consultas, en su mayoría de tipo GET, más específicas o complejas.
 
-curl -H &#39;Authorization: **token&#39;**
+Como ejemplo podríamos necesitar las asistencias de nuestros empleados en el mes de mayo y que me retornen de manera ordenada por la fecha de creación, la cual se ve algo así:
 
-Errores
+```
+GET https://api.myproject.com/asistencias?month=mayo&amp;sort=createdAt,desc
+```
 
-Para manejar errores el status lo detectara la libreria que se use y solo contendra un mensaje que indique el error
+Como se puede ver los `queries` se usan después del signo `?` y se puede usar varios a la vez separados por ` ` (espacio). En este caso hemos hemos usado `month` y `sort` para poder lograr con el cometido.
 
-{
-   &quot;message&quot;: &quot;Not Found&quot;
-}
+Iremos a explicar algunos queries generales a la hora de realizar un API RESTful, estos son **Filtros** , **Ordenamiento** y **Paginación.**
 
-Validación
+### Filtros
 
-Para las validaciones se mandará un mensaje de error indicando los errores encontrados
+Los filtros tiene como objetivo darle condiciones, en su mayoría de igualdad, a las consultas hechas por el clientes para obtener información específica de una entidad. Este tipo de filtro pueda puede usar varios operadores los cuales se vean en la siguiente tabla.
 
-{
-  &quot;message&quot;: &quot;Validation Failed&quot;,
-  &quot;errors&quot;: [
-    {
-      &quot;message&quot;: &quot;Field is not valid&quot;
-    },
-    {
-      &quot;message&quot;: &quot;OtherField is already used&quot;
-    }
-  ]
-}
-
-Consultas
-
-Tipos de consultas
-
-- GET - To retrieve a resource or a collection of resources
-- POST - To create a resource
-- PATCH - To modify a resource\*
-- PUT - To set a resource\*
-- DELETE - To delete a resource
-
-Para un modelo en general
-
-Supongamos dos modelos Autores y Libros con las siguientes relaciones
-
-1. Un Autor tiene varios Libros
-2. Un libro tiene varios Autores
-
-
-
-| HTTP | Endpoint | Accion |
+| **Operador** | **Descripción** | **Ejemplo** |
 | --- | --- | --- |
-| GET | /autores | Obtener todos los autores |
-| POST | /autores | Crear un autor |
-| GET | /autores/123 | Obtener el autor con el id: 123 |
-| PATCH | /autores/123 | Modificar el autor con el id: 123 |
-| DELETE | /autores/123 | Borrar el autor con el id: 123 |
-| GET | /autores/123/libros | Obtener los libros del autor con id: 123 |
-|   |   |   |
+| Comparison Operators |
+| eq | Igualdad | city eq &#39;Redmond&#39; |
+| ne | No igualdad | city ne &#39;London&#39; |
+| gt | Mayo que | price gt 20 |
+| ge | Mayor o igual que | price ge 10 |
+| lt | Menor que | price lt 20 |
+| le | Menor o igual que | price le 100 |
+| Logical Operators |
+| and | Logical and | price le 200 and price gt 3.5 |
+| or | Logical or | price le 3.5 or price gt 200 |
 
-Respuestas
+El query que se debe usar es **`filter`** , el cual se usa con corchetes **`[ ]`** y se debe usar por cada criterio que se desea.
 
-Hay dos tipos de respuestas, si es un solo &#39;elemento&#39; sera un objeto
+Por ejemplo queremos listar los empleados que se encuentren en una ciudad especifica, la llamaremos **A**, y que sean menores de 35 años pero mayores de 20.
 
+```
+GET https://api.myproject.com/empleados?filter[city eq]=A&amp;filter[agelt]=35&amp;filter[age gt]=20
+```
+
+Esta consulta te traería los empleados que se desean en el ejemplo, note cómo usamos el query **`filter`** por cada criterio.
+
+Otro ejemplo un poco más complejo sería si deseamos obtener los empleados que no son de género masculino, que viven en la ciudad de **A** o en la ciudad **B**.
+
+```
+GET[https://api.myproject.com/empleados?filter[city](https://api.myproject.com/empleados?filter%5Bcity) eq]=A&amp;filter[or city eq]=B&amp;filter[or genre ne]=Masculino
+```
+
+Como se ve este diseño es muy flexible, permitiendo mejorar el resultado de la consulta de grandes formas.
+
+### Ordenamiento
+
+Para obtener información ordenada al momento de listar una entidad se usa el query de ordenamiento llamado **`sort`** , a este query se le especifica el atributo que se desea ordenar y si es ascendente o descendente, separados por un espacio ` `. Si se desea agregar más atributos en el criterio de ordenamiento este se hará seguido de una coma **`,`** y siguiendo las mismas reglas previstas.
+
+Como ejemplo práctico podemos imaginar que deseamos obtener las lista de nuestros empleados ordenados por el número de proyectos que han realizado y de segunda prioridad ordenarlo por nombres.
+
+```
+GET https://api.myproject.com/empleados?sort=projectsCompleted desc,names
+```
+
+Este es un ejemplo que quizá se escapa del documento o de esta sesión pero que siento que se debería hacer notar. Supongamos que la tabla ***Empleados*** no guarda el número de proyectos que ha completado cada empleado, sino que ello es un valor que se obtiene de la relación que tiene la tabla ***Empleados*** y la tabla ***Proyectos*** (por medio de un `count`), esto quiere decir que las las entidades de las rutas o endpoints no son entidades directas de la base de datos como se podría apreciar en primera instancia, sino que por dentro la lógica puede llegar a ser mucho mayor combinando varias tablas y dando un resultado de manera general. En el caso del ejemplo, el número de proyectos que terminó un empleado hace referencia a información de empleados por eso la ruta **`/empleados`** lo define perfectamente.
+
+### Paginación
+
+Cuando creas un API en su mayoría se tiende a diseñar para que un aplicativo móvil o web lo consuman, debido a esto el API debe tener funcionalidades que en una aplicación móvil se ve con frecuencia y una de estas es la ***paginación*** que permite al cliente hacer una partición de páginas al total de datos de una entidad y entregar el subconjunto de datos que se le especifica. Esta característica se ve muy a menudo en las tablas, y es debido a que la cantidad de información que se podría obtener de un API puede ser tan grande que es necesario consumirla por partes.
+
+Esta funcionalidad tiene dos queries para que funcione de manera adecuada una es **`page`** la cual indica la página **n** a obtener de la partición que se realizará y **`per_page`** que indica la cantidad de datos que habrá por página.
+
+Para entender esto imaginemos que se desea listar los mensajes que el trabajador **A** con identificador **9** ha enviado, pero solo deseamos obtener los 10 mensajes primeros mensajes (por ejemplificación se obtendrá los mensajes independientemente del destinatario).
+
+```
+GET https://api.myproject.com/empleados/9/mensajes?page=1&amp;per\_page=10
+```
+
+Ahora supongamos que deseamos obtener los 10 mensajes siguientes entonces solo se debe modificar el query **`page`** de 1 a 2.
+
+```
+GET https://api.myproject.com/empleados/9/mensajes?page=2&amp;per\_page=10
+```
+
+Debido que en algunos casos se es necesario saber la cantidad de elementos que hay en la entidad consultada, la cantidad de páginas de la partición que se hizo y la página actual, se debe mandar esta información por medio de la cabecera de la respuesta (**header response**) con los siguientes atributos:
+
+- **Total-Count:** Es la cantidad de elementos que tiene la entidad.
+- **Total-Pages:** Es la cantidad de páginas que tiene la partición que se le hizo al total de datos.
+- **Current-Page:** Es la página actual que se solicitó en la consulta.
+
+### Otros
+
+También en muchos casos se suele encontrar con varios otras funciones que debería aceptar las URI de nuestra API, estos pueden llegar a variar dependiendo del caso de negocio que se presente en el momento. Unos claros ejemplos puede ser
+
+- **Búsqueda:** Que se realiza para hacer búsqueda simples o complejas (que conllevan varios atributos). Se debe usar el query **`search`** seguido de el valor que se desea buscar.
+- **Obtener los más cercanos:** Esta funcionalidad normalmente tiene como fin hacer un filtro o un ordenamiento basado en la distancia que se encuentra las entidades (tómese como ejemplo los ***restaurantes***). Quizá esta es una de las más complicadas pero a su vez suelen ser pedidas cuando se trabaja con mapas en la cual normalmente se utiliza dos queries que son **`location`** para especificar el punto (la ***latitud*** y ***longitud***) de referencia para obtener la distancia y **`ratio`** para especificar que tan grande debe ser la distancia en ***Km***.
+
+Estos solo son dos ejemplos de los muchos que pueden haber que dependerá mucho del caso de negocio.
+
+## Errores
+
+Para nuestro diseño de las APIS RESTful se desean mandar los mensajes que serán usados para que el cliente final pueda verlo, y también se manda un campo de detalle que explique cuál es el error específico, para que el cliente, que usa el API, pueda saber qué es lo que está sucediendo. Este manejo de errores se puede ver en los códigos **`4xx`** y **`5xx`.**
+
+```json
 {
-  &quot;field1&quot;: &quot;value&quot;,
-  &quot;field2&quot;: true,
-  &quot;field3&quot;: []
+    "message": "Ocurrió un error en el servidor",
+    "details": "'Email' field must be and email"
 }
+```
 
-Si son varios entonces sera un array de objetos
+## Recomendaciones
 
-[
-  {
-    &quot;field1&quot;: &quot;value&quot;,
-    &quot;field2&quot;: true,
-    &quot;field3&quot;: []
-  },
-  {
-    &quot;field1&quot;: &quot;another value&quot;,
-    &quot;field2&quot;: false,
-    &quot;field3&quot;: []
-  }
-]
+En esta sesión se verán algunas recomendaciones al diseñar nuestra API RESTful que no se han mencionado en sesiones previas.
 
-HTTP status code
+### Autenticación con bearer Token
 
-Success codes:
+Debido a que las APIS son stateless que quiere decir que toda la información que necesita el servidor debe estar contenido en la consulta, la cual una forma de poder hacer que el servidor sepa quien eres y si tienes acceso al sistema. Esto se realiza medio de un token que es un enfoque stateless para poder enviar información de del usuario y el servidor logre identificarlo.
 
-- 200 OK - Request succeeded. Response included
+Para esto usamos una librería muy conocida que se llame [JWT](https://jwt.io/) la cual cuenta con muchas funcionalidades una de estas es la de expiración que es muy importante para la seguridad de tu API.
 
-Error codes:
+Este token se envía por medio del header, haciendo uso de su atributo **`Authorization`** y el token debe tener el prefijo `Bearer ` note el espacio.
 
-- 400 Bad Request - Para errores no especificados
-- 401 Unauthorized - fallo de autenticacion o credenciales invalidas (token)
-- 403 Forbidden - No hay permisos para realizar la accion
-- 404 Not Found - Resource not found
-- 500 - An internal server error occured
+Como ejemplo del header se podría realizar de esta forma
 
-Seleccionar campos
-
-Aveces no quieres que llegue toda la informacion sino solo algunas especificas, para seleccionar campos se usaria el query &#39;fields&#39;
-
-/autores?fields=id,name
-
-[
-  {
-    &quot;id&quot;: &quot;123&quot;,
-    &quot;nombre&quot;: &quot;Cesar Vallejo&quot;
-  },
-  {
-    &quot;id&quot;: &quot;124&quot;,
-    &quot;field2&quot;: &quot;Mario Vargas LLosa&quot;
-  }
-]
-
-Filtrar por campo
-
-Si quieres realizar un filtro en la seleccion de la informacion se usa el campo como query
-
-GET /autores?activo=true → Retorna los autores que que tienes el campo &#39;activo&#39; como true
-
-Embedding
-
-Aveces hay informacion que esta muy entrecruzada y para obtenerla se necesita hacer varias consultas para evitar esto se puede usar el query &#39;embed&#39; informando el campo a afectar
-
-GET /api/v1/tickets/543abc? **embed=labels,categorias**
-
+```json
 {
-  &quot;id&quot;: &quot;543add&quot;,
-  &quot;type&quot;: &quot;email&quot;,
-  &quot;label\_ids&quot;: [&quot;123abc&quot;, &quot;234bcd&quot;],
-  &quot;labels&quot;: [
-    {
-      &quot;id&quot;: &quot;123abc&quot;,
-      &quot;name&quot;: &quot;Refund&quot;
-    },
-    {
-      &quot;id&quot;: &quot;234bcd&quot;,
-      &quot;name&quot;: &quot;VIP&quot;
-    }
-  ],
-   **... other ticket fields ...**
+    "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6bnVsbH0.HoQRbTNid60fthXJECUzzoBjTw7avSWuaRx8hGqs0VQ"
 }
+```
 
-Paginación
+### Fuentes
 
-Para la paginacion se deben usar dos query &#39;per\_page&#39; que indica la cantidad de informacion que vendra y &#39;page&#39; que indica la pagina
+[https://github.com/cloudfoundry/cc-api-v3-style-guide](https://github.com/cloudfoundry/cc-api-v3-style-guide#filtering)
 
-GET /api/v1/tickets? **per\_page=15&amp;page=2**
-
-Ordenamiento
-
-Para el ordemiento se usa el query &#39;sort&#39; e indicaras el campo donde por donde se ordenara, por defecto es descendiente pero si quieres que sea acendente agregar un &#39;-&#39; en el campo
-
-GET /api/v1/tickets? **sort=updatedAt,desc**
-
-
-
-Fuente:
-
-[https://github.com/paypal/api-standards/blob/master/api-style-guide.md](https://github.com/paypal/api-standards/blob/master/api-style-guide.md)
+[https://github.com/Microsoft/api-guidelines/blob/vNext/Guidelines.md](https://github.com/Microsoft/api-guidelines/blob/vNext/Guidelines.md)
