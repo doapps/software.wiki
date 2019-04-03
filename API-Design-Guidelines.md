@@ -4,7 +4,7 @@ En el siguiente documento detallamos el estándar que usamos para diseñar nuest
 
 Si desean sugerir mejoras o solicitar ejemplos extras puedes dejar un issue indicándolo.
 
-Estructura de las rutas
+## Estructura de las rutas
 
 Las rutas deben ser entendidas por cualquier desarrollador, para esto se requiere de mantener un patrón constante a la hora de crearlos. Este patrón es llamado ***enfocado a entidades*** o ***patrones de colección*** (como lo hace [Microsoft en su guía](https://github.com/Microsoft/api-guidelines/blob/vNext/Guidelines.md#93-collection-url-patterns)).
 
@@ -54,7 +54,7 @@ POST https://api.myproject.com/empleados (información en el body)
 
 Note que no se especifica, ni se debería especificar el id del nuevo empleado debido a que los servidores tienden a generar el mejor identificador para el nuevo recurso.
 
-El resultado de esta consulta nos devolverá en su mayoría una respuesta vacía con la cabecera ***location*** la cual tendrá la ruta para obtener el detalle de, en el caso del ejemplo, nuestro nuevo empleado.
+El resultado de esta consulta nos devolverá en su mayoría una respuesta vacía con la cabecera **`location`** la cual tendrá la ruta para obtener el detalle de, en el caso del ejemplo, nuestro nuevo empleado.
 
 ```
 201 Created
@@ -125,7 +125,7 @@ Cada rango tiene sus diferentes códigos de estado, los cuales se usan para situ
 
 ## Queries
 
-En un API REST las rutas o endpoints suelen estar acompañadas de `queries` como parte de ella para lograr realizar consultas, en su mayoría de tipo GET, más específicas o complejas.
+En un API REST las rutas o endpoints suelen estar acompañadas de ***queries*** como parte de ella para lograr realizar consultas, en su mayoría de tipo `GET`, más específicas o complejas.
 
 Como ejemplo podríamos necesitar las asistencias de nuestros empleados en el mes de mayo y que me retornen de manera ordenada por la fecha de creación, la cual se ve algo así:
 
@@ -133,9 +133,9 @@ Como ejemplo podríamos necesitar las asistencias de nuestros empleados en el me
 GET https://api.myproject.com/asistencias?month=mayo&amp;sort=createdAt,desc
 ```
 
-Como se puede ver los `queries` se usan después del signo `?` y se puede usar varios a la vez separados por ` ` (espacio). En este caso hemos hemos usado `month` y `sort` para poder lograr con el cometido.
+Como se puede ver los ***queries*** se usan después del signo **`?`** y se puede usar varios a la vez separados por **` `** (espacio). En este caso hemos hemos usado **`month`** y **`sort`** para poder lograr con el cometido.
 
-Iremos a explicar algunos queries generales a la hora de realizar un API RESTful, estos son **Filtros** , **Ordenamiento** y **Paginación.**
+Iremos a explicar algunos queries generales a la hora de realizar un API RESTful, estos son **Filtros**, **Ordenamiento** y **Paginación.**
 
 ### Filtros
 
