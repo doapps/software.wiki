@@ -34,7 +34,7 @@ Las rutas aceptaran los métodos HTTP que se verán en la siguiente sección.
 
 El método GET es usado para obtener información de toda una entidad o de una en específico.
 
-Como ejemplo podemos imaginar que queremos obtener todos los proyectos que un empleado está trabajando.
+Como ejemplo podemos imaginar que queremos obtener todos los proyectos que están asignados a un empleado.
 
 ```
 GET https://api.myproject.com/v1.0/empleados/37/proyectos
