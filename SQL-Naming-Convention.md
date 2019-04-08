@@ -1,15 +1,19 @@
-# API Design Guidelines
+En el siguiente documento detallamos el estándar que usamos para modelar las base de datos relacionales.
 
-En el siguiente documento detallamos el estándar que usamos para diseñar nuestras APIs RESTful, para ello detallaremos las reglas y convenciones usadas en el desarrollo de nuestras APIs.
+## Idioma
 
-Si desean sugerir mejoras o solicitar ejemplos extras puedes dejar un issue indicándolo.
+Todo será en idioma inglés, tanto el nombre de las entidades como de los atributos.
 
-## Estructura de las rutas
-
-Las rutas deben ser entendidas por cualquier desarrollador, para esto se requiere de mantener un patrón constante a la hora de crearlos. Este patrón es llamado ***enfocado a entidades*** o ***patrones de colección*** (como lo hace [Microsoft en su guía](https://github.com/Microsoft/api-guidelines/blob/vNext/Guidelines.md#93-collection-url-patterns)).
 
 ```
-GET https://api.myproject.com/v1.0/empresas/10/empleados
+CREATE TABLE IF NOT EXISTS `docs` (
+  `id` int(6) unsigned NOT NULL,
+  `rev` int(3) unsigned NOT NULL,
+  `content` varchar(200) NOT NULL,
+  `created_at` datetime NOT NULL,
+  `updated_at` datetime NOT NULL,
+  PRIMARY KEY (`id`,`rev`)
+) DEFAULT CHARSET=utf8;
 ```
 
 En el ejemplo anterior se puede ver como obtener a los empleados de la empresa con identificador 10. El patrón es el siguiente:
