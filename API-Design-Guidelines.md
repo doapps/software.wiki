@@ -1,5 +1,3 @@
-# API Design Guidelines
-
 En el siguiente documento detallamos el estándar que usamos para diseñar nuestras APIs RESTful, para ello detallaremos las reglas y convenciones usadas en el desarrollo de nuestras APIs.
 
 Si desean sugerir mejoras o solicitar ejemplos extras puedes dejar un issue indicándolo.
