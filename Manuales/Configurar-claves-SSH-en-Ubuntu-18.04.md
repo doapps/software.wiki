@@ -36,11 +36,16 @@ The key's randomart image is:
 ```
 
 Con esto tu llave privada y publica estaran guardadas en el directorio que especifico.
+
 ### Paso 2: Copiar la clave pública en el servidor Ubuntu
 Para que usted pueda conectarse a su cualquier servidor, este servidor debe tener la llave publica y para ellos vamos a tener que copiarla. Para ello usaremos uso del comando **ssh-copy-id**
 
 ```
 ssh-copy-id -i ~/.ssh/digitalocean/<proyect-name> <username>@<host>
+```
+
+```
+ssh-copy-id -i key-file.pub root@107.210.199.114
 ```
 
 Le pedira la clave del usuario y listo.
