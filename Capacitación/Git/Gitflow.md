@@ -80,8 +80,12 @@ Para finalizarlo se utiliza el siguiente comando:
 git flow feature finish <name>
 ```
 
+#Tutorial:
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/BYrt6luynCI/0.jpg)](https://www.youtube.com/watch?v=BYrt6luynCI)
+
 # Fuentes :
-* [https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow]* (https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
+* [https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
 * [https://datasift.github.io/gitflow/IntroducingGitFlow.html](https://datasift.github.io/gitflow/IntroducingGitFlow.html)
 * [https://github.com/doapps/software/wiki/Buenas-pr%C3%A1cticas-al-realizar-commits](https://github.com/doapps/software/wiki/Buenas-pr%C3%A1cticas-al-realizar-commits)
 * [https://www.youtube.com/watch?v=BYrt6luynCI](https://www.youtube.com/watch?v=BYrt6luynCI)
