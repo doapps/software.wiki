@@ -1,4 +1,3 @@
-## Configuración inicial de Ubuntu 18.04 x64
 ### Pre-requisitos
 - Tener un droplet con Ubuntu 18.04 x64, si no lo tienes mirar el siguiente manual: [Crear un droplet en DigitalOcean](https://github.com/doapps/software/wiki/Crear-un-droplet-en-DigitalOcean)
 ### Introducción
@@ -66,6 +65,9 @@ OpenSSH (v6)               ALLOW       Anywhere (v6)
 Si deseas eliminar alguna regla de la lista puedes usar el siguiente comando:
 ```
 sudo ufw delete allow 8000
+```
+```
+ufw delete allow OpenSSH
 ```
 
 ### ¿Qué puedo hacer a partir de aquí?
