@@ -64,10 +64,10 @@ OpenSSH (v6)               ALLOW       Anywhere (v6)
 
 Si deseas eliminar alguna regla de la lista puedes usar el siguiente comando:
 ```
-sudo ufw delete allow 8000
+# ufw delete allow 8000
 ```
 ```
-ufw delete allow OpenSSH
+# ufw delete allow OpenSSH
 ```
 
 ### ¿Qué puedo hacer a partir de aquí?
