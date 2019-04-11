@@ -1,4 +1,3 @@
-## Configurar claves SSH en Ubuntu 18.04
 ### Pre-requisitos
 - Tener Ubuntu 18.04 en su droplet de DigitalOcean, este [manual](https://github.com/doapps/software/wiki/Crear-un-droplet-en-DigitalOcean) les ayudara.
 - Haber realizado la configuración básica para Ubuntu 18.04, en caso que no lo tenga puede revisar el siguiente [manual](https://github.com/doapps/software/wiki/Configuraci%C3%B3n-inicial-de-Ubuntu-18.04-x64).
