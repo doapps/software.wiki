@@ -84,6 +84,8 @@ git flow feature finish <name>
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/BYrt6luynCI/0.jpg)](https://www.youtube.com/watch?v=BYrt6luynCI)
 
+[![Everything Is AWESOME](http://i.imgur.com/BYrt6luynCI.png)](https://youtu.be/BYrt6luynCI "Everything Is AWESOME")
+
 # Fuentes :
 * [https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
 * [https://datasift.github.io/gitflow/IntroducingGitFlow.html](https://datasift.github.io/gitflow/IntroducingGitFlow.html)
