@@ -16,3 +16,6 @@ https://yarnpkg.com/lang/en/docs/install/#debian-stable
 
 ## Desinstalar paquetes de forma permanente en ubuntu
 https://vitux.com/how-to-uninstall-programs-from-your-ubuntu-system/
+
+## Instalar mysql 8 
+https://www.tecmint.com/install-mysql-8-in-ubuntu/
