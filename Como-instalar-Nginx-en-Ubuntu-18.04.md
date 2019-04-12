@@ -13,3 +13,6 @@ https://github.com/nodesource/distributions/blob/master/README.md
 
 ## Instalar yarn
 https://yarnpkg.com/lang/en/docs/install/#debian-stable
+
+## Desinstalar paquetes de forma permanente en ubuntu
+https://vitux.com/how-to-uninstall-programs-from-your-ubuntu-system/
