@@ -1,7 +1,8 @@
+## Instalar Nginx
 https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-ubuntu-18-04
 
 
-Como instalar la ultima versión de node y npm
+## Instalar la ultima versión de node y npm
 
 Se recomienda Install Node.js from the NodeSource repository
 https://linuxize.com/post/how-to-install-node-js-on-ubuntu-18.04/
@@ -9,3 +10,6 @@ https://linuxize.com/post/how-to-install-node-js-on-ubuntu-18.04/
 node source:
 https://github.com/nodesource/distributions/blob/master/README.md
 
+
+## Instalar yarn
+https://yarnpkg.com/lang/en/docs/install/#debian-stable
