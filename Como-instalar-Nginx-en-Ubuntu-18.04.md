@@ -1,4 +1,8 @@
 ## Instalar Nginx
+Prerequisito: 
+# ufw enable
+# ufw allow OpenSSH
+
 https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-ubuntu-18-04
 
 
