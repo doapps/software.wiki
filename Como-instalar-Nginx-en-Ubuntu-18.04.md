@@ -35,3 +35,5 @@ https://www.tecmint.com/install-mysql-8-in-ubuntu/
 ## Instalar MongoDB
 Tener cuidado con mongo-org 
 https://www.tecmint.com/install-mongodb-on-ubuntu-18-04/
+
+Robo3T 1.2 como cliente mongo
