@@ -43,7 +43,9 @@ Para que usted pueda conectarse a su cualquier servidor, este servidor debe tene
 ssh-copy-id -i ~/.ssh/digitalocean/<proyect-name> <username>@<host>
 ```
 
+Importante: es necesario copiar la llave en los usuarios que deseas usar como conexión.
 ```
+ssh-copy-id -i key-file.pub ubuntu@107.210.199.114
 ssh-copy-id -i key-file.pub root@107.210.199.114
 ```
 
