@@ -30,3 +30,8 @@ https://vitux.com/how-to-uninstall-programs-from-your-ubuntu-system/
 
 ## Instalar mysql 8 
 https://www.tecmint.com/install-mysql-8-in-ubuntu/
+
+
+## Instalar MongoDB
+Tener cuidado con mongo-org 
+https://www.tecmint.com/install-mongodb-on-ubuntu-18-04/
