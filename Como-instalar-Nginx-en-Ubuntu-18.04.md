@@ -40,3 +40,10 @@ Configurar usuario
 ```db.createUser({user:"root", pwd:"root", roles:[{role:"root", db:"admin"}]})``` 
 
 Robo3T 1.2 como cliente mongo
+
+## Configuración UFW
+
+```
+sudo ufw default deny incoming
+sudo ufw default allow outgoing
+```
