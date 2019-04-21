@@ -46,7 +46,10 @@ https://www.tecmint.com/install-mongodb-on-ubuntu-18-04/
 Configurar usuario
 ```db.createUser({user:"root", pwd:"root", roles:[{role:"root", db:"admin"}]})``` 
 
-Robo3T 1.2 como cliente mongo
+Robo3T 1.2 como cliente mongo'
+
+Conexion remota:
+mongo -u root -p root 142.93.172.57:27017 --authenticationDatabase admin
 
 ## Configuración UFW
 
