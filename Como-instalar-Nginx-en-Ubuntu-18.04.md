@@ -35,11 +35,12 @@ https://www.tecmint.com/install-mysql-8-in-ubuntu/
 ## Instalar MongoDB
 Usar la guía oficial: https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/
 *Importante: en el último paso no usar:
-sudo apt-get install -y mongodb-org
+```sudo apt-get install -y mongodb-org```
 
 En lugar de eso usar:
-sudo apt-get install -y mongodb
+```sudo apt-get install -y mongodb```
 
+Usar esta guia para configurar el usuario admin
 https://www.tecmint.com/install-mongodb-on-ubuntu-18-04/
 
 Configurar usuario
