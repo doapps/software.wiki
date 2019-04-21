@@ -53,6 +53,9 @@ mongo -u root -p root 142.93.172.57:27017 --authenticationDatabase admin
 
 ## Configuración UFW
 
+https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-with-ufw-on-ubuntu-18-04
+https://www.digitalocean.com/community/tutorials/ufw-essentials-common-firewall-rules-and-commands
+
 ```
 sudo ufw default deny incoming
 sudo ufw default allow outgoing
