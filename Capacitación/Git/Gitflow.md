@@ -4,6 +4,7 @@
 
 ## ¿Que es Gitflow?
 Gitflow Workflow es un diseño de flujo de trabajo de Git que fue publicado y popularizado por  Vincent Driessen en nvie . El flujo de trabajo de Gitflow define un modelo de ramificación estricto diseñado en torno a la versión del proyecto. Esto proporciona un marco robusto para la gestión de proyectos más grandes.
+https://danielkummer.github.io/git-flow-cheatsheet/
 
 ## ¿Porque usar Gitflow?
 
