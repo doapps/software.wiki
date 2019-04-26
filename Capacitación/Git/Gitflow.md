@@ -35,33 +35,16 @@ $ apt-get install git-flow
 - En Windows revisar [aquí](https://github.com/petervanderdoes/gitflow-avh/wiki/Installing-on-Windows)
 
 ### 2- Ejecutar Gitflow
-El comando para ejecutar GitFlow para mac y Windows es el siguiente:
+Una vez situado en la carpeta de tu proyecto puedes iniciar usando este comando:
 ```
 git flow init
 ```
+se mostrará un mensaje donde te preguntará cuales serían los nombres de las ramas develop, feature, reléase, hotflix y support, en nuestro caso el daremos enter consecutivos para dejar el nombre de las ramas por defecto.
+
 De pedirá que generes las ramas develop,feature,reléase,hotflix,support mostrando el siguiente mensaje:
-```
-$ git flow init
+Una vez inicializado git flow te posicionará automáticamente en la rama **develop** y a partir de aquí ya puedes crear tus features para trabajar.
 
 
-Initialized empty Git repository in ~/project/.git/
-No branches exist yet. Base branches must be created now.
-Branch name for production releases: [master]
-Branch name for "next release" development: [develop]
-
-
-How to name your supporting branch prefixes?
-Feature branches? [feature/]
-Release branches? [release/]
-Hotfix branches? [hotfix/]
-Support branches? [support/]
-Version tag prefix? []
-
-
-$ git branch
-* develop
- master
-```
 <p align="center">
   <img src="https://leanpub.com/site_images/git-flow/git-workflow-release-cycle-1historical.png">
 </p>
