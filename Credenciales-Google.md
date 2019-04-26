@@ -1,4 +1,4 @@
-En el siguiente documento detallamos el estándar que usamos para modelar las base de datos relacionales.
+En el siguiente documento ...
 
 ## Google Maps
 
