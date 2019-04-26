@@ -34,7 +34,7 @@ $ apt-get install git-flow
 
 - En Windows revisar [aquí](https://github.com/petervanderdoes/gitflow-avh/wiki/Installing-on-Windows)
 
-### 2- Ejecutar Gitflow
+### 2- Inicializar Gitflow
 Una vez situado en la carpeta de tu proyecto puedes iniciar usando este comando:
 ```
 git flow init
@@ -48,12 +48,27 @@ Una vez inicializado git flow te posicionará automáticamente en la rama **deve
   <img src="https://leanpub.com/site_images/git-flow/git-workflow-release-cycle-1historical.png">
 </p>
 
-### 3- Crear , publicar , bajar commits y finalizar feature
+### 2- Manejo de features
 
-El comando para generar un feautre es:
+Un feature puede estar asociado a alguna funcionalidad que definas y que estés dispuesto de desarrollar hasta completarlo en un corto plazo.
 
+Crear un feature
 ```
 git flow feature start <name>
+```
+
+Una vez creado el feature ya puedes codificar y generar commits a medida que desarrollas.
+
+Si el feature toma más tiempo y deseas seguir desarrollando desde otra pc o deseas que alguien continue con tu feature tienes la opción de publicar tu feature de forma remota, el comando es el siguiente:
+
+```
+git flow feature publish <name>
+```
+Si no usas este comando todo el trabajo desarrollado estará en tu ambiente local.
+
+Cuando finalices el desarrollo de tu feature ya puedes finalizarlo con el siguiente comando:
+```
+git flow feature finish <name>
 ```
 
 <p align="center">
