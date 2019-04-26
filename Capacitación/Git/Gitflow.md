@@ -12,10 +12,10 @@ Una alternativa igual de buena es el proyecto de Peter van der Does, que pueden 
 
 Por los siguientes motivos:
 
-1- Desarrollo Paralelo
-2- Colaboración
-3- Área de puesta en escena de la versión
-4- Soporte para reparaciones de emergencia
+1. Desarrollo Paralelo
+2. Colaboración
+3. Área de puesta en escena de la versión
+4. Soporte para reparaciones de emergencia
 
 ## Como usar GitFlow paso a paso
 
