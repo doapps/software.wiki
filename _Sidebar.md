@@ -4,7 +4,7 @@
 * [SQL Naming Convention](https://github.com/doapps/software/wiki/SQL-Naming-Convention)
 * [Repository Naming Convention](https://github.com/doapps/software/wiki/Repository-Naming-Convention)
 * [Boilerplates](https://github.com/doapps/software/wiki/Biolerplates)
-* [Credenciales Google](https://github.com/doapps/software/wiki/Biolerplates)
+* [Credenciales Google](https://github.com/doapps/software/wiki/Credenciales-Google)
 
 ### Capacitación
 * [Inicio](https://github.com/doapps/software/wiki/Capacitación-inicio)
