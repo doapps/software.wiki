@@ -12,6 +12,10 @@ En el siguiente documento ...
 
 `map ios key`
 
+### Web App
+
+`map web key`
+
 
 ## YouTube
 
