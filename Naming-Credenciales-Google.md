@@ -1,4 +1,4 @@
-En el siguiente documento ...
+En el siguiente documento define la nomenclatura a usar para nombrar las llaves generadas en Google Cloud Console.
 
 ## Google Maps
 
