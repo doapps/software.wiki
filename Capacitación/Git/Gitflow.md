@@ -39,9 +39,8 @@ Una vez situado en la carpeta de tu proyecto puedes iniciar usando este comando:
 ```
 git flow init
 ```
-se mostrará un mensaje donde te preguntará cuales serían los nombres de las ramas develop, feature, reléase, hotflix y support, en nuestro caso el daremos enter consecutivos para dejar el nombre de las ramas por defecto.
+A continuación se mostrará un mensaje donde te preguntará cuales serán los nombres de las ramas **develop**, **feature**, **release**, **hotfix** y **support**, en nuestro caso le daremos tecla enter consecutivamente para dejar el nombre de las ramas por defecto.
 
-De pedirá que generes las ramas develop,feature,reléase,hotflix,support mostrando el siguiente mensaje:
 Una vez inicializado git flow te posicionará automáticamente en la rama **develop** y a partir de aquí ya puedes crear tus features para trabajar.
 
 
