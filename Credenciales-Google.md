@@ -4,27 +4,27 @@ En el siguiente documento ...
 
 ### Android
 
-`map android key debug`
+`map android debug`
 
-`map android key release`
+`map android release`
 
 ### iOS
 
-`map ios key`
+`map ios`
 
 ### Web App
 
-`map web key`
+`map web`
 
 
 ## YouTube
 
 ### Android
 
-`youtube android key debug`
+`youtube android debug`
 
-`youtube android key release`
+`youtube android release`
 
 ### iOS
 
-`youtube ios key`
+`youtube ios`
