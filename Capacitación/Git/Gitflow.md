@@ -72,10 +72,7 @@ Pullear tus cambios desde el repositorio remoto:
 ```
 git flow feature pull <remote> <name>
 ```
-
-<p align="center">
-  <img src="https://leanpub.com/site_images/git-flow/git-workflow-release-cycle-2feature.png">
-</p>
+<img src="https://wac-cdn.atlassian.com/dam/jcr:b5259cce-6245-49f2-b89b-9871f9ee3fa4/03%20(2).svg?cdnVersion=lf">
 
 ### 4. Publicar un release
 
