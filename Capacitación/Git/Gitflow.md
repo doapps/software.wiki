@@ -59,11 +59,6 @@ git flow feature start <name>
 
 Una vez creado el feature ya puedes codificar y generar commits a medida que desarrollas.
 
-Si el feature toma más tiempo y deseas seguir desarrollando desde otra pc o deseas que alguien continue con tu feature tienes la opción de publicar tu feature de forma remota, el comando es el siguiente:
-
-```
-git flow feature publish <name>
-```
 Si no usas este comando todo el trabajo desarrollado estará en tu ambiente local.
 
 Cuando finalices el desarrollo de tu feature ya puedes finalizarlo con el siguiente comando:
@@ -71,22 +66,22 @@ Cuando finalices el desarrollo de tu feature ya puedes finalizarlo con el siguie
 git flow feature finish <name>
 ```
 
+Si el feature toma más tiempo y deseas seguir desarrollando desde otra pc o deseas que alguien continue con tu feature tienes la opción de publicar tu feature de forma remota, el comando es el siguiente:
+
+Pushear tus cambios al repositorio remoto:
+```
+git flow feature publish <name>
+```
+
+Pullear tus cambios desde el repositorio remoto:
+```
+git flow feature pull <remote> <name>
+```
+
 <p align="center">
   <img src="https://leanpub.com/site_images/git-flow/git-workflow-release-cycle-2feature.png">
 </p>
 
-Para bajar commits se utliza el siguiente comando:
-```
-git flow feature pull <remote> <name>
-```
-Para publicar se utiliza el siguiente comando:
-```
-git flow feature publish <name>
-```
-Para finalizarlo se utiliza el siguiente comando:
-```
-git flow feature finish <name>
-```
 
 #Tutorial:
 
