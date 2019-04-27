@@ -41,10 +41,7 @@ A continuación se mostrará un mensaje donde te preguntará cuales serán los n
 
 Una vez inicializado git flow te posicionará automáticamente en la rama **develop** y a partir de aquí ya puedes crear tus features para trabajar.
 
-
-<p align="center">
-  <img src="https://leanpub.com/site_images/git-flow/git-workflow-release-cycle-1historical.png">
-</p>
+<img src="https://wac-cdn.atlassian.com/dam/jcr:2bef0bef-22bc-4485-94b9-a9422f70f11c/02%20(2).svg?cdnVersion=lf">
 
 ### 3. Manejo de features
 
