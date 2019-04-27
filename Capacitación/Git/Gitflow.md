@@ -97,6 +97,8 @@ Para finalizar la publicación:
 git push origin --tags
 ```
 
+<img src="https://wac-cdn.atlassian.com/dam/jcr:a9cea7b7-23c3-41a7-a4e0-affa053d9ea7/04%20(1).svg?cdnVersion=lf">
+
 #Tutorial:
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/BYrt6luynCI/0.jpg)](https://www.youtube.com/watch?v=BYrt6luynCI)
