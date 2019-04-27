@@ -19,7 +19,7 @@ Por los siguientes motivos:
 
 ## Como usar GitFlow paso a paso
 
-### 1- Instalar Gitflow
+### 1. Instalar Gitflow
 Para instalar gitflow en mac usar el siguiente comando:
 
 - En macOS
@@ -34,7 +34,7 @@ $ apt-get install git-flow
 
 - En Windows revisar [aquí](https://github.com/petervanderdoes/gitflow-avh/wiki/Installing-on-Windows)
 
-### 2- Inicializar Gitflow
+### 2. Inicializar Gitflow
 Una vez situado en la carpeta de tu proyecto puedes iniciar usando este comando:
 ```
 git flow init
@@ -48,7 +48,7 @@ Una vez inicializado git flow te posicionará automáticamente en la rama **deve
   <img src="https://leanpub.com/site_images/git-flow/git-workflow-release-cycle-1historical.png">
 </p>
 
-### 2- Manejo de features
+### 3. Manejo de features
 
 Un feature puede estar asociado a alguna funcionalidad que definas y que estés dispuesto de desarrollar hasta completarlo en un corto plazo.
 
@@ -82,6 +82,28 @@ git flow feature pull <remote> <name>
   <img src="https://leanpub.com/site_images/git-flow/git-workflow-release-cycle-2feature.png">
 </p>
 
+### 4. Publicar un release
+
+Cuando los features que comprenden una versión estable lista para ser desplegada o publicada están listos procedemos a crear un release.
+
+```
+git flow release start <release>
+```
+<release> = 'v1.0.0'
+
+Si el release necesita revisión o alguna integración previa y se trabajará en remoto puedes usar el comando
+```
+git flow release publish <release>
+```
+
+Si estas listo para publicar el realease:
+```
+git flow release finish <release>
+```
+Para finalizar la publicación:
+```
+git push origin --tags
+```
 
 #Tutorial:
 
