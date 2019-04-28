@@ -113,6 +113,14 @@ Este comando actualizará las ramas **master** y **develop** en el repositorio r
 Si deseas más detalles del uso de Gitflow puedes revisar este video.
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/BYrt6luynCI/0.jpg)](https://www.youtube.com/watch?v=BYrt6luynCI)
 
+### Problemas
+Si tienes problemas con vim o ves un mensaje similar a este:
+`git-flow hotfix finish list-description-update
+error: There was a problem with the editor 'vi'.
+Please supply the message using either -m or -F option.
+Fatal: Tagging failed. Please run finish again to retry.`
+Puedes revisar aquí:
+https://github.com/petervanderdoes/gitflow-avh/issues/293
 
 # Fuentes :
 * [https://nvie.com/posts/a-successful-git-branching-model/](https://nvie.com/posts/a-successful-git-branching-model/)
