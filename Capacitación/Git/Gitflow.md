@@ -98,10 +98,13 @@ Si estas listo para publicar el realease:
 ```
 git flow release finish <release>
 ```
+Este comando hace un merge de la rama **develop** en **master** y vuelve a **develop** ya actualizado y elimina la rama **release** creada de forma temporal.
+
 Para finalizar la publicación:
 ```
-git push origin --tags
+git push origin --all --follow-tags
 ```
+Este comando actualizará las ramas **master** y **develop** en el repositorio remoto y además creará el tag *v1.0.0* en el repositorio remoto.
 
 <img src="https://wac-cdn.atlassian.com/dam/jcr:a9cea7b7-23c3-41a7-a4e0-affa053d9ea7/04%20(1).svg?cdnVersion=lf">
 
@@ -109,9 +112,7 @@ git push origin --tags
 Si deseas más detalles del uso de Gitflow puedes revisar este video.
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/BYrt6luynCI/0.jpg)](https://www.youtube.com/watch?v=BYrt6luynCI)
 
-```
-git push origin --all --follow-tags
-```
+
 # Fuentes :
 * [https://nvie.com/posts/a-successful-git-branching-model/](https://nvie.com/posts/a-successful-git-branching-model/)
 * [https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
