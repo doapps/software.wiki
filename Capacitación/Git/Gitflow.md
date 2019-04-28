@@ -100,6 +100,7 @@ git flow release finish <release>
 ```
 Este comando hace un merge de la rama **develop** en **master** y vuelve a **develop** ya actualizado y elimina la rama **release** creada de forma temporal.
 
+
 Para finalizar la publicación:
 ```
 git push origin --all --follow-tags
