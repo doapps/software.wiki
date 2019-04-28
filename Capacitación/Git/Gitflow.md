@@ -80,6 +80,7 @@ git flow feature pull <remote> <name>
 ### 4. Publicar un release
 
 Cuando los features que comprenden un entregable están completados ya estamos listo para una versión estable que puede ser desplegada o publicada.
+Ubícate en la rama **develop** y crear un **release**.
 
 Comando para crear un release:
 ```
@@ -119,6 +120,7 @@ Si tienes problemas con vim o ves un mensaje similar a este:
 error: There was a problem with the editor 'vi'.
 Please supply the message using either -m or -F option.
 Fatal: Tagging failed. Please run finish again to retry.`
+
 Puedes revisar aquí:
 https://github.com/petervanderdoes/gitflow-avh/issues/293
 
