@@ -63,3 +63,9 @@ sudo ufw default allow outgoing
 sudo ufw allow from 165.22.130.179/32 to any port 27017
 sudo ufw allow from 165.22.130.179/32 to any port 3306
 ```
+
+## Configuracion timezone ubuntu
+
+`sudo dpkg-reconfigure tzdata`
+
+`timedatectl`
