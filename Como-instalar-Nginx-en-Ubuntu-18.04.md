@@ -66,6 +66,6 @@ sudo ufw allow from 165.22.130.179/32 to any port 3306
 
 ## Configuracion timezone ubuntu
 
-`sudo dpkg-reconfigure tzdata`
+configurar timezone `sudo dpkg-reconfigure tzdata`
 
-`timedatectl`
+Ver la configuración actual`timedatectl`
