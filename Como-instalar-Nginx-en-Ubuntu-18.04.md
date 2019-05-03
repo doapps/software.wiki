@@ -31,6 +31,7 @@ https://vitux.com/how-to-uninstall-programs-from-your-ubuntu-system/
 ## Instalar mysql 8 
 https://www.tecmint.com/install-mysql-8-in-ubuntu/
 
+`mysql -h doapps-mysql-prod.c1okpv6cpklp.us-east-2.rds.amazonaws.com -uroot -p`
 
 ## Instalar MongoDB
 Usar la guía oficial: https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/
