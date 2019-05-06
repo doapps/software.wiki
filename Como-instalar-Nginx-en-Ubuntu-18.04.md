@@ -27,6 +27,10 @@ https://tecadmin.net/expired-key-expkeysig-with-apt/?cerror=missing-input-respon
 ## Instalar yarn
 https://yarnpkg.com/lang/en/docs/install/#debian-stable
 
+## Instalar PM2
+
+`npm install pm2@latest -g`
+
 ## Desinstalar paquetes de forma permanente en ubuntu
 https://vitux.com/how-to-uninstall-programs-from-your-ubuntu-system/
 
