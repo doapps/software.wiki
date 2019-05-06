@@ -70,3 +70,7 @@ sudo ufw allow from 165.22.130.179/32 to any port 3306
 configurar timezone `sudo dpkg-reconfigure tzdata`
 
 Ver la configuración actual`timedatectl`
+
+## Reverse Proxy NGINX
+
+https://www.linode.com/docs/web-servers/nginx/use-nginx-reverse-proxy/
