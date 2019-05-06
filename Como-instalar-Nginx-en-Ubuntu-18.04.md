@@ -21,6 +21,8 @@ https://linuxize.com/post/how-to-install-node-js-on-ubuntu-18.04/
 node source:
 https://github.com/nodesource/distributions/blob/master/README.md
 
+Posible problema con certificados inválidos:
+https://tecadmin.net/expired-key-expkeysig-with-apt/?cerror=missing-input-response#respond
 
 ## Instalar yarn
 https://yarnpkg.com/lang/en/docs/install/#debian-stable
