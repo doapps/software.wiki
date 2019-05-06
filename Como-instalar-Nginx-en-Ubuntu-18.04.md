@@ -74,3 +74,14 @@ Ver la configuración actual`timedatectl`
 ## Reverse Proxy NGINX
 
 https://www.linode.com/docs/web-servers/nginx/use-nginx-reverse-proxy/
+
+## Liberar puertos
+
+Listar todos
+$ sudo lsof -i -P -n | grep LISTEN 
+
+Listar puerto especifico
+$ lsof -i tcp:3000
+
+Liberar puerto matando proceso
+$ kill -9 PID
