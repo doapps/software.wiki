@@ -31,16 +31,19 @@ https://vitux.com/how-to-uninstall-programs-from-your-ubuntu-system/
 ## Instalar mysql 8 
 https://www.tecmint.com/install-mysql-8-in-ubuntu/
 
-Configuración de usuarios remotos
-*Crear un usuario remoto con privilegios de administrador*
-CREATE USER 'administrator'@'165.22.130.179' IDENTIFIED BY 'AdminPass1#';
-GRANT ALL PRIVILEGES ON *.* TO 'administrator'@'165.22.130.179';
+Configuración de usuarios remotos:
 
-*Listar usuarios actuales*
-SELECT user,host FROM mysql.user;
+**Crear un usuario remoto con privilegios de administrador**
 
-*Eliminar usuario*
-DROP User 'root'@'165.22.130.179';
+`CREATE USER 'administrator'@'165.22.130.179' IDENTIFIED BY 'AdminPass1#';`
+
+`GRANT ALL PRIVILEGES ON *.* TO 'administrator'@'165.22.130.179';`
+
+**Listar usuarios actuales**
+`SELECT user,host FROM mysql.user;`
+
+**Eliminar usuario**
+`DROP User 'root'@'165.22.130.179';`
 
 conexión remota
 `mysql -h doapps-mysql-prod.c1okpv6cpklp.us-east-2.rds.amazonaws.com -uroot -p`
