@@ -105,3 +105,7 @@ $ lsof -i tcp:3000
 
 Liberar puerto matando proceso
 $ kill -9 PID
+
+## Usar crontab
+
+https://geekytheory.com/programar-tareas-en-linux-usando-crontab
