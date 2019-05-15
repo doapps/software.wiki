@@ -35,6 +35,9 @@ apt-get install git-flow
 
 - En Windows revisar [aquí](https://github.com/petervanderdoes/gitflow-avh/wiki/Installing-on-Windows)
 
+Para verificar que ya tienes git-flow instalado puedes verificar la versión instalada con el siguiente  comando:
+`git-flow version`
+
 ### 2. Inicializar Gitflow
 Una vez situado en la carpeta de tu proyecto puedes iniciar usando este comando:
 ```
