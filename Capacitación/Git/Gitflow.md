@@ -90,7 +90,7 @@ Comando para crear un release:
 git flow release start <release>
 ```
 
-> release = v1.0.0
+> <release> = v1.0.0
 
 
 **Ojo**: Si el release necesita revisión o alguna integración previa y se trabajará en remoto puedes usar el comando
