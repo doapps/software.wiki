@@ -105,11 +105,14 @@ https://www.linode.com/docs/web-servers/nginx/use-nginx-reverse-proxy/
 
 ## Liberar puertos
 
-Listar todos
+Listar todos procesos
 $ sudo lsof -i -P -n | grep LISTEN 
 
-Listar puerto especifico
+Listar PID por puerto especifico del proceso
 $ lsof -i tcp:3000
+
+Listar PID por nombre del proceso
+$ ps ax | grep firefox
 
 Liberar puerto matando proceso
 $ kill -9 PID
