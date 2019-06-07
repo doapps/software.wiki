@@ -30,3 +30,4 @@
 * [Como instalar wildfly jboss en Ubuntu 18.04](https://github.com/doapps/software/wiki/Como-instalar-wildfly-jboss-en-Ubuntu-18.04)
 * [Cómo implementar Koin en tu proyecto de Android X](https://github.com/doapps/software/wiki/C%C3%B3mo-implementar-Koin-en-tu-proyecto-de-Android-X)
 * [Hacer backup para Amazon S3](https://github.com/doapps/software/wiki/Hacer-backup-para-Amazon-S3)
+* [Configurar SSL en nginx](https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-ubuntu-16-04)
