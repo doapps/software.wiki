@@ -103,6 +103,10 @@ https://www.linode.com/docs/web-servers/nginx/use-nginx-reverse-proxy/
 
 `/etc/nginx/conf.d/main.conf`
 
+test: `sudo nginx -t`
+
+reload: `sudo nginx -s reload`
+
 ## Liberar puertos
 
 Listar todos procesos
