@@ -109,8 +109,12 @@ reload: `sudo nginx -s reload`
 
 ## Liberar puertos
 
-Listar todos procesos
+
+Listar todos procesos que escuchan puertos
 $ sudo lsof -i -P -n | grep LISTEN 
+
+Listar todos procesos que ejecutan un proceso nodejs
+$ sudo lsof -i -P -n | grep node
 
 Listar PID por puerto especifico del proceso
 $ lsof -i tcp:3000
