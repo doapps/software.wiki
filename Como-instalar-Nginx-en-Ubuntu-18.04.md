@@ -70,9 +70,11 @@ Configurar usuario
 Robo3T 1.2 como cliente mongo'
 
 Conexion remota:
+
 `mongo -u root -p root 142.93.172.57:27017 --authenticationDatabase admin`
 
 Conexión local a una bd específica:
+
 `mongo -u root -p root localhost:27017/blp --authenticationDatabase admin`
 
 ## Configuración UFW
