@@ -33,3 +33,4 @@
 * [Desplegar un sitio web estático en AmazonS3](https://dev.to/drews256/build-a-simple-static-site-on-amazon-s3-1nld)
 * [Configurar SSL en nginx](https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-ubuntu-16-04)
 * [Digitalocean space - S3](https://www.digitalocean.com/community/tutorials/how-to-upload-a-file-to-object-storage-with-node-js)
+* [Actualizar python en Ubuntu](https://websiteforstudents.com/installing-the-latest-python-3-7-on-ubuntu-16-04-18-04/)
