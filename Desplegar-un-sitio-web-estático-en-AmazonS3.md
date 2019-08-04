@@ -33,9 +33,18 @@ Servicios > Almacenamiento > S3
 
 ![](https://i.ibb.co/hKwC5YW/s3.png)
 
-4. Ahora procederemos a crear nuestro **Bucket** que almacenará nuestro sitio web estático. Presionamos el botón **Crear bucket**.
+4. Ahora procederemos a crear nuestro **Bucket**, el cual almacenará nuestro sitio web estático. Presionamos el botón **Crear bucket**.
 
 ![](https://i.ibb.co/BZ7Gpwr/BUCKET.png)
+
+5. Procederemos a realizar la configuración de nuestro **Bucket**, completando con los siguientes datos.
+
+```
+* Nombre del bucket: core.doapps.pe
+* Región: EE.UU. ESTE(Ohio)
+* Copiar configuración de un bucket existente:  plataforma-patrocinio.doapps.pe 
+En esta oportunidad copiaremos una configuración existente.
+```
 
 
 
