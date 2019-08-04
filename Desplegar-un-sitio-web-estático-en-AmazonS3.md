@@ -40,11 +40,23 @@ Servicios > Almacenamiento > S3
 5. Procederemos a realizar la configuración de nuestro **Bucket**, completando con los siguientes datos.
 
 ```
+1. Nombre y región
 * Nombre del bucket: core.doapps.pe
 * Región: EE.UU. ESTE(Ohio)
 * Copiar configuración de un bucket existente:  plataforma-patrocinio.doapps.pe 
 En esta oportunidad copiaremos una configuración existente.
+Presionamos siguiente.
+
+2. Configurar opciones
+No realizamos ninguna modificación, presionamos siguiente.
+
+3. Establecer permisos
+No realizamos ninguna modificación, presionamos siguiente.
+
+4. Revisión
+No realizamos ninguna modificación, presionamos Crear bucket
 ```
 
+![](https://i.ibb.co/P15td2L/config.png)
 
 
