@@ -59,6 +59,8 @@ No realizamos ninguna modificación, presionamos Crear bucket
 
 ![](https://i.ibb.co/P15td2L/config.png)
 
-6. Felicidades, ya tenemos nuestro Bucket, ahora realizamos la configuración y permisos correspondientes que debe tener nuestro Bucket para poder desplegar nuestro sitio web estático.
+6. Felicidades, ya tenemos nuestro Bucket, ahora ingresamos y realizamos la configuración de los permisos correspondientes que debe tener nuestro Bucket para poder desplegar nuestro sitio web estático.
 
-![](https://i.ibb.co/82WTtBp/cbucket.png)
+![](https://i.ibb.co/tcW8NXX/cbuccket.png)
+
+7. 
