@@ -73,5 +73,7 @@ No realizamos ninguna modificación, presionamos Crear bucket
 * Presionamos: Usar este bucket para alojar un sitio web
 * Completamos el campo Documento de índice con nuestro archivo de inicio de nuestra página web (index.html). 
 * Si contamos con un archivo para errores (error.html), rellenamos el campo Documento de error.
-
+* Presionamos guardar.
 ```
+
+![](https://i.ibb.co/PmCBd7b/aloj.png)
