@@ -6,8 +6,8 @@ Hola, en esta oportunidad se dará la explicación breve, concisa y sencilla de 
 
 ### Comencemos
 
-1. Ingresemos a la página de **Amazon Web Service**, seguidamente nos dirigimos a la parte superior izquierda y presionamos **Mi cuenta**, la opción **Consola de Administración de AWS**.
+1. Ingresemos a la página de [Amazon Web Service](https://aws.amazon.com/es/), seguidamente nos dirigimos a la parte superior derecha y presionamos **Mi cuenta**, la opción **Consola de Administración de AWS**.
 
-![](https://ibb.co/4jh2LnF)
+![](https://i.ibb.co/cN4w9Sy/aws.png)
 
 
