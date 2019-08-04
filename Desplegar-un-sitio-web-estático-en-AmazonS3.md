@@ -10,4 +10,10 @@ Hola, en esta oportunidad se dará la explicación breve, concisa y sencilla de 
 
 ![](https://i.ibb.co/cN4w9Sy/aws.png)
 
+2. Obtendremos una vista para iniciar sesión, donde ingresamos nuestras credenciales de AWS.
+
+Cuenta: doapps Nombre de usuario:doapps@doapps.me Contraseña: cuentadeejemplo
+
+
+
 
