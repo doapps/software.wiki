@@ -120,3 +120,8 @@ Nuestro Bucket
 }
 ```
 ![](https://i.ibb.co/tHpCbGY/perconff.png)
+
+11. Ahora nos dirigimos a Información General de nuestro Menú.
+
+![](https://i.ibb.co/G3VNzPn/infogeneral.png)
+
