@@ -33,7 +33,7 @@ Servicios > Almacenamiento > S3
 
 ![](https://i.ibb.co/hKwC5YW/s3.png)
 
-4. Ahora procederemos a crear nuestro **Bucket** que almacenará nuestro sitio web estático. Presionamos el botón **Crear bcket**.
+4. Ahora procederemos a crear nuestro **Bucket** que almacenará nuestro sitio web estático. Presionamos el botón **Crear bucket**.
 
 ![](https://i.ibb.co/BZ7Gpwr/BUCKET.png)
 
