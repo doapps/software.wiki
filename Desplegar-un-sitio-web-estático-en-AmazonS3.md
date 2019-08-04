@@ -63,4 +63,15 @@ No realizamos ninguna modificación, presionamos Crear bucket
 
 ![](https://i.ibb.co/tcW8NXX/cbuccket.png)
 
-7. 
+7. Tendremos un Menú de la vista de nuestro Bucket y nos dirigimos a Propiedades.
+
+![](https://i.ibb.co/DK8SRwp/prop.png)
+
+8. Visualizaremos varias tarjetas, nos ubicamos dentro de **Alojamiento de sitios web estáticos**, y realizamos lo siguiente.
+
+```
+* Presionamos: Usar este bucket para alojar un sitio web
+* Completamos el campo Documento de índice con nuestro archivo de inicio de nuestra página web (index.html). 
+* Si contamos con un archivo para errores (error.html), rellenamos el campo Documento de error.
+
+```
