@@ -59,4 +59,6 @@ No realizamos ninguna modificación, presionamos Crear bucket
 
 ![](https://i.ibb.co/P15td2L/config.png)
 
+6. Felicidades, ya tenemos nuestro Bucket, ahora te guiaré como subir archivos de nuestro sitio web estático.
 
+![](https://i.ibb.co/82WTtBp/cbucket.png)
