@@ -31,7 +31,7 @@ Credenciales
 Servicios > Almacenamiento > S3
 ```
 
-
+![](https://i.ibb.co/hKwC5YW/s3.png)
 
 
 
