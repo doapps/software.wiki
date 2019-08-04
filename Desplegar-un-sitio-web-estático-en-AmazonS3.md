@@ -68,11 +68,13 @@ No realizamos ninguna modificación, presionamos Crear bucket
 ![](https://i.ibb.co/DK8SRwp/prop.png)
 
 8. Visualizaremos varias tarjetas, nos ubicamos dentro de **Alojamiento de sitios web estáticos**, y realizamos lo siguiente.
+```
+Visualizamos un Punto de enlace: http://core.doapps.pe.s3-website.us-east-2.amazonaws.com
+El cual será nuestra URL para acceder a nuestro sitio web estático.
+```
 
 ```
 * Presionamos: Usar este bucket para alojar un sitio web
-* Visualizamos un Punto de enlace: http://core.doapps.pe.s3-website.us-east-2.amazonaws.com , que será nuestra
-URL para acceder a nuestro sitio web estático.
 * Completamos el campo Documento de índice con nuestro archivo de inicio de nuestra página web (index.html). 
 * Si contamos con un archivo para errores (error.html), rellenamos el campo Documento de error.
 * Presionamos guardar.
