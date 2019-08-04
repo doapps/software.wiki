@@ -12,9 +12,13 @@ Hola, en esta oportunidad se dará la explicación breve, concisa y sencilla de 
 
 2. Obtendremos una vista para iniciar sesión, donde ingresamos nuestras credenciales de AWS.
 
-* **Cuenta:** doapps             
+* **Cuenta:** doapps
 * **Nombre de usuario:** doapps@doapps.me
-* **Contraseña:** ***********             
+* **Contraseña:** •••••••••••
+
+<div style="text-align:center"><img src="https://i.ibb.co/m0nzjPH/sesion.png" /></div>
+
+![](https://i.ibb.co/m0nzjPH/sesion.png)
 
 
 
