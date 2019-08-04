@@ -83,3 +83,40 @@ El cual será nuestra URL para acceder a nuestro sitio web estático.
 ![](https://i.ibb.co/9pvcFxs/fd.png)
 
 9. Ya estamos casi listos para subir nuestros archivos y visualizar nuestra sitio web desplegado, pero antes haremos que sea público y cualquiera puede visualizarlo. En el Menú de la vista de nuestro Bucket, seleccionamos **Permisos** y luego **Política de Bucket**.
+
+![](https://i.ibb.co/sW29Ftw/permis.png)
+
+10. Ingresamos el siguiente código, donde **yourbucketname**, tendrá el nombre de nuestro **Bucket**. 
+
+```
+Ejemplo
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "PublicReadGetObject",
+      "Effect": "Allow",
+      "Principal": "*",
+      "Action": "s3:GetObject",
+      "Resource": "arn:aws:s3:::yourbucketname/*"
+    }
+  ]
+}
+```
+
+```
+Nuestro Bucket
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "PublicReadGetObject",
+      "Effect": "Allow",
+      "Principal": "*",
+      "Action": "s3:GetObject",
+      "Resource": "arn:aws:s3:::core.doapps.pe/*"
+    }
+  ]
+}
+```
+
