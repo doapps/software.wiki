@@ -91,7 +91,7 @@ El cual será nuestra URL para acceder a nuestro sitio web estático.
 ```
 Ejemplo
 {
-  "Version": "2012-10-17",
+  "Version": "2019-08-04",
   "Statement": [
     {
       "Sid": "PublicReadGetObject",
@@ -107,7 +107,7 @@ Ejemplo
 ```
 Nuestro Bucket
 {
-  "Version": "2012-10-17",
+  "Version": "2019-08-04"",
   "Statement": [
     {
       "Sid": "PublicReadGetObject",
