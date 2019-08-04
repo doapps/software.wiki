@@ -10,7 +10,7 @@ Hola, en esta oportunidad se dará la explicación breve, concisa y sencilla de 
 
 ![](https://i.ibb.co/cN4w9Sy/aws.png)
 
-2. Obtendremos una vista para iniciar sesión, donde ingresamos nuestras credenciales de AWS.
+2. Obtendremos la siguiente vista, donde ingresamos nuestras credenciales de AWS e iniciamos sesión.
 
 * **Cuenta:** doapps
 * **Nombre de usuario:** doapps@doapps.me
@@ -19,6 +19,8 @@ Hola, en esta oportunidad se dará la explicación breve, concisa y sencilla de 
 <p align="center">
   <img  src="https://i.ibb.co/m0nzjPH/sesion.png">
 </p>
+
+
 
 
 
