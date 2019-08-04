@@ -6,21 +6,30 @@ Hola, en esta oportunidad se dará la explicación breve, concisa y sencilla de 
 
 ### Comencemos
 
-1. Ingresemos a la página de [Amazon Web Service](https://aws.amazon.com/es/), seguidamente nos dirigimos a la parte superior derecha y presionamos **Mi cuenta**, la opción **Consola de Administración de AWS**.
+1. Ingresemos a la página de [Amazon Web Service](https://aws.amazon.com/es/), seleccionamos en la parte superior derecha lo siguiente:
+
+```
+Mi cuenta > Consola de Administración de AWS
+```
 
 ![](https://i.ibb.co/cN4w9Sy/aws.png)
 
 2. Obtendremos la siguiente vista, donde ingresamos nuestras credenciales de AWS e iniciamos sesión.
-
-* **Cuenta:** doapps
-* **Nombre de usuario:** doapps@doapps.me
-* **Contraseña:** •••••••••••
-
+```
+Credenciales
+* Cuenta: doapps
+* Nombre de usuario: doapps@doapps.me
+* Contraseña: •••••••••••
+```
 <p align="center">
   <img  src="https://i.ibb.co/m0nzjPH/sesion.png">
 </p>
 
+3. Ahora nos encontramos dentro de la plataforma de AWS, seleccionamos en la parte superior izquierda lo siguiente:
 
+```
+Servicios > Almacenamiento > S3
+```
 
 
 
