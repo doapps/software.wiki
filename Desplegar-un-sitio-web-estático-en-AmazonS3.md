@@ -107,7 +107,7 @@ Ejemplo
 ```
 Nuestro Bucket
 {
-  "Version": "2019-08-04"",
+  "Version": "2019-08-04",
   "Statement": [
     {
       "Sid": "PublicReadGetObject",
