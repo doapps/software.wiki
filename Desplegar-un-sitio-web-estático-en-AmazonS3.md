@@ -16,9 +16,10 @@ Hola, en esta oportunidad se dará la explicación breve, concisa y sencilla de 
 * **Nombre de usuario:** doapps@doapps.me
 * **Contraseña:** •••••••••••
 
-<div style="text-align:center"><img src="https://i.ibb.co/m0nzjPH/sesion.png" /></div>
+<p align="center">
+  <img  src="https://i.ibb.co/m0nzjPH/sesion.png">
+</p>
 
-![](https://i.ibb.co/m0nzjPH/sesion.png)
 
 
 
