@@ -30,7 +30,7 @@
 * [Como instalar wildfly jboss en Ubuntu 18.04](https://github.com/doapps/software/wiki/Como-instalar-wildfly-jboss-en-Ubuntu-18.04)
 * [Cómo implementar Koin en tu proyecto de Android X](https://github.com/doapps/software/wiki/C%C3%B3mo-implementar-Koin-en-tu-proyecto-de-Android-X)
 * [Hacer backup para Amazon S3](https://github.com/doapps/software/wiki/Hacer-backup-para-Amazon-S3)
-* [Desplegar un sitio web estático en AmazonS3](https://github.com/doapps/software/wiki/fdg)
+* [Desplegar un sitio web estático en AmazonS3](https://github.com/doapps/software/wiki/Desplegar-un-sitio-web-est%C3%A1tico-en-AmazonS3)
 * [Configurar SSL en nginx](https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-ubuntu-16-04)
 * [Digitalocean space - S3](https://www.digitalocean.com/community/tutorials/how-to-upload-a-file-to-object-storage-with-node-js)
 * [Actualizar python en Ubuntu](https://websiteforstudents.com/installing-the-latest-python-3-7-on-ubuntu-16-04-18-04/)
