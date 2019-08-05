@@ -6,15 +6,14 @@ Hola, en esta oportunidad se dará la explicación breve, concisa y sencilla de 
 
 ### Comencemos
 
-1. Ingresemos a la página de [Amazon Web Service](https://aws.amazon.com/es/), seleccionamos en la parte superior derecha lo siguiente:
+1. Ingresemos a la siguiente URL 
 
 ```
-Mi cuenta > Consola de Administración de AWS
+https://doapps.signin.aws.amazon.com/console
 ```
 
-![](https://i.ibb.co/cN4w9Sy/aws.png)
+Donde ingresamos nuestras credenciales de AWS e iniciamos sesión.
 
-2. Obtendremos la siguiente vista, donde ingresamos nuestras credenciales de AWS e iniciamos sesión.
 ```
 Credenciales
 * Cuenta: doapps
