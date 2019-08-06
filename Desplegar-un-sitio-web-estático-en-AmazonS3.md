@@ -120,6 +120,8 @@ Nuestro Bucket
 ```
 ![](https://i.ibb.co/c8W6zNB/3.png)
 
+`![](https://i.ibb.co/rdZcr1x/5.png)`
+
 11. Ahora nos dirigimos a Información General de nuestro Menú.
 
 ![](https://i.ibb.co/G3VNzPn/infogeneral.png)
