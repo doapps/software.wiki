@@ -83,14 +83,14 @@ El cual será nuestra URL para acceder a nuestro sitio web estático.
 
 9. Ya estamos casi listos para subir nuestros archivos y visualizar nuestra sitio web desplegado, pero antes haremos que sea público y cualquiera puede visualizarlo. En el Menú de la vista de nuestro Bucket, seleccionamos **Permisos** y luego **Política de Bucket**.
 
-![](https://i.ibb.co/sW29Ftw/permis.png)
+![](https://i.ibb.co/mb2NgyB/1.png)
 
-10. Ingresamos el siguiente código, donde **yourbucketname**, tendrá el nombre de nuestro **Bucket**. 
+10. Ingresamos el siguiente código, donde **yourbucketname**, tendrá el nombre de nuestro **Bucket**. Y presionamos en Guardar.
 
 ```
 Ejemplo
 {
-  "Version": "2019-08-04",
+  "Version": "2012-10-17",
   "Statement": [
     {
       "Sid": "PublicReadGetObject",
@@ -106,7 +106,7 @@ Ejemplo
 ```
 Nuestro Bucket
 {
-  "Version": "2019-08-04",
+  "Version": "2012-10-17",
   "Statement": [
     {
       "Sid": "PublicReadGetObject",
@@ -118,7 +118,7 @@ Nuestro Bucket
   ]
 }
 ```
-![](https://i.ibb.co/tHpCbGY/perconff.png)
+![](https://i.ibb.co/c8W6zNB/3.png)
 
 11. Ahora nos dirigimos a Información General de nuestro Menú.
 
