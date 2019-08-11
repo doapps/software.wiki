@@ -129,9 +129,37 @@ Nuestro Bucket
 
 ![](https://i.ibb.co/G3VNzPn/infogeneral.png)
 
+12. Ahora haremos lo siguiente.
+```
+* Presionamos el botón Cargar.
+```
 ![](https://i.ibb.co/hRvWMY5/6.png)
+
+13. Nos mostrará la siguiente ventana, donde podremos añadir los archivos de nuestro sitio web estático. 
+```
+* Presionamos el botón Añadir Archivos.
+```
 ![](https://i.ibb.co/0QYzrBN/7.png)
+
+14. Ahora haremos lo siguiente.
+```
+* Seleccionamos los archivos de nuestro directorio de sitio web estático que desea desplegar.
+* Presionamos Abrir
+```
 ![](https://i.ibb.co/SVQmGJD/9.png)
-![](https://i.ibb.co/NycTQk7/11.png)
+
+15. Tendremos una visualización de todos los archivos que hemos seleccionado, ahora haremos lo siguiente.
+```
+1. Seleccionar archivos
+* Presionamos siguiente.
+2. Establecer permisos
+* Presionamos siguiente.
+3. Establecer propiedades 
+* Presionamos siguiente.
+4. Revisión
+* Presionamos Cargar.
+```
+
+![](https://i.ibb.co/1qYpfdM/dsf.png)
 ![](https://i.ibb.co/wBpbnWN/12.png)
 ![](https://i.ibb.co/bNMBKb3/13.png)
