@@ -158,8 +158,13 @@ Nuestro Bucket
 * Presionamos siguiente.
 4. Revisión
 * Presionamos Cargar.
-```
-
+``` 
 ![](https://i.ibb.co/1qYpfdM/dsf.png)
+
+16. Observamos que los archivos se están cargando, solo es cuestión de esperar y termine el proceso :).
 ![](https://i.ibb.co/wBpbnWN/12.png)
+
+17.  Felicidades nuevamente, ya termino de subir los archivos a nuestro Bucket :D.
 ![](https://i.ibb.co/bNMBKb3/13.png)
+
+18. 
