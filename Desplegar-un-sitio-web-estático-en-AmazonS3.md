@@ -178,4 +178,5 @@ Nuestro Bucket
 <p align="center">
 <b> 🥇 Gracias por seguir este tutorial 👍 </b>
 
-
+## Autor:
+**Luis Yauri | Front-End Developer** :mortar_board:
