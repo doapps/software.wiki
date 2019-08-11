@@ -6,8 +6,11 @@ Hola, en esta oportunidad se dará la explicación breve, concisa y sencilla de 
 
 ### Comencemos
 
-1. Ingresemos a la siguiente URL 
-
+1. Nos dirigimos a la siguiente URL de Amazon Web Service.
+```
+https://signin.aws.amazon.com/console
+```
+En este tutorial, contamos una URL personalizada.
 ```
 https://doapps.signin.aws.amazon.com/console
 ```
