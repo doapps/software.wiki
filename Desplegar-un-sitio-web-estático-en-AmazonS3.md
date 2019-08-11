@@ -164,7 +164,18 @@ Nuestro Bucket
 16. Observamos que los archivos se están cargando, solo es cuestión de esperar y termine el proceso :).
 ![](https://i.ibb.co/wBpbnWN/12.png)
 
-17.  Felicidades nuevamente, ya termino de subir los archivos a nuestro Bucket :D.
+17. Felicidades nuevamente, ya termino de subir los archivos a nuestro Bucket.
 ![](https://i.ibb.co/bNMBKb3/13.png)
 
-18. 
+18. Ingresamos a la siguiente URL, para verificar que funcione correctamente.
+```
+ http://core.doapps.pe.s3-website.us-east-2.amazonaws.com
+```
+<p align="center">
+  <img  src="https://i.ibb.co/VpVy0t0/aaa.png">
+</p>
+
+<p align="center">
+<b> 🥇 Gracias por seguir este tutorial 👍 </b>
+
+
