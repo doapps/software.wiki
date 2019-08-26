@@ -174,3 +174,5 @@ Make the tomcat user the owner of the webapps, work, temp, and logs directories:
 `sudo chown -R tomcat webapps/ work/ temp/ logs/`
 
 Now that the proper permissions are set up, we can create a systemd service file to manage the Tomcat process.
+
+Más info: https://tecadmin.net/install-tomcat-9-on-ubuntu/
