@@ -138,6 +138,8 @@ $ ps ax | grep firefox
 Liberar puerto matando proceso
 $ kill -9 PID
 
+Listar PID por puerto:
+$ lsof -i :8080
 ## Usar crontab
 
 https://geekytheory.com/programar-tareas-en-linux-usando-crontab
