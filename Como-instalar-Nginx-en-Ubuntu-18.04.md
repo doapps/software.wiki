@@ -8,7 +8,7 @@ https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-ubuntu-
 
 ## Instalar la ultima versión de node y npm
 
-Se recomienda Install Node.js from the NodeSource repository
+Se recomienda Install Node.js from the NodeSource repository: https://github.com/nodesource/distributions
 
 ```
 # Using Ubuntu
