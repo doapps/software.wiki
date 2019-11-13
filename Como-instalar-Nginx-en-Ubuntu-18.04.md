@@ -51,6 +51,13 @@ Configuración de usuarios remotos:
 **Eliminar usuario**
 `DROP User 'root'@'165.22.130.179';`
 
+Posible error mysql8
+
+Error: ER_NOT_SUPPORTED_AUTH_MODE: Client does not support authentication protocol requested by server; consider upgrading MySQL client
+Solución:
+`ALTER USER 'yourusername'@'localhost' IDENTIFIED WITH mysql_native_password BY 'youpassword';
+FLUSH PRIVILEGES;`
+
 conexión remota
 `mysql -h doapps-mysql-prod.c1okpv6cpklp.us-east-2.rds.amazonaws.com -uroot -p`
 ## Instalar MongoDB
