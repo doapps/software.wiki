@@ -122,7 +122,7 @@ reload: `sudo nginx -s reload`
 ## Modificar el tamaño máximo permitido de un archivo a subirse al servidor 
 Error - Request Entity Too Large
 Solución: 
-- archivo main.conf 
+- archivo `/etc/nginx/nginx.conf`
     client_max_body_size 500M
     
 - sudo service nginx restart
