@@ -77,6 +77,8 @@ Configurar usuario
 Robo3T 1.2 como cliente mongo'
 
 Conexion remota:
+Revisar esta configuración: https://www.mkyong.com/mongodb/mongodb-allow-remote-access/
+Usar la IP pública del mismo servidor de BD
 
 `mongo -u root -p root 142.93.172.57:27017 --authenticationDatabase admin`
 
