@@ -75,6 +75,7 @@ Configurar usuario
 ```db.createUser({user:"root", pwd:"root", roles:[{role:"root", db:"admin"}]})``` 
 
 Robo3T 1.2 como cliente mongo'
+Si tienes problemas en Robot3T para conectarte via SSH revisar esto: https://eldevsin.site/problema-conexion-ssh-en-robo3t-macos/
 
 Conexion remota:
 Revisar esta configuración: https://www.mkyong.com/mongodb/mongodb-allow-remote-access/
