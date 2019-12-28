@@ -103,6 +103,8 @@ Forma clásica
 `sudo ufw allow 4000`
 
 `sudo ufw delete allow 4000`
+
+`sudo ufw delete 3`
 ```
 
 ## Configuracion timezone ubuntu
