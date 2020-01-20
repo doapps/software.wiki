@@ -158,6 +158,9 @@ Listar PID por puerto:
 $ lsof -i :8080
 ## Usar crontab
 
+Listar PID and program name
+$ netstat -tulpn
+
 https://geekytheory.com/programar-tareas-en-linux-usando-crontab
 
 ## Uso de puertos para aplicaciones
