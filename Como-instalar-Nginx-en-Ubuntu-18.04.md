@@ -6,7 +6,7 @@ Prerequisito:
 https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-ubuntu-18-04
 
 ## Instalar certificado SSL
-Nota: `sudo certbot --nginx -d api.doapps.pe``
+Nota: `sudo certbot --nginx -d api.doapps.pe`
 https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-ubuntu-16-04
 
 
