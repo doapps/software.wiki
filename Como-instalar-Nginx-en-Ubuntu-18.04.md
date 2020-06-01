@@ -66,11 +66,8 @@ conexión remota
 `mysql -h doapps-mysql-prod.c1okpv6cpklp.us-east-2.rds.amazonaws.com -uroot -p`
 ## Instalar MongoDB
 Usar la guía oficial: https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/
-*Importante: en el último paso no usar:
-```sudo apt-get install -y mongodb-org```
-
-En lugar de eso usar:
-```sudo apt-get install -y mongodb```
+* Nota: si durante la instalación tienes problemas como este:  `error The following signatures were invalid` revisar esta solución:
+https://futurestud.io/tutorials/fix-ubuntu-debian-apt-get-keyexpired-the-following-signatures-were-invalid
 
 Usar esta guia para configurar el usuario admin
 https://www.tecmint.com/install-mongodb-on-ubuntu-18-04/
